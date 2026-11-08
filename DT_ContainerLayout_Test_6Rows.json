@@ -1,0 +1,285 @@
+[
+  {
+    "Name": "Backpack_Sling_11080001001",
+    "Grids": [
+      {
+        "GridID": "Grid_00",
+        "GridSize": {
+          "X": 2,
+          "Y": 3
+        },
+        "GridPosition": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Backpack_HeavyClimbing_11080006002",
+    "Grids": [
+      {
+        "GridID": "Grid_00",
+        "GridSize": {
+          "X": 5,
+          "Y": 6
+        },
+        "GridPosition": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      {
+        "GridID": "Grid_01",
+        "GridSize": {
+          "X": 1,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 0.0,
+          "Y": 6.0
+        }
+      },
+      {
+        "GridID": "Grid_02",
+        "GridSize": {
+          "X": 3,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 1.0,
+          "Y": 6.0
+        }
+      },
+      {
+        "GridID": "Grid_03",
+        "GridSize": {
+          "X": 1,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 4.0,
+          "Y": 6.0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "ChestRig_D01Light_11070002003",
+    "Grids": [
+      {
+        "GridID": "Grid_00",
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      {
+        "GridID": "Grid_01",
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0.0,
+          "Y": 1.0
+        }
+      },
+      {
+        "GridID": "Grid_02",
+        "GridSize": {
+          "X": 1,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 1.0,
+          "Y": 0.0
+        }
+      },
+      {
+        "GridID": "Grid_03",
+        "GridSize": {
+          "X": 1,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 2.0,
+          "Y": 0.0
+        }
+      },
+      {
+        "GridID": "Grid_04",
+        "GridSize": {
+          "X": 1,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 3.0,
+          "Y": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "ChestRig_DARAssault_11070005004",
+    "Grids": [
+      {
+        "GridID": "Grid_00",
+        "GridSize": {
+          "X": 2,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      {
+        "GridID": "Grid_01",
+        "GridSize": {
+          "X": 2,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 0.0,
+          "Y": 1.0
+        }
+      },
+      {
+        "GridID": "Grid_02",
+        "GridSize": {
+          "X": 1,
+          "Y": 3
+        },
+        "GridPosition": {
+          "X": 0.0,
+          "Y": 3.0
+        }
+      },
+      {
+        "GridID": "Grid_03",
+        "GridSize": {
+          "X": 1,
+          "Y": 3
+        },
+        "GridPosition": {
+          "X": 1.0,
+          "Y": 3.0
+        }
+      },
+      {
+        "GridID": "Grid_04",
+        "GridSize": {
+          "X": 2,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 2.0,
+          "Y": 0.0
+        }
+      },
+      {
+        "GridID": "Grid_05",
+        "GridSize": {
+          "X": 2,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 2.0,
+          "Y": 1.0
+        }
+      },
+      {
+        "GridID": "Grid_06",
+        "GridSize": {
+          "X": 2,
+          "Y": 3
+        },
+        "GridPosition": {
+          "X": 2.0,
+          "Y": 3.0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "ChestRig_DRCAdvancedRecon_Half_11070004003",
+    "Grids": [
+      {
+        "GridID": "Grid_00",
+        "GridSize": {
+          "X": 2,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      {
+        "GridID": "Grid_01",
+        "GridSize": {
+          "X": 2,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 2.0,
+          "Y": 0.0
+        }
+      },
+      {
+        "GridID": "Grid_02",
+        "GridSize": {
+          "X": 1,
+          "Y": 3
+        },
+        "GridPosition": {
+          "X": 0.5,
+          "Y": 2.0
+        }
+      },
+      {
+        "GridID": "Grid_03",
+        "GridSize": {
+          "X": 1,
+          "Y": 3
+        },
+        "GridPosition": {
+          "X": 1.5,
+          "Y": 2.0
+        }
+      },
+      {
+        "GridID": "Grid_04",
+        "GridSize": {
+          "X": 1,
+          "Y": 3
+        },
+        "GridPosition": {
+          "X": 2.5,
+          "Y": 2.0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Main_00",
+    "Grids": [
+      {
+        "GridID": "Grid_00",
+        "GridSize": {
+          "X": 9,
+          "Y": 35
+        },
+        "GridPosition": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      }
+    ]
+  }
+]
