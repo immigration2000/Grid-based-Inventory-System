@@ -36,22 +36,51 @@ void USubsystem_Network::TryLogin(FNetLoginRequest res)
 	Request->ProcessRequest();
 }
 
-void USubsystem_Network::OnTryLoginResponse(FHttpRequestPtr Request, FHttpResponsePtr Response, bool bConnectedSuccessfully)
+void USubsystem_Network::OnTryLoginResponse(
+    FHttpRequestPtr Request,
+    FHttpResponsePtr Response,
+    bool bConnectedSuccessfully)
 {
-	// 서버 연결에 실패 했거나, 응답이 유효하지 않은지 확인
-	if (!bConnectedSuccessfully || !Response.IsValid())
-	{
-		// 요청이 실패했거나, 유효하지 않다면, 실패 했다고 방송
-		OnTryLogin.Broadcast(false, TEXT("POST"));
-		return;
-	}
+    if (!bConnectedSuccessfully
+        || !Response.IsValid()
+        || !EHttpResponseCodes::IsOk(Response->GetResponseCode()))
+    {
+        OnTryLoginCompleted.Broadcast(false, FPlayerData{});
+        return;
+    }
 
-	// 응답 객체로 부터 콘텐츠(결과값을 문자열로) 가져오기
-	FString ResponseString = Response->GetContentAsString();
-	// 결과값 문자열이 대소문자 구분없이 "true" 라면 bool == true;
-	bool bSuccess = ResponseString.Equals(TEXT("true"), ESearchCase::IgnoreCase);
+    CompleteLoginFromJson(Response->GetContentAsString());
+}
 
-	// 성공/실패 여부 방송
-	//OnActionCompleted.Broadcast(bSuccess, TEXT("POST"));
+void USubsystem_Network::LoadMockLoginResult()
+{
+    const FString Path = FPaths::Combine(
+        FPaths::ProjectDir(), TEXT("Fixtures"), TEXT("LoginResponse.json"));
+
+    FString Body;
+    if (!FFileHelper::LoadFileToString(Body, *Path))
+    {
+        OnTryLoginCompleted.Broadcast(false, FPlayerData{});
+        return;
+    }
+
+    CompleteLoginFromJson(Body);
+}
+
+void USubsystem_Network::CompleteLoginFromJson(const FString& Body)
+{
+    TSharedPtr<FJsonObject> JsonObject;
+    const TSharedRef<TJsonReader<>> Reader = TJsonReaderFactory<>::Create(Body);
+
+    FPlayerData Result{};
+    if (!FJsonSerializer::Deserialize(Reader, JsonObject)
+        || !UJsonHelper::MakeLoginResultFromJson(JsonObject, Result))
+    {
+        OnTryLoginCompleted.Broadcast(false, FPlayerData{});
+        return;
+    }
+
+    LastLoginResult = Result;
+    OnTryLoginCompleted.Broadcast(true, Result);
 }
 	

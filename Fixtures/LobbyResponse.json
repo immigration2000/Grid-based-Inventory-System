@@ -1,0 +1,279 @@
+{
+  "bIsNewPlayer": false,
+  "Player": {
+    "UserID": "demo-player-001",
+    "UserName": "ReaperRose",
+    "Level": 12,
+    "Avatar": "/Game/Asset/Texture/Avartar/01_Reaper_Rose_Avatar_545x545.01_Reaper_Rose_Avatar_545x545",
+    "DogTags": "/Game/Asset/Texture/Banner/01_Reaper_Rose_Banner_1221x231.01_Reaper_Rose_Banner_1221x231",
+    "Items": {
+      "LoadoutItems": {
+        "MemberVar_0": false
+      },
+      "StashItems": {
+        "MemberVar_0": false
+      }
+    },
+    "MainStashLevel": 1,
+    "UnlockedFeatures": [],
+    "Revision": 1
+  },
+  "Stash": {
+    "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+    "LayoutRowName": "Stash_Main_01",
+    "Items": [
+      {
+        "ItemGUID": "20000000-0000-4000-8000-000000000001",
+        "ItemDefinitionID": "15010050001",
+        "Quantity": 1,
+        "MaxDurability": 0,
+        "CurrentDurability": 0,
+        "Location": {
+          "LocationType": 1,
+          "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+          "GridIndex": 0,
+          "CellPosition": {
+            "X": 0,
+            "Y": 0
+          },
+          "bRotated": false,
+          "EquipmentSlotTag": {
+            "TagName": "None"
+          }
+        }
+      },
+      {
+        "ItemGUID": "20000000-0000-4000-8000-000000000002",
+        "ItemDefinitionID": "15010010004",
+        "Quantity": 1,
+        "MaxDurability": 0,
+        "CurrentDurability": 0,
+        "Location": {
+          "LocationType": 1,
+          "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+          "GridIndex": 0,
+          "CellPosition": {
+            "X": 3,
+            "Y": 0
+          },
+          "bRotated": true,
+          "EquipmentSlotTag": {
+            "TagName": "None"
+          }
+        }
+      },
+      {
+        "ItemGUID": "20000000-0000-4000-8000-000000000003",
+        "ItemDefinitionID": "15020010006",
+        "Quantity": 1,
+        "MaxDurability": 0,
+        "CurrentDurability": 0,
+        "Location": {
+          "LocationType": 1,
+          "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+          "GridIndex": 0,
+          "CellPosition": {
+            "X": 6,
+            "Y": 0
+          },
+          "bRotated": false,
+          "EquipmentSlotTag": {
+            "TagName": "None"
+          }
+        }
+      },
+      {
+        "ItemGUID": "20000000-0000-4000-8000-000000000004",
+        "ItemDefinitionID": "15020010005",
+        "Quantity": 1,
+        "MaxDurability": 0,
+        "CurrentDurability": 0,
+        "Location": {
+          "LocationType": 1,
+          "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+          "GridIndex": 0,
+          "CellPosition": {
+            "X": 3,
+            "Y": 2
+          },
+          "bRotated": false,
+          "EquipmentSlotTag": {
+            "TagName": "None"
+          }
+        }
+      },
+      {
+        "ItemGUID": "20000000-0000-4000-8000-000000000005",
+        "ItemDefinitionID": "15010010015",
+        "Quantity": 1,
+        "MaxDurability": 0,
+        "CurrentDurability": 0,
+        "Location": {
+          "LocationType": 1,
+          "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+          "GridIndex": 0,
+          "CellPosition": {
+            "X": 8,
+            "Y": 3
+          },
+          "bRotated": false,
+          "EquipmentSlotTag": {
+            "TagName": "None"
+          }
+        }
+      }
+    ],
+    "Revision": 1
+  },
+  "Loadout": {
+    "PocketContainerGUID": "10000000-0000-4000-8000-000000000002",
+    "PocketLayoutRowName": "Pocket",
+    "Slots": [
+      {
+        "SlotTag": {
+          "TagName": "Slot.Helmet"
+        },
+        "bUnlocked": true,
+        "ItemGUID": "00000000-0000-0000-0000-000000000000",
+        "ContainerGUID": "00000000-0000-0000-0000-000000000000",
+        "LayoutRowName": "None"
+      },
+      {
+        "SlotTag": {
+          "TagName": "Slot.Armor"
+        },
+        "bUnlocked": true,
+        "ItemGUID": "00000000-0000-0000-0000-000000000000",
+        "ContainerGUID": "00000000-0000-0000-0000-000000000000",
+        "LayoutRowName": "None"
+      },
+      {
+        "SlotTag": {
+          "TagName": "Slot.Sidearm"
+        },
+        "bUnlocked": true,
+        "ItemGUID": "00000000-0000-0000-0000-000000000000",
+        "ContainerGUID": "00000000-0000-0000-0000-000000000000",
+        "LayoutRowName": "None"
+      },
+      {
+        "SlotTag": {
+          "TagName": "Slot.Primary01"
+        },
+        "bUnlocked": true,
+        "ItemGUID": "00000000-0000-0000-0000-000000000000",
+        "ContainerGUID": "00000000-0000-0000-0000-000000000000",
+        "LayoutRowName": "None"
+      },
+      {
+        "SlotTag": {
+          "TagName": "Slot.Primary02"
+        },
+        "bUnlocked": true,
+        "ItemGUID": "00000000-0000-0000-0000-000000000000",
+        "ContainerGUID": "00000000-0000-0000-0000-000000000000",
+        "LayoutRowName": "None"
+      },
+      {
+        "SlotTag": {
+          "TagName": "Slot.ChestRig"
+        },
+        "bUnlocked": true,
+        "ItemGUID": "00000000-0000-0000-0000-000000000000",
+        "ContainerGUID": "00000000-0000-0000-0000-000000000000",
+        "LayoutRowName": "None"
+      },
+      {
+        "SlotTag": {
+          "TagName": "Slot.Backpack"
+        },
+        "bUnlocked": true,
+        "ItemGUID": "00000000-0000-0000-0000-000000000000",
+        "ContainerGUID": "00000000-0000-0000-0000-000000000000",
+        "LayoutRowName": "None"
+      },
+      {
+        "SlotTag": {
+          "TagName": "Slot.KeyHolder"
+        },
+        "bUnlocked": false,
+        "ItemGUID": "00000000-0000-0000-0000-000000000000",
+        "ContainerGUID": "00000000-0000-0000-0000-000000000000",
+        "LayoutRowName": "None"
+      },
+      {
+        "SlotTag": {
+          "TagName": "Slot.SafeBox"
+        },
+        "bUnlocked": false,
+        "ItemGUID": "00000000-0000-0000-0000-000000000000",
+        "ContainerGUID": "00000000-0000-0000-0000-000000000000",
+        "LayoutRowName": "None"
+      }
+    ],
+    "Items": [
+      {
+        "ItemGUID": "20000000-0000-4000-8000-000000000006",
+        "ItemDefinitionID": "15010010008",
+        "Quantity": 1,
+        "MaxDurability": 0,
+        "CurrentDurability": 0,
+        "Location": {
+          "LocationType": 1,
+          "ContainerGUID": "10000000-0000-4000-8000-000000000002",
+          "GridIndex": 0,
+          "CellPosition": {
+            "X": 0,
+            "Y": 0
+          },
+          "bRotated": false,
+          "EquipmentSlotTag": {
+            "TagName": "None"
+          }
+        }
+      },
+      {
+        "ItemGUID": "20000000-0000-4000-8000-000000000007",
+        "ItemDefinitionID": "15010010013",
+        "Quantity": 1,
+        "MaxDurability": 0,
+        "CurrentDurability": 0,
+        "Location": {
+          "LocationType": 1,
+          "ContainerGUID": "10000000-0000-4000-8000-000000000002",
+          "GridIndex": 2,
+          "CellPosition": {
+            "X": 0,
+            "Y": 0
+          },
+          "bRotated": false,
+          "EquipmentSlotTag": {
+            "TagName": "None"
+          }
+        }
+      },
+      {
+        "ItemGUID": "20000000-0000-4000-8000-000000000008",
+        "ItemDefinitionID": "15020010003",
+        "Quantity": 1,
+        "MaxDurability": 0,
+        "CurrentDurability": 0,
+        "Location": {
+          "LocationType": 1,
+          "ContainerGUID": "10000000-0000-4000-8000-000000000002",
+          "GridIndex": 4,
+          "CellPosition": {
+            "X": 0,
+            "Y": 0
+          },
+          "bRotated": false,
+          "EquipmentSlotTag": {
+            "TagName": "None"
+          }
+        }
+      }
+    ],
+    "Revision": 1
+  },
+  "Revision": 1
+}

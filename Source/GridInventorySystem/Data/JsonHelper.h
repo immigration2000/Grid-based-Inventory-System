@@ -18,7 +18,9 @@ class GRIDINVENTORYSYSTEM_API UJsonHelper : public UBlueprintFunctionLibrary
 	GENERATED_BODY()
 
 public:
-	UFUNCTION(BlueprintCallable)
+
 	static FString MakeJsonFromLoginRequest(const FNetLoginRequest res);
+	
+	static bool MakeLoginResultFromJson(const TSharedPtr<FJsonObject>& JsonObject,FPlayerData& OutResult);
 	
 };

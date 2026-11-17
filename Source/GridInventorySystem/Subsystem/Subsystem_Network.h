@@ -11,7 +11,7 @@
 #include "Subsystem_Network.generated.h"
 
 
-DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnOnTryLoginSignature, const TArray<FGameResult>&, RankingList);
+DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnOnTryLoginSignature, bool, bSuccess, const FPlayerData&, NetLoginResult);
 
 UCLASS(BlueprintType)
 class GRIDINVENTORYSYSTEM_API USubsystem_Network : public UGameInstanceSubsystem
@@ -20,7 +20,7 @@ class GRIDINVENTORYSYSTEM_API USubsystem_Network : public UGameInstanceSubsystem
 
 //Sample
 public:
-	UFUNCTION(BlueprintCallable)
+	UFUNCTION(BlueprintCallable, Category = "Login")
 	void TryLogin(FNetLoginRequest res);
 
 private:
@@ -29,7 +29,18 @@ private:
 
 	void OnTryLoginResponse(FHttpRequestPtr Request, FHttpResponsePtr Response, bool bConnectedSuccessfully);
 
-
+	
 public:
+	UPROPERTY(BlueprintAssignable, Category = "Login")
+	FOnOnTryLoginSignature OnTryLoginCompleted;
+
+	UPROPERTY(BlueprintReadOnly, Category = "Login")
+	FPlayerData LastLoginResult;
+
+	UFUNCTION(BlueprintCallable, Category = "Login")
+	void LoadMockLoginResult();
+
+private:
+	void CompleteLoginFromJson(const FString& Body);
 
 };
