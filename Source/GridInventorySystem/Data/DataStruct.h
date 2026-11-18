@@ -3,12 +3,15 @@
 #pragma once
 
 #include "CoreMinimal.h"
+#include "Engine/DataTable.h"
 #include "UObject/Object.h"
 
 #include "GameplayTagContainer.h"
 #include "GameplayTagsManager.h"
 
 #include "DataStruct.generated.h"
+
+class UTexture2D;
 
 USTRUCT(BlueprintType)
 struct FBlackSiteLevels
@@ -71,6 +74,36 @@ struct FItemLocation
 };
 
 USTRUCT(BlueprintType)
+struct FItemDefinitionRow : public FTableRowBase
+{
+	GENERATED_BODY()
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Inventory|Item Definition")
+	FText DisplayName;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Inventory|Item Definition")
+	FGameplayTag CategoryTag;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Inventory|Item Definition")
+	FGameplayTagContainer ItemTags;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Inventory|Item Definition")
+	FIntPoint ItemSize = FIntPoint(1, 1);
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Inventory|Item Definition")
+	TSoftObjectPtr<UTexture2D> Icon;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Inventory|Item Definition")
+	double Weight = 1.0;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Inventory|Item Definition")
+	int32 MaxStack = 1;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Inventory|Item Definition")
+	int32 ItemLevel = 1;
+};
+
+USTRUCT(BlueprintType)
 struct FInventoryItem
 {
 	GENERATED_BODY()
@@ -107,6 +140,32 @@ struct FStashData
 
 	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
 	TArray<FInventoryItem> Items;
+
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory|Stash")
+	FGameplayTag StorageTag;
+
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory|Stash")
+	int32 ContainerLevel = 0;
+
+	// 0: main stash, positive: stash expansion, INDEX_NONE: outside the stash display.
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory|Stash")
+	int32 InstalledSlotIndex = INDEX_NONE;
+
+	// While installed or equipped, retain the item outside the grid it was removed from.
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory|Stash")
+	FInventoryItem InstalledBoxItem;
+};
+
+USTRUCT(BlueprintType)
+struct FStorageRuleRow : public FTableRowBase
+{
+	GENERATED_BODY()
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Inventory|Storage")
+	FGameplayTagContainer AllowedItemTags;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Inventory|Storage")
+	bool bAllowAnyItem = false;
 };
 
 USTRUCT(BlueprintType)
@@ -133,7 +192,16 @@ USTRUCT(BlueprintType) struct FPlayerData {
 	FBlackSiteLevels BlackSiteLevels;
 
 	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
-	TArray<FInventoryItem> StashItems;
+	TArray<FInventoryItem> StashItems; // Legacy main stash view for existing Blueprint callers.
+
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
+	FGuid MainStashContainerGUID;
+
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
+	TArray<FStashData> StashContainers;
+
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
+	TArray<FInventoryItem> InstalledStashBoxes;
 	//..추가 예정
 };
 

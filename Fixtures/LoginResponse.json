@@ -10,91 +10,103 @@
     "CollectionRoomLevel": 1,
     "DecontaminationRoomLevel": 0
   },
-  "StashItems": [
+  "MainStashContainerGUID": "10000000-0000-4000-8000-000000000001",
+  "StashContainers": [
     {
-      "ItemGUID": "20000000-0000-4000-8000-000000000001",
-      "ItemDefinitionID": "15010050001",
-      "Quantity": 1,
-      "MaxDurability": 0,
-      "CurrentDurability": 0,
-      "Location": {
-        "LocationType": 1,
-        "ContainerGUID": "10000000-0000-4000-8000-000000000001",
-        "GridIndex": 0,
-        "CellPosition": {
-          "X": 0,
-          "Y": 0
+      "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+      "LayoutRowName": "Stash_Main_10",
+      "Items": [
+        {
+          "ItemGUID": "20000000-0000-4000-8000-000000000001",
+          "ItemDefinitionID": "15010050001",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+            "GridIndex": 0,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false
+          }
         },
-        "bRotated": false
-      }
-    },
-    {
-      "ItemGUID": "20000000-0000-4000-8000-000000000002",
-      "ItemDefinitionID": "15010010004",
-      "Quantity": 1,
-      "MaxDurability": 0,
-      "CurrentDurability": 0,
-      "Location": {
-        "LocationType": 1,
-        "ContainerGUID": "10000000-0000-4000-8000-000000000001",
-        "GridIndex": 0,
-        "CellPosition": {
-          "X": 3,
-          "Y": 0
+        {
+          "ItemGUID": "20000000-0000-4000-8000-000000000002",
+          "ItemDefinitionID": "15010010004",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+            "GridIndex": 0,
+            "CellPosition": {
+              "X": 3,
+              "Y": 0
+            },
+            "bRotated": true
+          }
         },
-        "bRotated": true
-      }
-    },
-    {
-      "ItemGUID": "20000000-0000-4000-8000-000000000003",
-      "ItemDefinitionID": "15020010006",
-      "Quantity": 1,
-      "MaxDurability": 0,
-      "CurrentDurability": 0,
-      "Location": {
-        "LocationType": 1,
-        "ContainerGUID": "10000000-0000-4000-8000-000000000001",
-        "GridIndex": 0,
-        "CellPosition": {
-          "X": 6,
-          "Y": 0
+        {
+          "ItemGUID": "20000000-0000-4000-8000-000000000003",
+          "ItemDefinitionID": "15020010006",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+            "GridIndex": 0,
+            "CellPosition": {
+              "X": 6,
+              "Y": 0
+            },
+            "bRotated": false
+          }
         },
-        "bRotated": false
-      }
-    },
-    {
-      "ItemGUID": "20000000-0000-4000-8000-000000000004",
-      "ItemDefinitionID": "15020010005",
-      "Quantity": 1,
-      "MaxDurability": 0,
-      "CurrentDurability": 0,
-      "Location": {
-        "LocationType": 1,
-        "ContainerGUID": "10000000-0000-4000-8000-000000000001",
-        "GridIndex": 0,
-        "CellPosition": {
-          "X": 3,
-          "Y": 2
+        {
+          "ItemGUID": "20000000-0000-4000-8000-000000000004",
+          "ItemDefinitionID": "15020010005",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+            "GridIndex": 0,
+            "CellPosition": {
+              "X": 3,
+              "Y": 2
+            },
+            "bRotated": false
+          }
         },
-        "bRotated": false
-      }
-    },
-    {
-      "ItemGUID": "20000000-0000-4000-8000-000000000005",
-      "ItemDefinitionID": "15010010015",
-      "Quantity": 1,
-      "MaxDurability": 0,
-      "CurrentDurability": 0,
-      "Location": {
-        "LocationType": 1,
-        "ContainerGUID": "10000000-0000-4000-8000-000000000001",
-        "GridIndex": 0,
-        "CellPosition": {
-          "X": 8,
-          "Y": 3
-        },
-        "bRotated": false
-      }
+        {
+          "ItemGUID": "20000000-0000-4000-8000-000000000005",
+          "ItemDefinitionID": "15010010015",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+            "GridIndex": 0,
+            "CellPosition": {
+              "X": 8,
+              "Y": 3
+            },
+            "bRotated": false
+          }
+        }
+      ],
+      "StorageTag": {
+        "TagName": "Storage.Stash.Main"
+      },
+      "ContainerLevel": 10,
+      "InstalledSlotIndex": 0
     }
   ]
 }

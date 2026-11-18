@@ -1,0 +1,312 @@
+[
+	{
+		"Name": "Storage.Stash.Main",
+		"AllowedItemTags":
+		{
+			"GameplayTags": [],
+			"ParentTags": []
+		},
+		"bAllowAnyItem": true
+	},
+	{
+		"Name": "Storage.Stash.Expansion.Ammo",
+		"AllowedItemTags":
+		{
+			"GameplayTags": [
+				{
+					"TagName": "Item.Category.Ammo"
+				}
+			],
+			"ParentTags": []
+		},
+		"bAllowAnyItem": false
+	},
+	{
+		"Name": "Storage.Stash.Expansion.Collectible",
+		"AllowedItemTags":
+		{
+			"GameplayTags": [
+				{
+					"TagName": "Item.Category.Material.Electronics"
+				},
+				{
+					"TagName": "Item.Category.Material.Fuel"
+				},
+				{
+					"TagName": "Item.Category.Material.Household"
+				},
+				{
+					"TagName": "Item.Category.Material.Intel"
+				},
+				{
+					"TagName": "Item.Category.Material.Medical"
+				},
+				{
+					"TagName": "Item.Category.Material.Tool"
+				},
+				{
+					"TagName": "Item.Category.Material.Valuable"
+				}
+			],
+			"ParentTags": [
+				{
+					"TagName": "Item.Category.Material"
+				},
+				{
+					"TagName": "Item.Category"
+				},
+				{
+					"TagName": "Item"
+				}
+			]
+		},
+		"bAllowAnyItem": false
+	},
+	{
+		"Name": "Storage.Stash.Expansion.Gear",
+		"AllowedItemTags":
+		{
+			"GameplayTags": [
+				{
+					"TagName": "Item.Category.Container.Backpack"
+				},
+				{
+					"TagName": "Item.Category.Container.ChestRig"
+				},
+				{
+					"TagName": "Item.Category.Equipment.Armor"
+				},
+				{
+					"TagName": "Item.Category.Equipment.Helmet"
+				}
+			],
+			"ParentTags": [
+				{
+					"TagName": "Item.Category.Container"
+				},
+				{
+					"TagName": "Item.Category"
+				},
+				{
+					"TagName": "Item"
+				},
+				{
+					"TagName": "Item.Category.Equipment"
+				}
+			]
+		},
+		"bAllowAnyItem": false
+	},
+	{
+		"Name": "Storage.Stash.Expansion.Material",
+		"AllowedItemTags":
+		{
+			"GameplayTags": [
+				{
+					"TagName": "Item.Category.Material.Electronics"
+				},
+				{
+					"TagName": "Item.Category.Material.Fuel"
+				},
+				{
+					"TagName": "Item.Category.Material.Household"
+				},
+				{
+					"TagName": "Item.Category.Material.Intel"
+				},
+				{
+					"TagName": "Item.Category.Material.Medical"
+				},
+				{
+					"TagName": "Item.Category.Material.Tool"
+				},
+				{
+					"TagName": "Item.Category.Material.Valuable"
+				}
+			],
+			"ParentTags": [
+				{
+					"TagName": "Item.Category.Material"
+				},
+				{
+					"TagName": "Item.Category"
+				},
+				{
+					"TagName": "Item"
+				}
+			]
+		},
+		"bAllowAnyItem": false
+	},
+	{
+		"Name": "Storage.Stash.Expansion.Medical",
+		"AllowedItemTags":
+		{
+			"GameplayTags": [
+				{
+					"TagName": "Item.Category.Medical.Bandage"
+				},
+				{
+					"TagName": "Item.Category.Medical.Booster"
+				},
+				{
+					"TagName": "Item.Category.Medical.Healing"
+				},
+				{
+					"TagName": "Item.Category.Medical.Painkiller"
+				},
+				{
+					"TagName": "Item.Category.Medical.RepairKit"
+				},
+				{
+					"TagName": "Item.Category.Medical.Surgery"
+				}
+			],
+			"ParentTags": [
+				{
+					"TagName": "Item.Category.Medical"
+				},
+				{
+					"TagName": "Item.Category"
+				},
+				{
+					"TagName": "Item"
+				}
+			]
+		},
+		"bAllowAnyItem": false
+	},
+	{
+		"Name": "Storage.Stash.Expansion.Weapon",
+		"AllowedItemTags":
+		{
+			"GameplayTags": [
+				{
+					"TagName": "Item.Category.Weapon"
+				},
+				{
+					"TagName": "Item.Category.Attachment"
+				}
+			],
+			"ParentTags": []
+		},
+		"bAllowAnyItem": false
+	},
+	{
+		"Name": "Storage.Backpack",
+		"AllowedItemTags":
+		{
+			"GameplayTags": [],
+			"ParentTags": []
+		},
+		"bAllowAnyItem": true
+	},
+	{
+		"Name": "Storage.ChestRig",
+		"AllowedItemTags":
+		{
+			"GameplayTags": [],
+			"ParentTags": []
+		},
+		"bAllowAnyItem": true
+	},
+	{
+		"Name": "Storage.KeyHolder",
+		"AllowedItemTags":
+		{
+			"GameplayTags": [
+				{
+					"TagName": "Item.Category.Key"
+				}
+			],
+			"ParentTags": []
+		},
+		"bAllowAnyItem": false
+	},
+	{
+		"Name": "Storage.LootContainer",
+		"AllowedItemTags":
+		{
+			"GameplayTags": [],
+			"ParentTags": []
+		},
+		"bAllowAnyItem": true
+	},
+	{
+		"Name": "Storage.Pocket",
+		"AllowedItemTags":
+		{
+			"GameplayTags": [],
+			"ParentTags": []
+		},
+		"bAllowAnyItem": true
+	},
+	{
+		"Name": "Storage.SafeBox",
+		"AllowedItemTags":
+		{
+			"GameplayTags": [
+				{
+					"TagName": "Item.Category.Ammo"
+				},
+				{
+					"TagName": "Item.Category.Key"
+				},
+				{
+					"TagName": "Item.Category.Material.Electronics"
+				},
+				{
+					"TagName": "Item.Category.Material.Fuel"
+				},
+				{
+					"TagName": "Item.Category.Material.Household"
+				},
+				{
+					"TagName": "Item.Category.Material.Intel"
+				},
+				{
+					"TagName": "Item.Category.Material.Medical"
+				},
+				{
+					"TagName": "Item.Category.Material.Tool"
+				},
+				{
+					"TagName": "Item.Category.Material.Valuable"
+				},
+				{
+					"TagName": "Item.Category.Medical.Bandage"
+				},
+				{
+					"TagName": "Item.Category.Medical.Booster"
+				},
+				{
+					"TagName": "Item.Category.Medical.Healing"
+				},
+				{
+					"TagName": "Item.Category.Medical.Painkiller"
+				},
+				{
+					"TagName": "Item.Category.Medical.RepairKit"
+				},
+				{
+					"TagName": "Item.Category.Medical.Surgery"
+				}
+			],
+			"ParentTags": [
+				{
+					"TagName": "Item.Category"
+				},
+				{
+					"TagName": "Item"
+				},
+				{
+					"TagName": "Item.Category.Material"
+				},
+				{
+					"TagName": "Item.Category.Medical"
+				}
+			]
+		},
+		"bAllowAnyItem": true
+	}
+]

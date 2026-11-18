@@ -15,13 +15,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_Toothpaste.T_Icon_Collect_Medical_Toothpaste",
     "Weight": 0.15,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15010010008",
     "DisplayName": "Matches",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -33,13 +34,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_Matches.T_Icon_Collect_Household_Matches",
     "Weight": 0.01,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15010010013",
     "DisplayName": "Electric Lighter",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -51,13 +53,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_ElectricLighter.T_Icon_Collect_Household_ElectricLighter",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15010010015",
     "DisplayName": "Mini Hydrogen Battery",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -69,13 +72,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_MiniHydrogenBattery.T_Icon_Collect_Household_MiniHydrogenBattery",
     "Weight": 0.05,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15010050001",
     "DisplayName": "Golden Gazelle",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -87,7 +91,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_GoldenGazelle.T_Icon_Collect_Craftwork_GoldenGazelle",
     "Weight": 2.9,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010001",
@@ -105,7 +110,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_PrecisionToolSet.T_Icon_Collect_Tool_PrecisionToolSet",
     "Weight": 1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010002",
@@ -123,7 +129,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_WaterproofTape.T_Icon_Collect_Tool_WaterproofTape",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010003",
@@ -141,7 +148,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_DuctTape.T_Icon_Collect_Tool_DuctTape",
     "Weight": 0.05,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010004",
@@ -159,7 +167,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_PaintBrush.T_Icon_Collect_Tool_PaintBrush",
     "Weight": 0.05,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010005",
@@ -177,7 +186,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_Screwdriver.T_Icon_Collect_Tool_Screwdriver",
     "Weight": 0.15,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010006",
@@ -195,7 +205,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_Multitool.T_Icon_Collect_Tool_Multitool",
     "Weight": 0.2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010007",
@@ -213,7 +224,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_ElectricBreachingHammer.T_Icon_Collect_Tool_ElectricBreachingHammer",
     "Weight": 2.2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010008",
@@ -231,7 +243,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_WoodBoard.T_Icon_Collect_Tool_WoodBoard",
     "Weight": 0.6,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010010",
@@ -249,7 +262,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_SonicDistanceTapeMeasure.T_Icon_Collect_Tool_SonicDistanceTapeMeasure",
     "Weight": 0.15,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010012",
@@ -267,7 +281,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_Wire.T_Icon_Collect_Tool_Wire",
     "Weight": 0.2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010014",
@@ -285,7 +300,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_SetSquare.T_Icon_Collect_Tool_SetSquare",
     "Weight": 0.8,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010015",
@@ -303,7 +319,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_PackOfCement.T_Icon_Collect_Tool_PackOfCement",
     "Weight": 4.52,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010016",
@@ -321,7 +338,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_BucketOfPaint.T_Icon_Collect_Tool_BucketOfPaint",
     "Weight": 4.52,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010017",
@@ -339,7 +357,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_PortableHydraulicWrench.T_Icon_Collect_Tool_PortableHydraulicWrench",
     "Weight": 0.5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010018",
@@ -357,7 +376,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_HammerDrill.T_Icon_Collect_Tool_HammerDrill",
     "Weight": 4.98,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010019",
@@ -375,7 +395,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_NeedleNosePliers.T_Icon_Collect_Tool_NeedleNosePliers",
     "Weight": 0.2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010020",
@@ -393,7 +414,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_VoltageTester.T_Icon_Collect_Tool_VoltageTester",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010021",
@@ -411,7 +433,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_AngleGrinder.T_Icon_Collect_Tool_AngleGrinder",
     "Weight": 2.4,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010023",
@@ -429,7 +452,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_HighPrecisionDigitalCaliper.T_Icon_Collect_Tool_HighPrecisionDigitalCaliper",
     "Weight": 0.45,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010024",
@@ -447,7 +471,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_HighPowerCrusher.T_Icon_Collect_Tool_HighPowerCrusher",
     "Weight": 0.9,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010025",
@@ -465,7 +490,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_PolymerFabric.T_Icon_Collect_Tool_PolymerFabric",
     "Weight": 0.08,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010026",
@@ -483,7 +509,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_CorrugatedTube.T_Icon_Collect_Tool_CorrugatedTube",
     "Weight": 0.6,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010027",
@@ -501,7 +528,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_AnalogThermometer.T_Icon_Collect_Tool_AnalogThermometer",
     "Weight": 0.3,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010028",
@@ -519,7 +547,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_Fuel.T_Icon_Collect_Tool_Fuel",
     "Weight": 2.9,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010030",
@@ -537,7 +566,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_SprayPaint.T_Icon_Collect_Tool_SprayPaint",
     "Weight": 0.4,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010031",
@@ -555,7 +585,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_ReinforcedCarbonFiberboard.T_Icon_Collect_Tool_ReinforcedCarbonFiberboard",
     "Weight": 3.73,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010032",
@@ -573,7 +604,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_LEDLight.T_Icon_Collect_Tool_LEDLight",
     "Weight": 0.45,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010033",
@@ -591,7 +623,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_RocketFuel.T_Icon_Collect_Tool_RocketFuel",
     "Weight": 21.72,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010034",
@@ -609,7 +642,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_BasicFuel.T_Icon_Collect_Tool_BasicFuel",
     "Weight": 0.45,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010035",
@@ -627,7 +661,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_PremiumFuel.T_Icon_Collect_Tool_PremiumFuel",
     "Weight": 0.45,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010036",
@@ -645,7 +680,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_FuelCell.T_Icon_Collect_Tool_FuelCell",
     "Weight": 8.14,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020010037",
@@ -663,7 +699,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_GasTank.T_Icon_Collect_Tool_GasTank",
     "Weight": 4.73,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020040001",
@@ -681,7 +718,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_ToolKit.T_Icon_Collect_Tool_ToolKit",
     "Weight": 1.45,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020040002",
@@ -699,7 +737,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_AramidFiber.T_Icon_Collect_Tool_AramidFiber",
     "Weight": 1.61,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020040003",
@@ -717,7 +756,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_Manometer.T_Icon_Collect_Tool_Manometer",
     "Weight": 0.8,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020040004",
@@ -735,7 +775,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_Leveler.T_Icon_Collect_Tool_Leveler",
     "Weight": 1.2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020050001",
@@ -753,7 +794,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_SpinningHandsaw.T_Icon_Collect_Tool_SpinningHandsaw",
     "Weight": 3.08,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020050002",
@@ -771,7 +813,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_CordlessPortableDrill.T_Icon_Collect_Tool_CordlessPortableDrill",
     "Weight": 0.86,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020050003",
@@ -789,7 +832,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_PolyethyleneFiber.T_Icon_Collect_Tool_PolyethyleneFiber",
     "Weight": 0.52,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020050004",
@@ -807,7 +851,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_CeramicArmor.T_Icon_Collect_Tool_CeramicArmor",
     "Weight": 1.36,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020050005",
@@ -825,7 +870,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_SpecialSteel.T_Icon_Collect_Tool_SpecialSteel",
     "Weight": 2.49,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020050006",
@@ -843,13 +889,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_TitaniumAlloy.T_Icon_Collect_Tool_TitaniumAlloy",
     "Weight": 2.04,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020050007",
     "DisplayName": "Capacitor",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -861,13 +908,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_Capacitor.T_Icon_Collect_Electronic_Capacitor",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15020050008",
     "DisplayName": "Relay",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -879,13 +927,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_Relay.T_Icon_Collect_Electronic_Relay",
     "Weight": 0.36,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030010001",
     "DisplayName": "Military Power Bank",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -897,13 +946,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_MilitaryPowerBank.T_Icon_Collect_Electronic_MilitaryPowerBank",
     "Weight": 0.9,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030010002",
     "DisplayName": "Lithium Battery",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -915,13 +965,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_LithiumBattery.T_Icon_Collect_Electronic_LithiumBattery",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030010007",
     "DisplayName": "DVD Drive",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -933,13 +984,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_DVDDrive.T_Icon_Collect_Electronic_DVDDrive",
     "Weight": 0.6,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030010008",
     "DisplayName": "Audio Player",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -951,13 +1003,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_AudioPlayer.T_Icon_Collect_Electronic_AudioPlayer",
     "Weight": 0.18,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030010009",
     "DisplayName": "Mouse",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -969,13 +1022,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_Mouse.T_Icon_Collect_Electronic_Mouse",
     "Weight": 0.08,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030010011",
     "DisplayName": "Power",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -987,13 +1041,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_Power.T_Icon_Collect_Electronic_Power",
     "Weight": 2.6,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030010012",
     "DisplayName": "Video Camera",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1005,13 +1060,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_VideoCamera.T_Icon_Collect_Electronic_VideoCamera",
     "Weight": 2.35,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030010013",
     "DisplayName": "Printed Circuit Board",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1023,13 +1079,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_PrintedCircuitBoard.T_Icon_Collect_Electronic_PrintedCircuitBoard",
     "Weight": 0.3,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030010014",
     "DisplayName": "Keyboard",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1041,13 +1098,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_Keyboard.T_Icon_Collect_Electronic_Keyboard",
     "Weight": 1.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030010018",
     "DisplayName": "Air-Cooled Heat Sink",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1059,13 +1117,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_AirCooledHeatSink.T_Icon_Collect_Electronic_AirCooledHeatSink",
     "Weight": 0.4,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030010019",
     "DisplayName": "HDD",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1077,13 +1136,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_HDD.T_Icon_Collect_Electronic_HDD",
     "Weight": 0.25,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030040001",
     "DisplayName": "Lens",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1095,13 +1155,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_Lens.T_Icon_Collect_Electronic_Lens",
     "Weight": 0.45,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030040002",
     "DisplayName": "Camera",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1113,13 +1174,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_Camera.T_Icon_Collect_Electronic_Camera",
     "Weight": 0.72,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030040003",
     "DisplayName": "CPU",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1131,13 +1193,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_CPU.T_Icon_Collect_Electronic_CPU",
     "Weight": 0.07,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030040005",
     "DisplayName": "SSD",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1149,13 +1212,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_SSD.T_Icon_Collect_Electronic_SSD",
     "Weight": 0.04,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030040006",
     "DisplayName": "RAM",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1167,13 +1231,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_RAM.T_Icon_Collect_Electronic_RAM",
     "Weight": 0.07,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030040007",
     "DisplayName": "ASOS Motherboard",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1185,13 +1250,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_ASOSMotherboard.T_Icon_Collect_Electronic_ASOSMotherboard",
     "Weight": 2.31,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030040010",
     "DisplayName": "LCD Screen",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1203,13 +1269,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_LCDScreen.T_Icon_Collect_Electronic_LCDScreen",
     "Weight": 1.81,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030040011",
     "DisplayName": "UHF Card Reader",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1221,13 +1288,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_UHFCardReader.T_Icon_Collect_Electronic_UHFCardReader",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030040012",
     "DisplayName": "Radio",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1239,13 +1307,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_Radio.T_Icon_Collect_Electronic_Radio",
     "Weight": 0.27,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030040013",
     "DisplayName": "Cell Phone",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1257,13 +1326,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_CellPhone.T_Icon_Collect_Electronic_CellPhone",
     "Weight": 0.02,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030040014",
     "DisplayName": "ECM Jammer",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1275,13 +1345,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_ECMJammer.T_Icon_Collect_Electronic_ECMJammer",
     "Weight": 0.27,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030050001",
     "DisplayName": "Graphics Card",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1293,13 +1364,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_GraphicsCard.T_Icon_Collect_Electronic_GraphicsCard",
     "Weight": 1.43,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030050002",
     "DisplayName": "Military UAV",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1311,13 +1383,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_MilitaryUAV.T_Icon_Collect_Electronic_MilitaryUAV",
     "Weight": 0.87,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030050003",
     "DisplayName": "Programmable Processor",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1329,13 +1402,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_ProgrammableProcessor.T_Icon_Collect_Electronic_ProgrammableProcessor",
     "Weight": 0.27,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030050004",
     "DisplayName": "Military Radio",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1347,13 +1421,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_MilitaryRadio.T_Icon_Collect_Electronic_MilitaryRadio",
     "Weight": 5.34,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030050005",
     "DisplayName": "HiFi Sound Card",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1365,13 +1440,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_HiFiSoundCard.T_Icon_Collect_Electronic_HiFiSoundCard",
     "Weight": 1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030050006",
     "DisplayName": "Digital Camera",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1383,13 +1459,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_DigitalCamera.T_Icon_Collect_Electronic_DigitalCamera",
     "Weight": 0.36,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030050007",
     "DisplayName": "Laptop",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1401,13 +1478,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_Laptop.T_Icon_Collect_Electronic_Laptop",
     "Weight": 2.26,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030050008",
     "DisplayName": "Blade Server",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1419,13 +1497,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_BladeServer.T_Icon_Collect_Electronic_BladeServer",
     "Weight": 6.56,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030050011",
     "DisplayName": "GS5 Controller",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1437,13 +1516,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_GS5Controller.T_Icon_Collect_Electronic_GS5Controller",
     "Weight": 0.36,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030050012",
     "DisplayName": "High-Speed Disk Array",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1455,13 +1535,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_HighSpeedDiskArray.T_Icon_Collect_Electronic_HighSpeedDiskArray",
     "Weight": 4.71,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030050013",
     "DisplayName": "G.T.I. SATCOM Antenna",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1473,13 +1554,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_GTISATCOMAntenna.T_Icon_Collect_Electronic_GTISATCOMAntenna",
     "Weight": 13.57,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030050014",
     "DisplayName": "Flight Recorder",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1491,13 +1573,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_FlightRecorder.T_Icon_Collect_Electronic_FlightRecorder",
     "Weight": 15,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030050016",
     "DisplayName": "Solar Panel",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1509,7 +1592,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_SolarPanel.T_Icon_Collect_Electronic_SolarPanel",
     "Weight": 2.26,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030050017",
@@ -1527,13 +1611,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_MilitaryShell.T_Icon_Collect_Tool_MilitaryShell",
     "Weight": 20.15,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030050018",
     "DisplayName": "Military Control Terminal",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1545,7 +1630,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_MilitaryControlTerminal.T_Icon_Collect_Electronic_MilitaryControlTerminal",
     "Weight": 0.17,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15030050019",
@@ -1563,13 +1649,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_MilitaryExplosive.T_Icon_Collect_Tool_MilitaryExplosive",
     "Weight": 0.91,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15040010003",
     "DisplayName": "Ancient Sphinx Statue",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1581,13 +1668,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_AncientSphinxStatue.T_Icon_Collect_Craftwork_AncientSphinxStatue",
     "Weight": 3.2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15040010007",
     "DisplayName": "Card - Jack",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1599,13 +1687,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_CardJack.T_Icon_Collect_Household_CardJack",
     "Weight": 0.001,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15040010008",
     "DisplayName": "Card - Queen",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1617,13 +1706,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_CardQueen.T_Icon_Collect_Household_CardQueen",
     "Weight": 0.001,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15040010009",
     "DisplayName": "Card - King",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1635,7 +1725,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_CardKing.T_Icon_Collect_Household_CardKing",
     "Weight": 0.001,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15040010012",
@@ -1653,13 +1744,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_Socket.T_Icon_Collect_Tool_Socket",
     "Weight": 0.2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15040010014",
     "DisplayName": "Ahsarah Glamour Hookah",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1671,13 +1763,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_AhsarahGlamourHookah.T_Icon_Collect_Craftwork_AhsarahGlamourHookah",
     "Weight": 0.72,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15040010015",
     "DisplayName": "Spy Pen",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1689,7 +1782,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_SpyPen.T_Icon_Collect_Electronic_SpyPen",
     "Weight": 0.5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15040010016",
@@ -1707,7 +1801,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_NetworkCable.T_Icon_Collect_Tool_NetworkCable",
     "Weight": 0.6,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15040010017",
@@ -1725,7 +1820,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_Gunpowder.T_Icon_Collect_Tool_Gunpowder",
     "Weight": 0.54,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15040010019",
@@ -1743,7 +1839,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_ETypeCanister.T_Icon_Collect_Medical_ETypeCanister",
     "Weight": 0.36,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15040010021",
@@ -1761,7 +1858,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_FirearmParts.T_Icon_Collect_Tool_FirearmParts",
     "Weight": 0.5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15040010022",
@@ -1779,7 +1877,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_SocketAdapter.T_Icon_Collect_Tool_SocketAdapter",
     "Weight": 0.12,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15040010023",
@@ -1797,7 +1896,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_MobileCable.T_Icon_Collect_Tool_MobileCable",
     "Weight": 1.88,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15040040007",
@@ -1815,13 +1915,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_EVBattery.T_Icon_Collect_Tool_EVBattery",
     "Weight": 9.23,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15040050002",
     "DisplayName": "Bust of Claudius",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1833,13 +1934,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_BustOfClaudius.T_Icon_Collect_Craftwork_BustOfClaudius",
     "Weight": 1.09,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15040050003",
     "DisplayName": "Damaged Thermal Imager",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -1851,7 +1953,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_DamagedThermalImager.T_Icon_Collect_Electronic_DamagedThermalImager",
     "Weight": 0.83,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060010001",
@@ -1869,7 +1972,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_SalineSolution.T_Icon_Collect_Medical_SalineSolution",
     "Weight": 0.6,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060010002",
@@ -1887,7 +1991,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_SurgicalForceps.T_Icon_Collect_Medical_SurgicalForceps",
     "Weight": 0.2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060010003",
@@ -1905,7 +2010,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_SmallVial.T_Icon_Collect_Medical_SmallVial",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060010004",
@@ -1923,7 +2029,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_ForeheadThermometer.T_Icon_Collect_Medical_ForeheadThermometer",
     "Weight": 0.58,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060010006",
@@ -1941,7 +2048,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_Stethoscope.T_Icon_Collect_Medical_Stethoscope",
     "Weight": 0.05,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060010007",
@@ -1959,7 +2067,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_MedicalAlcohol.T_Icon_Collect_Medical_MedicalAlcohol",
     "Weight": 0.72,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060010008",
@@ -1977,7 +2086,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_SurgicalScissors.T_Icon_Collect_Medical_SurgicalScissors",
     "Weight": 0.06,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060010009",
@@ -1995,7 +2105,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_SurgicalGloves.T_Icon_Collect_Medical_SurgicalGloves",
     "Weight": 0.01,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060010010",
@@ -2013,7 +2124,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_Injector.T_Icon_Collect_Medical_Injector",
     "Weight": 0.05,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060010012",
@@ -2031,7 +2143,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_InfusionSet.T_Icon_Collect_Medical_InfusionSet",
     "Weight": 0.25,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060040001",
@@ -2049,7 +2162,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_LEDX.T_Icon_Collect_Medical_LEDX",
     "Weight": 0.36,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060040002",
@@ -2067,7 +2181,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_BloodPressureMeter.T_Icon_Collect_Medical_BloodPressureMeter",
     "Weight": 1.27,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060040003",
@@ -2085,7 +2200,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_Oximeter.T_Icon_Collect_Medical_Oximeter",
     "Weight": 1.46,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060040004",
@@ -2103,13 +2219,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_Ventilator.T_Icon_Collect_Medical_Ventilator",
     "Weight": 1.09,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060080001",
     "DisplayName": "Apple",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2121,13 +2238,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_Apple.T_Icon_Collect_Household_Apple",
     "Weight": 0.4,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060080002",
     "DisplayName": "Yogurt",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2139,13 +2257,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_Yogurt.T_Icon_Collect_Household_Yogurt",
     "Weight": 0.25,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060080003",
     "DisplayName": "Basic Protein Powder",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2157,13 +2276,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_BasicProteinPowder.T_Icon_Collect_Household_BasicProteinPowder",
     "Weight": 2.3,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060080004",
     "DisplayName": "Sugar Free Energy Bar",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2175,13 +2295,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_SugarFreeEnergyBar.T_Icon_Collect_Household_SugarFreeEnergyBar",
     "Weight": 0.05,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060080005",
     "DisplayName": "Lemon Tea",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2193,13 +2314,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_LemonTea.T_Icon_Collect_Household_LemonTea",
     "Weight": 0.27,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060080006",
     "DisplayName": "Purified Water",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2211,13 +2333,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_PurifiedWater.T_Icon_Collect_Household_PurifiedWater",
     "Weight": 0.6,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060080007",
     "DisplayName": "Crispy Noodles",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2229,13 +2352,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_CrispyNoodles.T_Icon_Collect_Household_CrispyNoodles",
     "Weight": 0.05,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060080008",
     "DisplayName": "Orange Energy Gel",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2247,13 +2371,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_OrangeEnergyGel.T_Icon_Collect_Household_OrangeEnergyGel",
     "Weight": 0.05,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060080009",
     "DisplayName": "Field Energy Bar",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2265,13 +2390,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_FieldEnergyBar.T_Icon_Collect_Household_FieldEnergyBar",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060080010",
     "DisplayName": "Fried Noodles",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2283,13 +2409,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_FriedNoodles.T_Icon_Collect_Household_FriedNoodles",
     "Weight": 0.27,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060080011",
     "DisplayName": "Coke",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2301,13 +2428,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_Coke.T_Icon_Collect_Household_Coke",
     "Weight": 0.27,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060080013",
     "DisplayName": "Canned Ration",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2319,13 +2447,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_CannedRation.T_Icon_Collect_Household_CannedRation",
     "Weight": 0.31,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060080014",
     "DisplayName": "Coffee",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2337,13 +2466,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_Coffee.T_Icon_Collect_Household_Coffee",
     "Weight": 0.27,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060080015",
     "DisplayName": "Olivia Champagne",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2355,13 +2485,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_OliviaChampagne.T_Icon_Collect_Household_OliviaChampagne",
     "Weight": 0.8,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15060080016",
     "DisplayName": "Soy Protein Powder Packet",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2373,13 +2504,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_SoyProteinPowderPacket.T_Icon_Collect_Household_SoyProteinPowderPacket",
     "Weight": 0.45,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15070010001",
     "DisplayName": "Flash Drive",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2391,13 +2523,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_FlashDrive.T_Icon_Collect_Electronic_FlashDrive",
     "Weight": 0.01,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15070010002",
     "DisplayName": "Memory Card",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2409,13 +2542,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_MemoryCard.T_Icon_Collect_Electronic_MemoryCard",
     "Weight": 0.01,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15070010005",
     "DisplayName": "Architectural Drawing 1",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2427,13 +2561,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_ArchitecturalDrawing1.T_Icon_Collect_Intel_ArchitecturalDrawing1",
     "Weight": 0.01,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15070010006",
     "DisplayName": "Architectural Drawing 2",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2445,13 +2580,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_ArchitecturalDrawing2.T_Icon_Collect_Intel_ArchitecturalDrawing2",
     "Weight": 0.01,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15070010007",
     "DisplayName": "Architectural Drawing 3",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2463,13 +2599,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_ArchitecturalDrawing3.T_Icon_Collect_Intel_ArchitecturalDrawing3",
     "Weight": 0.01,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15070010008",
     "DisplayName": "Architectural Drawing 4",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2481,13 +2618,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_ArchitecturalDrawing4.T_Icon_Collect_Intel_ArchitecturalDrawing4",
     "Weight": 0.01,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15070010009",
     "DisplayName": "Architectural Drawing 5",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2499,13 +2637,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_ArchitecturalDrawing5.T_Icon_Collect_Intel_ArchitecturalDrawing5",
     "Weight": 0.01,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15070040001",
     "DisplayName": "Data: Design Blueprints",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2517,13 +2656,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_DataDesignBlueprints.T_Icon_Collect_Intel_DataDesignBlueprints",
     "Weight": 0.01,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15070040002",
     "DisplayName": "Data: Trade Documents",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2535,13 +2675,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_DataTradeDocuments.T_Icon_Collect_Intel_DataTradeDocuments",
     "Weight": 0.09,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15070040003",
     "DisplayName": "Experimental Data",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2553,13 +2694,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_ExperimentalData.T_Icon_Collect_Intel_ExperimentalData",
     "Weight": 0.04,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15070050001",
     "DisplayName": "Quantum Storage",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2571,13 +2713,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_QuantumStorage.T_Icon_Collect_Intel_QuantumStorage",
     "Weight": 0.05,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15070050002",
     "DisplayName": "Data: Military Intel",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2589,13 +2732,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_DataMilitaryIntel.T_Icon_Collect_Intel_DataMilitaryIntel",
     "Weight": 0.09,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15070050003",
     "DisplayName": "Intel Document",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2607,13 +2751,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_IntelDocument.T_Icon_Collect_Intel_IntelDocument",
     "Weight": 0.22,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080010003",
     "DisplayName": "Djembe",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2625,13 +2770,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_Djembe.T_Icon_Collect_Craftwork_Djembe",
     "Weight": 4.5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080010004",
     "DisplayName": "Solar Dish",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2643,13 +2789,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_SolarDish.T_Icon_Collect_Craftwork_SolarDish",
     "Weight": 0.2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080040001",
     "DisplayName": "Spinosaurus Claw Fossil",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2661,13 +2808,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_SpinosaurusClawFossil.T_Icon_Collect_Craftwork_SpinosaurusClawFossil",
     "Weight": 0.93,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080040002",
     "DisplayName": "Cutlass",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2679,13 +2827,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_Cutlass.T_Icon_Collect_Craftwork_Cutlass",
     "Weight": 1.7,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080040003",
     "DisplayName": "Antler Wall Decoration",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2697,13 +2846,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_AntlerWallDecoration.T_Icon_Collect_Craftwork_AntlerWallDecoration",
     "Weight": 0.72,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080040004",
     "DisplayName": "Bullet Pendant",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2715,13 +2865,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_BulletPendant.T_Icon_Collect_Craftwork_BulletPendant",
     "Weight": 0.01,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080040005",
     "DisplayName": "African Wood Sculpture",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2733,13 +2884,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_AfricanWoodSculpture.T_Icon_Collect_Craftwork_AfricanWoodSculpture",
     "Weight": 1.4,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050001",
     "DisplayName": "Empress Earrings",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2751,13 +2903,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_EmpressEarrings.T_Icon_Collect_Craftwork_EmpressEarrings",
     "Weight": 0.18,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050002",
     "DisplayName": "Pure Gold Lighter",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2769,13 +2922,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_PureGoldLighter.T_Icon_Collect_Household_PureGoldLighter",
     "Weight": 0.41,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050003",
     "DisplayName": "Smoothbore Gun Exhibit",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2787,13 +2941,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_SmoothboreGunExhibit.T_Icon_Collect_Craftwork_SmoothboreGunExhibit",
     "Weight": 4.11,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050004",
     "DisplayName": "Merit Medal",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2805,13 +2960,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_MeritMedal.T_Icon_Collect_Craftwork_MeritMedal",
     "Weight": 0.11,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050006",
     "DisplayName": "Heart of Africa",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2823,13 +2979,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_HeartOfAfrica.T_Icon_Collect_Craftwork_HeartOfAfrica",
     "Weight": 0.62,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050007",
     "DisplayName": "Rusty Pirate Copper Coin",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2841,13 +2998,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_RustyPirateCopperCoin.T_Icon_Collect_Craftwork_RustyPirateCopperCoin",
     "Weight": 0.2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050008",
     "DisplayName": "Weird Pirate Silver Coin",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2859,13 +3017,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_WeirdPirateSilverCoin.T_Icon_Collect_Craftwork_WeirdPirateSilverCoin",
     "Weight": 0.68,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050009",
     "DisplayName": "Shiny Pirate Gold Coin",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2877,13 +3036,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_ShinyPirateGoldCoin.T_Icon_Collect_Craftwork_ShinyPirateGoldCoin",
     "Weight": 0.71,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050010",
     "DisplayName": "999.9 Gold Bar",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2895,13 +3055,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_999_9GoldBar.T_Icon_Collect_Craftwork_999_9GoldBar",
     "Weight": 4.25,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050011",
     "DisplayName": "Ancient Pirate Telescope",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2913,13 +3074,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_AncientPirateTelescope.T_Icon_Collect_Craftwork_AncientPirateTelescope",
     "Weight": 0.83,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050012",
     "DisplayName": "Dancing Girl - Charm",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2931,13 +3093,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_DancingGirlCharm.T_Icon_Collect_Craftwork_DancingGirlCharm",
     "Weight": 0.45,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050013",
     "DisplayName": "Reis's Music Scorebook",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2949,13 +3112,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_ReissMusicScorebook.T_Icon_Collect_Intel_ReissMusicScorebook",
     "Weight": 0.22,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050014",
     "DisplayName": "Saeed's Pocket Watch",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2967,13 +3131,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_SaeedsPocketWatch.T_Icon_Collect_Craftwork_SaeedsPocketWatch",
     "Weight": 0.33,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050015",
     "DisplayName": "Ahsarah Specialty Wine Glass",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -2985,13 +3150,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_AhsarahSpecialtyWineGlass.T_Icon_Collect_Craftwork_AhsarahSpecialtyWineGlass",
     "Weight": 0.13,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050016",
     "DisplayName": "Ahsarah Specialty Flask",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3003,13 +3169,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_AhsarahSpecialtyFlask.T_Icon_Collect_Craftwork_AhsarahSpecialtyFlask",
     "Weight": 1.27,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050017",
     "DisplayName": "Ahsarah Specialty Ceramics",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3021,13 +3188,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_AhsarahSpecialtyCeramics.T_Icon_Collect_Craftwork_AhsarahSpecialtyCeramics",
     "Weight": 3.75,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050018",
     "DisplayName": "Gold Crest",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3039,13 +3207,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_GoldCrest.T_Icon_Collect_Craftwork_GoldCrest",
     "Weight": 0.73,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050019",
     "DisplayName": "Hotel Poster",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3057,13 +3226,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_HotelPoster.T_Icon_Collect_Household_HotelPoster",
     "Weight": 0.05,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050020",
     "DisplayName": "Ahsarah News Weekly",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3075,13 +3245,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_AhsarahNewsWeekly.T_Icon_Collect_Household_AhsarahNewsWeekly",
     "Weight": 0.25,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050021",
     "DisplayName": "Ahsarah Fashion Weekly",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3093,13 +3264,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_AhsarahFashionWeekly.T_Icon_Collect_Household_AhsarahFashionWeekly",
     "Weight": 0.23,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050022",
     "DisplayName": "Ahsarah Entertainment Monthly",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3111,13 +3283,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_AhsarahEntertainmentMonthly.T_Icon_Collect_Household_AhsarahEntertainmentMonthly",
     "Weight": 0.25,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050023",
     "DisplayName": "Basic Ammo Production Part",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3129,13 +3302,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_BasicAmmoProductionPart.T_Icon_Collect_Craftwork_BasicAmmoProductionPart",
     "Weight": 0.45,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050024",
     "DisplayName": "Intermediate Ammo Production Part",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3147,13 +3321,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_IntermediateAmmoProductionPart.T_Icon_Collect_Craftwork_IntermediateAmmoProductionPart",
     "Weight": 1.09,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050025",
     "DisplayName": "Premium Ammo Production Part",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3165,13 +3340,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_PremiumAmmoProductionPart.T_Icon_Collect_Craftwork_PremiumAmmoProductionPart",
     "Weight": 1.52,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050026",
     "DisplayName": "Delta Force: Black Hawk Down - Team Sabre",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3183,13 +3359,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_DeltaForceBlackHawkDownTeamSabre.T_Icon_Collect_Household_DeltaForceBlackHawkDownTeamSabre",
     "Weight": 0.05,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050027",
     "DisplayName": "Delta Force: Task Force Dagger",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3201,13 +3378,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_DeltaForceTaskForceDagger.T_Icon_Collect_Household_DeltaForceTaskForceDagger",
     "Weight": 0.05,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050030",
     "DisplayName": "MandelBrick Supercomputing Unit",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3219,13 +3397,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_MandelBrickSupercomputingUnit.T_Icon_Collect_Electronic_MandelBrickSupercomputingUnit",
     "Weight": 4.52,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050031",
     "DisplayName": "Portable Military Radar",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3237,13 +3416,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_PortableMilitaryRadar.T_Icon_Collect_Electronic_PortableMilitaryRadar",
     "Weight": 9.5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050032",
     "DisplayName": "Military Information Terminal",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3255,13 +3435,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_MilitaryInformationTerminal.T_Icon_Collect_Electronic_MilitaryInformationTerminal",
     "Weight": 2.71,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050033",
     "DisplayName": "Military Satellite Communication Device",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3273,13 +3454,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_MilitarySatelliteCommunicationDevice.T_Icon_Collect_Electronic_MilitarySatelliteCommunicationDevice",
     "Weight": 1.99,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050034",
     "DisplayName": "SLR Camera",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3291,13 +3473,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_SLRCamera.T_Icon_Collect_Electronic_SLRCamera",
     "Weight": 1.09,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050035",
     "DisplayName": "Military Binoculars",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3309,13 +3492,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_MilitaryBinoculars.T_Icon_Collect_Electronic_MilitaryBinoculars",
     "Weight": 0.46,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050036",
     "DisplayName": "Military Thermal Imaging Device",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3327,13 +3511,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_MilitaryThermalImagingDevice.T_Icon_Collect_Electronic_MilitaryThermalImagingDevice",
     "Weight": 1.81,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050037",
     "DisplayName": "Wide-Angle Lens",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3345,13 +3530,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_WideAngleLens.T_Icon_Collect_Electronic_WideAngleLens",
     "Weight": 0.63,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050038",
     "DisplayName": "Professional Sound Card",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3363,13 +3549,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_ProfessionalSoundCard.T_Icon_Collect_Electronic_ProfessionalSoundCard",
     "Weight": 1.21,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050039",
     "DisplayName": "Electronic Thermometer",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3381,13 +3568,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_ElectronicThermometer.T_Icon_Collect_Electronic_ElectronicThermometer",
     "Weight": 0.5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050040",
     "DisplayName": "Battle Tank Model",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3399,13 +3587,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_BattleTankModel.T_Icon_Collect_Craftwork_BattleTankModel",
     "Weight": 3.35,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050041",
     "DisplayName": "Infantry Fighting Vehicle Model",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3417,13 +3606,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_InfantryFightingVehicleModel.T_Icon_Collect_Craftwork_InfantryFightingVehicleModel",
     "Weight": 2.35,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050042",
     "DisplayName": "Luxury Mechanical Watch",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3435,13 +3625,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_LuxuryMechanicalWatch.T_Icon_Collect_Craftwork_LuxuryMechanicalWatch",
     "Weight": 0.16,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050043",
     "DisplayName": "Ceremony Dagger",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3453,13 +3644,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_CeremonyDagger.T_Icon_Collect_Craftwork_CeremonyDagger",
     "Weight": 0.75,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050044",
     "DisplayName": "Top Secret Server",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3471,13 +3663,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_TopSecretServer.T_Icon_Collect_Intel_TopSecretServer",
     "Weight": 5.52,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050045",
     "DisplayName": "Encrypted Router",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3489,13 +3682,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_EncryptedRouter.T_Icon_Collect_Intel_EncryptedRouter",
     "Weight": 2.17,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050046",
     "DisplayName": "Card - 10",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3507,13 +3701,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_Card10.T_Icon_Collect_Household_Card10",
     "Weight": 0.001,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050047",
     "DisplayName": "Card - 9",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3525,13 +3720,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_Card9.T_Icon_Collect_Household_Card9",
     "Weight": 0.001,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050048",
     "DisplayName": "Card - 8",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3543,13 +3739,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_Card8.T_Icon_Collect_Household_Card8",
     "Weight": 0.001,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050049",
     "DisplayName": "Card - 7",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3561,13 +3758,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_Card7.T_Icon_Collect_Household_Card7",
     "Weight": 0.001,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050050",
     "DisplayName": "Card - 6",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3579,13 +3777,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_Card6.T_Icon_Collect_Household_Card6",
     "Weight": 0.001,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050051",
     "DisplayName": "Card - 5",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3597,13 +3796,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_Card5.T_Icon_Collect_Household_Card5",
     "Weight": 0.001,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050052",
     "DisplayName": "Card - 4",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3615,13 +3815,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_Card4.T_Icon_Collect_Household_Card4",
     "Weight": 0.001,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050053",
     "DisplayName": "Card - 3",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3633,13 +3834,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_Card3.T_Icon_Collect_Household_Card3",
     "Weight": 0.001,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050054",
     "DisplayName": "Card - 2",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3651,13 +3853,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_Card2.T_Icon_Collect_Household_Card2",
     "Weight": 0.001,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050055",
     "DisplayName": "Card - Ace",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3669,13 +3872,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_CardAce.T_Icon_Collect_Household_CardAce",
     "Weight": 0.001,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050056",
     "DisplayName": "Document Fragment",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3687,7 +3891,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_DocumentFragment.T_Icon_Collect_Intel_DocumentFragment",
     "Weight": 0.01,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050057",
@@ -3705,7 +3910,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_SterileDressingPack.T_Icon_Collect_Medical_SterileDressingPack",
     "Weight": 0.5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050058",
@@ -3723,13 +3929,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_AutomatedExternalDefibrillator.T_Icon_Collect_Medical_AutomatedExternalDefibrillator",
     "Weight": 1.36,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050059",
     "DisplayName": "Card - Small Joker",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3741,13 +3948,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_CardSmallJoker.T_Icon_Collect_Household_CardSmallJoker",
     "Weight": 0.001,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050060",
     "DisplayName": "Card - Big Joker",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3759,13 +3967,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_CardBigJoker.T_Icon_Collect_Household_CardBigJoker",
     "Weight": 0.001,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050061",
     "DisplayName": "Cloud Storage Array",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3777,13 +3986,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_CloudStorageArray.T_Icon_Collect_Intel_CloudStorageArray",
     "Weight": 4,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050062",
     "DisplayName": "Array Server",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3795,13 +4005,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_ArrayServer.T_Icon_Collect_Intel_ArrayServer",
     "Weight": 10,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050063",
     "DisplayName": "Haavk Confidential Files",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3813,13 +4024,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_HaavkConfidentialFiles.T_Icon_Collect_Intel_HaavkConfidentialFiles",
     "Weight": 0.09,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050064",
     "DisplayName": "Ahsarah Guard Confidential Files",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3831,7 +4043,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_AhsarahGuardConfidentialFiles.T_Icon_Collect_Intel_AhsarahGuardConfidentialFiles",
     "Weight": 0.09,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050065",
@@ -3849,13 +4062,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_BoneSaw.T_Icon_Collect_Medical_BoneSaw",
     "Weight": 2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050066",
     "DisplayName": "Robot Cleaner",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3867,13 +4081,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_RobotCleaner.T_Icon_Collect_Household_RobotCleaner",
     "Weight": 5.6,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050067",
     "DisplayName": "High-Power Vacuum Cleaner",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3885,13 +4100,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_HighPowerVacuumCleaner.T_Icon_Collect_Household_HighPowerVacuumCleaner",
     "Weight": 4.8,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050068",
     "DisplayName": "Capsule Coffee Machine Set",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3903,13 +4119,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_CapsuleCoffeeMachineSet.T_Icon_Collect_Household_CapsuleCoffeeMachineSet",
     "Weight": 3.5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050069",
     "DisplayName": "Premium Coffee Beans",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3921,13 +4138,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_PremiumCoffeeBeans.T_Icon_Collect_Household_PremiumCoffeeBeans",
     "Weight": 0.5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050070",
     "DisplayName": "Delta Force: Black Hawk Down (Disc Ver.)",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3939,13 +4157,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_DeltaForceBlackHawkDownDiscVer.T_Icon_Collect_Household_DeltaForceBlackHawkDownDiscVer",
     "Weight": 0.15,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050071",
     "DisplayName": "Boxed Drip Coffee",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3957,13 +4176,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_BoxedDripCoffee.T_Icon_Collect_Household_BoxedDripCoffee",
     "Weight": 0.6,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050072",
     "DisplayName": "Mocha Coffee Pot",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3975,13 +4195,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_MochaCoffeePot.T_Icon_Collect_Household_MochaCoffeePot",
     "Weight": 0.8,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050073",
     "DisplayName": "Vitamin Effervescent Tablets",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -3993,13 +4214,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_VitaminEffervescentTablets.T_Icon_Collect_Household_VitaminEffervescentTablets",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050074",
     "DisplayName": "English Tea Bag",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4011,13 +4233,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_EnglishTeaBag.T_Icon_Collect_Household_EnglishTeaBag",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050075",
     "DisplayName": "Wooden Carved Pipe",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4029,13 +4252,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_WoodenCarvedPipe.T_Icon_Collect_Household_WoodenCarvedPipe",
     "Weight": 0.2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050076",
     "DisplayName": "Sugar Bun",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4047,13 +4271,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_SugarBun.T_Icon_Collect_Household_SugarBun",
     "Weight": 0.2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050077",
     "DisplayName": "Seasoning Set",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4065,13 +4290,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_SeasoningSet.T_Icon_Collect_Household_SeasoningSet",
     "Weight": 0.45,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050078",
     "DisplayName": "Bagged Coffee Beans",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4083,13 +4309,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_BaggedCoffeeBeans.T_Icon_Collect_Household_BaggedCoffeeBeans",
     "Weight": 0.35,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050079",
     "DisplayName": "Local Rebrewed Coffee",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4101,13 +4328,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_LocalRebrewedCoffee.T_Icon_Collect_Household_LocalRebrewedCoffee",
     "Weight": 0.28,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050080",
     "DisplayName": "Super Glue",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4119,13 +4347,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_SuperGlue.T_Icon_Collect_Household_SuperGlue",
     "Weight": 0.25,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050081",
     "DisplayName": "Pepper Bottle",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Household"
+      "TagName": "Item.Category.Material.Household"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4137,13 +4366,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Household/T_Icon_Collect_Household_PepperBottle.T_Icon_Collect_Household_PepperBottle",
     "Weight": 0.25,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050082",
     "DisplayName": "Local Specialty Jewelry",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4155,13 +4385,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_LocalSpecialtyJewelry.T_Icon_Collect_Craftwork_LocalSpecialtyJewelry",
     "Weight": 2.5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050083",
     "DisplayName": "Mantel Clock",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4173,7 +4404,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_MantelClock.T_Icon_Collect_Craftwork_MantelClock",
     "Weight": 3,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050084",
@@ -4191,7 +4423,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_StoneHammer.T_Icon_Collect_Tool_StoneHammer",
     "Weight": 5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050085",
@@ -4209,7 +4442,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_ClawHammer.T_Icon_Collect_Tool_ClawHammer",
     "Weight": 3,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050086",
@@ -4227,7 +4461,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_BoxOfNails.T_Icon_Collect_Tool_BoxOfNails",
     "Weight": 0.5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050087",
@@ -4245,13 +4480,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Tool/T_Icon_Collect_Tool_Handsaw.T_Icon_Collect_Tool_Handsaw",
     "Weight": 1.5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050088",
     "DisplayName": "Large Radio Station",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4263,13 +4499,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_LargeRadioStation.T_Icon_Collect_Electronic_LargeRadioStation",
     "Weight": 6.5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050089",
     "DisplayName": "Military Trajectory Computer",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4281,13 +4518,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_MilitaryTrajectoryComputer.T_Icon_Collect_Electronic_MilitaryTrajectoryComputer",
     "Weight": 2.5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050090",
     "DisplayName": "High-Speed SSD",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4299,13 +4537,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_HighSpeedSSD.T_Icon_Collect_Electronic_HighSpeedSSD",
     "Weight": 0.3,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050091",
     "DisplayName": "Portable Speakers",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4317,13 +4556,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_PortableSpeakers.T_Icon_Collect_Electronic_PortableSpeakers",
     "Weight": 1.6,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050092",
     "DisplayName": "Guard Gold Ring",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4335,13 +4575,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_GuardGoldRing.T_Icon_Collect_Craftwork_GuardGoldRing",
     "Weight": 0.05,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050093",
     "DisplayName": "Ace Staff Trophy",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4353,13 +4594,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_AceStaffTrophy.T_Icon_Collect_Craftwork_AceStaffTrophy",
     "Weight": 0.2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050094",
     "DisplayName": "Saeed's Crossbow",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Valuable"
+      "TagName": "Item.Category.Material.Valuable"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4371,13 +4613,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_SaeedsCrossbow.T_Icon_Collect_Craftwork_SaeedsCrossbow",
     "Weight": 2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050095",
     "DisplayName": "Neural Interface Terminal",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Electronics"
+      "TagName": "Item.Category.Material.Electronics"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4389,13 +4632,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Electronic/T_Icon_Collect_Electronic_NeuralInterfaceTerminal.T_Icon_Collect_Electronic_NeuralInterfaceTerminal",
     "Weight": 0.08,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050096",
     "DisplayName": "Intel Recorder",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4407,7 +4651,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_IntelRecorder.T_Icon_Collect_Intel_IntelRecorder",
     "Weight": 1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050097",
@@ -4425,7 +4670,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_MedicalVentilator.T_Icon_Collect_Medical_MedicalVentilator",
     "Weight": 5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050098",
@@ -4443,7 +4689,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Fuel/T_Icon_Collect_Fuel_MicroReactor.T_Icon_Collect_Fuel_MicroReactor",
     "Weight": 10,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050099",
@@ -4461,7 +4708,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Fuel/T_Icon_Collect_Fuel_ArmoredVehicleBattery.T_Icon_Collect_Fuel_ArmoredVehicleBattery",
     "Weight": 15,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050100",
@@ -4479,7 +4727,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Fuel/T_Icon_Collect_Fuel_PowerBatteryPack.T_Icon_Collect_Fuel_PowerBatteryPack",
     "Weight": 20,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050101",
@@ -4497,7 +4746,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Fuel/T_Icon_Collect_Fuel_SolidFuel.T_Icon_Collect_Fuel_SolidFuel",
     "Weight": 1.5,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050102",
@@ -4515,7 +4765,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Fuel/T_Icon_Collect_Fuel_SignalStick.T_Icon_Collect_Fuel_SignalStick",
     "Weight": 1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050103",
@@ -4533,7 +4784,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Fuel/T_Icon_Collect_Fuel_GasTorch.T_Icon_Collect_Fuel_GasTorch",
     "Weight": 2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050105",
@@ -4551,7 +4803,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Fuel/T_Icon_Collect_Fuel_MilitaryCampingLight.T_Icon_Collect_Fuel_MilitaryCampingLight",
     "Weight": 2.2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050106",
@@ -4569,7 +4822,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Fuel/T_Icon_Collect_Fuel_PortableSurvivalKit.T_Icon_Collect_Fuel_PortableSurvivalKit",
     "Weight": 2.6,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050107",
@@ -4587,7 +4841,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Fuel/T_Icon_Collect_Fuel_HuntingMatches.T_Icon_Collect_Fuel_HuntingMatches",
     "Weight": 0.2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050108",
@@ -4605,7 +4860,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Fuel/T_Icon_Collect_Fuel_MultiPurposeBattery.T_Icon_Collect_Fuel_MultiPurposeBattery",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050109",
@@ -4623,7 +4879,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Fuel/T_Icon_Collect_Fuel_LightOutdoorStove.T_Icon_Collect_Fuel_LightOutdoorStove",
     "Weight": 1.6,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050110",
@@ -4641,7 +4898,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Fuel/T_Icon_Collect_Fuel_RechargeableBatteryPack.T_Icon_Collect_Fuel_RechargeableBatteryPack",
     "Weight": 0.2,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050111",
@@ -4659,7 +4917,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Fuel/T_Icon_Collect_Fuel_9VBattery.T_Icon_Collect_Fuel_9VBattery",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15080050112",
@@ -4677,13 +4936,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Fuel/T_Icon_Collect_Fuel_BoxedCandles.T_Icon_Collect_Fuel_BoxedCandles",
     "Weight": 0.4,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15090010024",
     "DisplayName": "Military Photo",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4695,13 +4955,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_MilitaryPhoto.T_Icon_Collect_Intel_MilitaryPhoto",
     "Weight": 0,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15090010026",
     "DisplayName": "Portrait Photo",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4713,13 +4974,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_PortraitPhoto.T_Icon_Collect_Intel_PortraitPhoto",
     "Weight": 0,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15090010040",
     "DisplayName": "Mechanical Worker Bee Model",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4731,7 +4993,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_MechanicalWorkerBeeModel.T_Icon_Collect_Intel_MechanicalWorkerBeeModel",
     "Weight": 2.62,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15090010041",
@@ -4749,7 +5012,8 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_MedicalUAV.T_Icon_Collect_Medical_MedicalUAV",
     "Weight": 1.09,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15090010077",
@@ -4767,13 +5031,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Medical/T_Icon_Collect_Medical_SampleTestTube.T_Icon_Collect_Medical_SampleTestTube",
     "Weight": 0.02,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15090910016",
     "DisplayName": "Local Newspaper",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4785,13 +5050,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_LocalNewspaper.T_Icon_Collect_Intel_LocalNewspaper",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15090910017",
     "DisplayName": "Private Notebook",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4803,13 +5069,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_PrivateNotebook.T_Icon_Collect_Intel_PrivateNotebook",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15090910019",
     "DisplayName": "Transaction Sheet",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4821,13 +5088,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_TransactionSheet.T_Icon_Collect_Intel_TransactionSheet",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15090910022",
     "DisplayName": "Stamped Through Bill of Lading",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4839,13 +5107,14 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_StampedThroughBillOfLading.T_Icon_Collect_Intel_StampedThroughBillOfLading",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
   },
   {
     "Name": "15090910023",
     "DisplayName": "Personal Note",
     "CategoryTag": {
-      "TagName": "Item.Category.Misc.Intel"
+      "TagName": "Item.Category.Material.Intel"
     },
     "ItemTags": {
       "GameplayTags": [],
@@ -4857,6 +5126,329 @@
     },
     "Icon": "/Game/Asset/Texture/Icons/Collectibles/Intel/T_Icon_Collect_Intel_PersonalNote.T_Icon_Collect_Intel_PersonalNote",
     "Weight": 0.1,
-    "MaxStack": 1
+    "MaxStack": 1,
+    "ItemLevel": 1
+  },
+  {
+    "Name": "11010006002",
+    "DisplayName": "H70 Elite Helmet",
+    "CategoryTag": {
+      "TagName": "Item.Category.Equipment.Helmet"
+    },
+    "ItemTags": {
+      "GameplayTags": [
+        {
+          "TagName": "Item.Trait.Equipable"
+        }
+      ],
+      "ParentTags": [
+        {
+          "TagName": "Item.Trait"
+        },
+        {
+          "TagName": "Item"
+        }
+      ]
+    },
+    "ItemSize": {
+      "X": 2,
+      "Y": 2
+    },
+    "Icon": "/Game/Asset/Texture/Icons/Armor/Helmet/T_Icon_Armor_Helmet_H70Elite.T_Icon_Armor_Helmet_H70Elite",
+    "Weight": 3.58,
+    "MaxStack": 1,
+    "ItemLevel": 1
+  },
+  {
+    "Name": "11050005001",
+    "DisplayName": "Elite Vest",
+    "CategoryTag": {
+      "TagName": "Item.Category.Equipment.Armor"
+    },
+    "ItemTags": {
+      "GameplayTags": [
+        {
+          "TagName": "Item.Trait.Equipable"
+        }
+      ],
+      "ParentTags": [
+        {
+          "TagName": "Item.Trait"
+        },
+        {
+          "TagName": "Item"
+        }
+      ]
+    },
+    "ItemSize": {
+      "X": 3,
+      "Y": 4
+    },
+    "Icon": "/Game/Asset/Texture/Icons/Armor/BodyArmor/T_Icon_Armor_BodyArmor_Elite.T_Icon_Armor_BodyArmor_Elite",
+    "Weight": 4.85,
+    "MaxStack": 1,
+    "ItemLevel": 1
+  },
+  {
+    "Name": "11070004003",
+    "DisplayName": "DRC Advanced Recon Chest Rig",
+    "CategoryTag": {
+      "TagName": "Item.Category.Container.ChestRig"
+    },
+    "ItemTags": {
+      "GameplayTags": [
+        {
+          "TagName": "Item.Trait.Equipable"
+        },
+        {
+          "TagName": "Item.Trait.HasStorage"
+        }
+      ],
+      "ParentTags": [
+        {
+          "TagName": "Item.Trait"
+        },
+        {
+          "TagName": "Item"
+        }
+      ]
+    },
+    "ItemSize": {
+      "X": 2,
+      "Y": 2
+    },
+    "Icon": "/Game/Asset/Texture/Icons/Gear/ChestRig/T_Icon_Gear_ChestRig_DRCAdvancedRecon.T_Icon_Gear_ChestRig_DRCAdvancedRecon",
+    "Weight": 1.0,
+    "MaxStack": 1,
+    "ItemLevel": 1
+  },
+  {
+    "Name": "11080001001",
+    "DisplayName": "Sling Bag",
+    "CategoryTag": {
+      "TagName": "Item.Category.Container.Backpack"
+    },
+    "ItemTags": {
+      "GameplayTags": [
+        {
+          "TagName": "Item.Trait.Equipable"
+        },
+        {
+          "TagName": "Item.Trait.HasStorage"
+        }
+      ],
+      "ParentTags": [
+        {
+          "TagName": "Item.Trait"
+        },
+        {
+          "TagName": "Item"
+        }
+      ]
+    },
+    "ItemSize": {
+      "X": 1,
+      "Y": 2
+    },
+    "Icon": "/Game/Asset/Texture/Icons/Gear/Backpack/T_Icon_Gear_Backpack_SlingBag.T_Icon_Gear_Backpack_SlingBag",
+    "Weight": 1.0,
+    "MaxStack": 1,
+    "ItemLevel": 1
+  },
+  {
+    "Name": "14020000001",
+    "DisplayName": "Basic Injector",
+    "CategoryTag": {
+      "TagName": "Item.Category.Medical.Healing"
+    },
+    "ItemTags": {
+      "GameplayTags": [
+        {
+          "TagName": "Item.Trait.Consumable"
+        }
+      ],
+      "ParentTags": [
+        {
+          "TagName": "Item.Trait"
+        },
+        {
+          "TagName": "Item"
+        }
+      ]
+    },
+    "ItemSize": {
+      "X": 1,
+      "Y": 1
+    },
+    "Icon": "/Game/Asset/Texture/Icons/Consumables/Heal/T_Icon_Consumable_Heal_BasicInjector.T_Icon_Consumable_Heal_BasicInjector",
+    "Weight": 1.0,
+    "MaxStack": 1,
+    "ItemLevel": 1
+  },
+  {
+    "Name": "14020000004",
+    "DisplayName": "Field First Aid Kit",
+    "CategoryTag": {
+      "TagName": "Item.Category.Medical.Healing"
+    },
+    "ItemTags": {
+      "GameplayTags": [
+        {
+          "TagName": "Item.Trait.Consumable"
+        }
+      ],
+      "ParentTags": [
+        {
+          "TagName": "Item.Trait"
+        },
+        {
+          "TagName": "Item"
+        }
+      ]
+    },
+    "ItemSize": {
+      "X": 2,
+      "Y": 1
+    },
+    "Icon": "/Game/Asset/Texture/Icons/Consumables/Heal/T_Icon_Consumable_Heal_FieldFirstAidKit.T_Icon_Consumable_Heal_FieldFirstAidKit",
+    "Weight": 1.0,
+    "MaxStack": 1,
+    "ItemLevel": 1
+  },
+  {
+    "Name": "15050100008",
+    "DisplayName": "Substation Tech Room",
+    "CategoryTag": {
+      "TagName": "Item.Category.Key"
+    },
+    "ItemTags": {
+      "GameplayTags": [],
+      "ParentTags": []
+    },
+    "ItemSize": {
+      "X": 1,
+      "Y": 1
+    },
+    "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_HeartOfAfrica.T_Icon_Collect_Craftwork_HeartOfAfrica",
+    "Weight": 0.05,
+    "MaxStack": 1,
+    "ItemLevel": 1
+  },
+  {
+    "Name": "15050100019",
+    "DisplayName": "East Wing Manager's Office",
+    "CategoryTag": {
+      "TagName": "Item.Category.Key"
+    },
+    "ItemTags": {
+      "GameplayTags": [],
+      "ParentTags": []
+    },
+    "ItemSize": {
+      "X": 1,
+      "Y": 1
+    },
+    "Icon": "/Game/Asset/Texture/Icons/Collectibles/Craftwork/T_Icon_Collect_Craftwork_HeartOfAfrica.T_Icon_Collect_Craftwork_HeartOfAfrica",
+    "Weight": 0.05,
+    "MaxStack": 1,
+    "ItemLevel": 1
+  },
+  {
+    "Name": "18010000006",
+    "DisplayName": "AKM Assault Rifle",
+    "CategoryTag": {
+      "TagName": "Item.Category.Weapon.Rifle"
+    },
+    "ItemTags": {
+      "GameplayTags": [
+        {
+          "TagName": "Item.Trait.Equipable"
+        }
+      ],
+      "ParentTags": [
+        {
+          "TagName": "Item.Trait"
+        },
+        {
+          "TagName": "Item"
+        }
+      ]
+    },
+    "ItemSize": {
+      "X": 5,
+      "Y": 2
+    },
+    "Icon": "/Game/Asset/Texture/Icons/Guns/Rifle/T_Icon_Gun_Rifle_AKM.T_Icon_Gun_Rifle_AKM",
+    "Weight": 4.3,
+    "MaxStack": 1,
+    "ItemLevel": 1
+  },
+  {
+    "Name": "18070000033",
+    "DisplayName": "M1911",
+    "CategoryTag": {
+      "TagName": "Item.Category.Weapon.Pistol"
+    },
+    "ItemTags": {
+      "GameplayTags": [
+        {
+          "TagName": "Item.Trait.Equipable"
+        }
+      ],
+      "ParentTags": [
+        {
+          "TagName": "Item.Trait"
+        },
+        {
+          "TagName": "Item"
+        }
+      ]
+    },
+    "ItemSize": {
+      "X": 2,
+      "Y": 1
+    },
+    "Icon": "/Game/Asset/Texture/Icons/Guns/Pistol/T_Icon_Gun_Pistol_M1911.T_Icon_Gun_Pistol_M1911",
+    "Weight": 1.0,
+    "MaxStack": 1,
+    "ItemLevel": 1
+  },
+  {
+    "Name": "37100200001",
+    "DisplayName": "5.56x45mm FMJ",
+    "CategoryTag": {
+      "TagName": "Item.Category.Ammo"
+    },
+    "ItemTags": {
+      "GameplayTags": [],
+      "ParentTags": []
+    },
+    "ItemSize": {
+      "X": 1,
+      "Y": 1
+    },
+    "Icon": "/Game/Asset/Texture/Icons/Ammo/5_56x45mm/T_Icon_Ammo_5_56x45mm_FMJ.T_Icon_Ammo_5_56x45mm_FMJ",
+    "Weight": 1.0,
+    "MaxStack": 60,
+    "ItemLevel": 1
+  },
+  {
+    "Name": "37110400001",
+    "DisplayName": "7.62x39mm BP",
+    "CategoryTag": {
+      "TagName": "Item.Category.Ammo"
+    },
+    "ItemTags": {
+      "GameplayTags": [],
+      "ParentTags": []
+    },
+    "ItemSize": {
+      "X": 1,
+      "Y": 1
+    },
+    "Icon": "/Game/Asset/Texture/Icons/Ammo/7_62x39mm/T_Icon_Ammo_7_62x39mm_BP.T_Icon_Ammo_7_62x39mm_BP",
+    "Weight": 1.0,
+    "MaxStack": 60,
+    "ItemLevel": 1
   }
 ]

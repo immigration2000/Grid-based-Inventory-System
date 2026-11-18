@@ -14,6 +14,14 @@ bool IsValidLevel(double Level)
 {
     return Level >= 0 && Level <= MAX_int32 && Level == FMath::FloorToDouble(Level);
 }
+
+template <typename StructType>
+bool ReadStructArray(const FJsonObject& Json, const TCHAR* Field, TArray<StructType>& OutItems)
+{
+    const TArray<TSharedPtr<FJsonValue>>* Values = nullptr;
+    return Json.TryGetArrayField(Field, Values) && Values
+        && FJsonObjectConverter::JsonArrayToUStruct(*Values, &OutItems);
+}
 }
 
 FString UJsonHelper::MakeJsonFromLoginRequest(const FNetLoginRequest res)
@@ -91,8 +99,52 @@ bool UJsonHelper::MakeLoginResultFromJson(const TSharedPtr<FJsonObject>& JsonObj
         }
     }
 
+    FGuid MainStashContainerGUID;
+    if (JsonObject->HasField(TEXT("MainStashContainerGUID")))
+    {
+        FString GuidText;
+        if (!JsonObject->TryGetStringField(TEXT("MainStashContainerGUID"), GuidText)
+            || !FGuid::Parse(GuidText, MainStashContainerGUID) || !MainStashContainerGUID.IsValid())
+        {
+            return false;
+        }
+    }
+
+    TArray<FStashData> StashContainers;
+    TArray<FInventoryItem> InstalledStashBoxes;
     TArray<FInventoryItem> StashItems;
-    if (JsonObject->HasField(TEXT("StashItems")))
+    if (JsonObject->HasField(TEXT("StashContainers")))
+    {
+        if (!MainStashContainerGUID.IsValid()
+            || !ReadStructArray(*JsonObject, TEXT("StashContainers"), StashContainers))
+        {
+            return false;
+        }
+        const FStashData* Main = StashContainers.FindByPredicate([MainStashContainerGUID](const FStashData& Container)
+        {
+            return Container.ContainerGUID == MainStashContainerGUID;
+        });
+        if (!Main)
+        {
+            return false;
+        }
+        StashItems = Main->Items;
+
+        if (JsonObject->HasField(TEXT("InstalledStashBoxes"))
+            && !ReadStructArray(*JsonObject, TEXT("InstalledStashBoxes"), InstalledStashBoxes))
+        {
+            return false;
+        }
+    }
+    else if (JsonObject->HasField(TEXT("InstalledStashBoxes")))
+    {
+        if (!ReadStructArray(*JsonObject, TEXT("InstalledStashBoxes"), InstalledStashBoxes) || !InstalledStashBoxes.IsEmpty())
+        {
+            return false;
+        }
+    }
+
+    if (StashContainers.IsEmpty() && JsonObject->HasField(TEXT("StashItems")))
     {
         const TArray<TSharedPtr<FJsonValue>>* ItemsJson = nullptr;
         if (!JsonObject->TryGetArrayField(TEXT("StashItems"), ItemsJson)
@@ -132,6 +184,9 @@ bool UJsonHelper::MakeLoginResultFromJson(const TSharedPtr<FJsonObject>& JsonObj
     OutResult.Level = static_cast<int32>(Level);
     OutResult.BlackSiteLevels = BlackSiteLevels;
     OutResult.StashItems = MoveTemp(StashItems);
+    OutResult.MainStashContainerGUID = MainStashContainerGUID;
+    OutResult.StashContainers = MoveTemp(StashContainers);
+    OutResult.InstalledStashBoxes = MoveTemp(InstalledStashBoxes);
 
     return true;
 }
