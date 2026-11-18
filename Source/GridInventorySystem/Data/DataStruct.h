@@ -38,8 +38,40 @@ struct FBlackSiteLevels
 };
 
 // ---- 요청 구조체 (서버 → UE)
+UENUM(BlueprintType)
+enum class EItemLocationType : uint8
+{
+	Unplaced = 0,
+	Grid = 1,
+	EquipmentSlot = 2
+};
+
 USTRUCT(BlueprintType)
-struct FStashItemData
+struct FItemLocation
+{
+	GENERATED_BODY()
+
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
+	EItemLocationType LocationType = EItemLocationType::Unplaced;
+
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
+	FGuid ContainerGUID;
+
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
+	int32 GridIndex = INDEX_NONE;
+
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
+	FIntPoint CellPosition = FIntPoint::ZeroValue;
+
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
+	bool bRotated = false;
+
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
+	FGameplayTag EquipmentSlotTag;
+};
+
+USTRUCT(BlueprintType)
+struct FInventoryItem
 {
 	GENERATED_BODY()
 
@@ -59,16 +91,37 @@ struct FStashItemData
 	double CurrentDurability = 0.0;
 
 	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
+	FItemLocation Location;
+};
+
+USTRUCT(BlueprintType)
+struct FStashData
+{
+	GENERATED_BODY()
+
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
 	FGuid ContainerGUID;
 
 	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
-	int32 GridIndex = INDEX_NONE;
+	FName LayoutRowName;
 
 	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
-	FIntPoint CellPosition = FIntPoint::ZeroValue;
+	TArray<FInventoryItem> Items;
+};
+
+USTRUCT(BlueprintType)
+struct FAddItemResult
+{
+	GENERATED_BODY()
 
 	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
-	bool bRotated = false;
+	bool bIsSuccess = false;
+
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
+	FName FailureReason;
+
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
+	FInventoryItem PlacedItem;
 };
 
 USTRUCT(BlueprintType) struct FPlayerData {
@@ -80,7 +133,7 @@ USTRUCT(BlueprintType) struct FPlayerData {
 	FBlackSiteLevels BlackSiteLevels;
 
 	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
-	TArray<FStashItemData> StashItems;
+	TArray<FInventoryItem> StashItems;
 	//..추가 예정
 };
 

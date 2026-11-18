@@ -91,7 +91,7 @@ bool UJsonHelper::MakeLoginResultFromJson(const TSharedPtr<FJsonObject>& JsonObj
         }
     }
 
-    TArray<FStashItemData> StashItems;
+    TArray<FInventoryItem> StashItems;
     if (JsonObject->HasField(TEXT("StashItems")))
     {
         const TArray<TSharedPtr<FJsonValue>>* ItemsJson = nullptr;
@@ -102,11 +102,26 @@ bool UJsonHelper::MakeLoginResultFromJson(const TSharedPtr<FJsonObject>& JsonObj
             return false;
         }
 
-        for (const FStashItemData& Item : StashItems)
+        for (int32 Index = 0; Index < StashItems.Num(); ++Index)
         {
-            if (!Item.ItemGUID.IsValid() || !Item.ContainerGUID.IsValid()
-                || Item.ItemDefinitionID.IsNone() || Item.Quantity <= 0
-                || Item.GridIndex < 0 || Item.CellPosition.X < 0 || Item.CellPosition.Y < 0)
+            FInventoryItem& Item = StashItems[Index];
+            const TSharedPtr<FJsonObject>& ItemJson = (*ItemsJson)[Index]->AsObject();
+            FItemLocation& Location = Item.Location;
+
+            // Older login responses store grid location fields directly on the item.
+            if (!ItemJson->HasField(TEXT("Location")))
+            {
+                if (!FJsonObjectConverter::JsonObjectToUStruct(ItemJson.ToSharedRef(), &Location))
+                {
+                    return false;
+                }
+
+                Location.LocationType = EItemLocationType::Grid;
+            }
+
+            if (!Item.ItemGUID.IsValid() || Item.ItemDefinitionID.IsNone() || Item.Quantity <= 0
+                || Location.LocationType != EItemLocationType::Grid || !Location.ContainerGUID.IsValid()
+                || Location.GridIndex < 0 || Location.CellPosition.X < 0 || Location.CellPosition.Y < 0)
             {
                 return false;
             }

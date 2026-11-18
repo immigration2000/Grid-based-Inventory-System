@@ -17,13 +17,16 @@
       "Quantity": 1,
       "MaxDurability": 0,
       "CurrentDurability": 0,
-      "ContainerGUID": "10000000-0000-4000-8000-000000000001",
-      "GridIndex": 0,
-      "CellPosition": {
-        "X": 0,
-        "Y": 0
-      },
-      "bRotated": false
+      "Location": {
+        "LocationType": 1,
+        "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+        "GridIndex": 0,
+        "CellPosition": {
+          "X": 0,
+          "Y": 0
+        },
+        "bRotated": false
+      }
     },
     {
       "ItemGUID": "20000000-0000-4000-8000-000000000002",
@@ -31,13 +34,16 @@
       "Quantity": 1,
       "MaxDurability": 0,
       "CurrentDurability": 0,
-      "ContainerGUID": "10000000-0000-4000-8000-000000000001",
-      "GridIndex": 0,
-      "CellPosition": {
-        "X": 3,
-        "Y": 0
-      },
-      "bRotated": true
+      "Location": {
+        "LocationType": 1,
+        "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+        "GridIndex": 0,
+        "CellPosition": {
+          "X": 3,
+          "Y": 0
+        },
+        "bRotated": true
+      }
     },
     {
       "ItemGUID": "20000000-0000-4000-8000-000000000003",
@@ -45,13 +51,16 @@
       "Quantity": 1,
       "MaxDurability": 0,
       "CurrentDurability": 0,
-      "ContainerGUID": "10000000-0000-4000-8000-000000000001",
-      "GridIndex": 0,
-      "CellPosition": {
-        "X": 6,
-        "Y": 0
-      },
-      "bRotated": false
+      "Location": {
+        "LocationType": 1,
+        "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+        "GridIndex": 0,
+        "CellPosition": {
+          "X": 6,
+          "Y": 0
+        },
+        "bRotated": false
+      }
     },
     {
       "ItemGUID": "20000000-0000-4000-8000-000000000004",
@@ -59,13 +68,16 @@
       "Quantity": 1,
       "MaxDurability": 0,
       "CurrentDurability": 0,
-      "ContainerGUID": "10000000-0000-4000-8000-000000000001",
-      "GridIndex": 0,
-      "CellPosition": {
-        "X": 3,
-        "Y": 2
-      },
-      "bRotated": false
+      "Location": {
+        "LocationType": 1,
+        "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+        "GridIndex": 0,
+        "CellPosition": {
+          "X": 3,
+          "Y": 2
+        },
+        "bRotated": false
+      }
     },
     {
       "ItemGUID": "20000000-0000-4000-8000-000000000005",
@@ -73,13 +85,16 @@
       "Quantity": 1,
       "MaxDurability": 0,
       "CurrentDurability": 0,
-      "ContainerGUID": "10000000-0000-4000-8000-000000000001",
-      "GridIndex": 0,
-      "CellPosition": {
-        "X": 8,
-        "Y": 3
-      },
-      "bRotated": false
+      "Location": {
+        "LocationType": 1,
+        "ContainerGUID": "10000000-0000-4000-8000-000000000001",
+        "GridIndex": 0,
+        "CellPosition": {
+          "X": 8,
+          "Y": 3
+        },
+        "bRotated": false
+      }
     }
   ]
 }
