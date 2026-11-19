@@ -1,0 +1,6531 @@
+{
+  "SourceRepository": "https://github.com/immigration2000/DeltaForceAsset",
+  "SourceRef": "cc4931efa10aef3d0911f3ee2307ec854a46edd7",
+  "SourceFiles": {
+    "collectibles.json": {
+      "SHA256": "d46070e4ba296a3fba881a8f885eccc2483160e3d955df3ae09f8adeb19150b6"
+    },
+    "attachments.json": {
+      "SHA256": "cfd8b37d5ca640a7365126feccb6c2624fa677fb91bdf567f4c5d1cc075d33ff"
+    },
+    "slotLayouts.json": {
+      "SHA256": "d2b7db5d2165ea94a7af34dcb38bce3ee88e789fc641141e24b7717945a906a3"
+    },
+    "armor.json": {
+      "SHA256": "0dca2ecdf5d2598de31d9b1917a31f205a0b1c8be46b439ef00690544c26e212"
+    },
+    "consumables.json": {
+      "SHA256": "85aa9f3b057242bf2367fe73193416e5eabd1cb8f9155c0bdf7d3fa109028f27"
+    },
+    "ammo.json": {
+      "SHA256": "117591999b6be511358cac35aef9472c4dc83ad67542274fce5f5412f47a7597"
+    },
+    "guns.json": {
+      "SHA256": "7be377981b277a2032f69ac7ead327b96913cd68a5eb93009c05807e2dfafc75"
+    },
+    "keys.json": {
+      "SHA256": "b0cf3d6683dff64bc2e3b2f3d70fb533697746db39e0106a85085ddceda2dbbd"
+    },
+    "ammo_raw.json": {
+      "SHA256": "7209c392dfcb38cea153bb90b960bcbd4843d72d9d1ea3abb5af54d25f0bbc1b"
+    }
+  },
+  "Counts": {
+    "collectibles": 100,
+    "attachments": 100,
+    "containers": 45,
+    "armor": 48,
+    "consumables": 30,
+    "ammo": 71,
+    "guns": 50,
+    "keys": 59
+  },
+  "RealItemCount": 503,
+  "FixtureContainerCount": 29,
+  "TotalRows": 532,
+  "Selection": "Keep existing fixture references, then round-robin by source subcategory and grade, stable numeric ID order",
+  "PinnedFixtureIDs": [
+    "11010006002",
+    "11050005001",
+    "14020000001",
+    "14020000004",
+    "15010010004",
+    "15010010008",
+    "15010010013",
+    "15010010015",
+    "15010050001",
+    "15020010003",
+    "15020010005",
+    "15020010006",
+    "15050100008",
+    "15050100019",
+    "18010000006",
+    "18070000033",
+    "37100200001",
+    "37110400001",
+    "Test_Container_CardHolder_Advanced_PerMap",
+    "Test_Container_SafeBox_Premium",
+    "Test_Container_Stash_Expansion_Ammo_Basic",
+    "Test_Container_Stash_Expansion_Ammo_Premium",
+    "Test_Container_Stash_Expansion_Collectible_Intermediate",
+    "Test_Container_Stash_Expansion_Collectible_Premium",
+    "Test_Container_Stash_Expansion_File_Basic",
+    "Test_Container_Stash_Expansion_Gear_GTI",
+    "Test_Container_Stash_Expansion_Gear_Intermediate",
+    "Test_Container_Stash_Expansion_Gear_Premium",
+    "Test_Container_Stash_Expansion_Item_GTI",
+    "Test_Container_Stash_Expansion_Item_Premium",
+    "Test_Container_Stash_Expansion_Material_Basic",
+    "Test_Container_Stash_Expansion_Material_GTI",
+    "Test_Container_Stash_Expansion_Material_Intermediate",
+    "Test_Container_Stash_Expansion_Material_Premium",
+    "Test_Container_Stash_Expansion_Material_Rookie",
+    "Test_Container_Stash_Expansion_Medical_Basic",
+    "Test_Container_Stash_Expansion_Medical_Premium",
+    "Test_Container_Stash_Expansion_Weapon_GTI",
+    "Test_Container_Stash_Expansion_Weapon_Intermediate",
+    "Test_Container_Stash_Expansion_Weapon_Premium"
+  ],
+  "ItemMappings": {
+    "15010010004": {
+      "Group": "collectibles",
+      "SourceCategory": "Medical Item"
+    },
+    "15010010008": {
+      "Group": "collectibles",
+      "SourceCategory": "Household Item"
+    },
+    "15010010013": {
+      "Group": "collectibles",
+      "SourceCategory": "Household Item"
+    },
+    "15010010015": {
+      "Group": "collectibles",
+      "SourceCategory": "Household Item"
+    },
+    "15010050001": {
+      "Group": "collectibles",
+      "SourceCategory": "Craftwork"
+    },
+    "15020010001": {
+      "Group": "collectibles",
+      "SourceCategory": "Tool & Material"
+    },
+    "15020010002": {
+      "Group": "collectibles",
+      "SourceCategory": "Tool & Material"
+    },
+    "15020010003": {
+      "Group": "collectibles",
+      "SourceCategory": "Tool & Material"
+    },
+    "15020010005": {
+      "Group": "collectibles",
+      "SourceCategory": "Tool & Material"
+    },
+    "15020010006": {
+      "Group": "collectibles",
+      "SourceCategory": "Tool & Material"
+    },
+    "15020010007": {
+      "Group": "collectibles",
+      "SourceCategory": "Tool & Material"
+    },
+    "15020010008": {
+      "Group": "collectibles",
+      "SourceCategory": "Tool & Material"
+    },
+    "15020010015": {
+      "Group": "collectibles",
+      "SourceCategory": "Tool & Material"
+    },
+    "15020010016": {
+      "Group": "collectibles",
+      "SourceCategory": "Tool & Material"
+    },
+    "15020010024": {
+      "Group": "collectibles",
+      "SourceCategory": "Tool & Material"
+    },
+    "15020010031": {
+      "Group": "collectibles",
+      "SourceCategory": "Tool & Material"
+    },
+    "15020010033": {
+      "Group": "collectibles",
+      "SourceCategory": "Tool & Material"
+    },
+    "15020010035": {
+      "Group": "collectibles",
+      "SourceCategory": "Tool & Material"
+    },
+    "15020010036": {
+      "Group": "collectibles",
+      "SourceCategory": "Tool & Material"
+    },
+    "15020050007": {
+      "Group": "collectibles",
+      "SourceCategory": "Electronic Product"
+    },
+    "15020050008": {
+      "Group": "collectibles",
+      "SourceCategory": "Electronic Product"
+    },
+    "15030010001": {
+      "Group": "collectibles",
+      "SourceCategory": "Electronic Product"
+    },
+    "15030010002": {
+      "Group": "collectibles",
+      "SourceCategory": "Electronic Product"
+    },
+    "15030010007": {
+      "Group": "collectibles",
+      "SourceCategory": "Electronic Product"
+    },
+    "15030010008": {
+      "Group": "collectibles",
+      "SourceCategory": "Electronic Product"
+    },
+    "15030010009": {
+      "Group": "collectibles",
+      "SourceCategory": "Electronic Product"
+    },
+    "15030010012": {
+      "Group": "collectibles",
+      "SourceCategory": "Electronic Product"
+    },
+    "15030040001": {
+      "Group": "collectibles",
+      "SourceCategory": "Electronic Product"
+    },
+    "15030040003": {
+      "Group": "collectibles",
+      "SourceCategory": "Electronic Product"
+    },
+    "15030040005": {
+      "Group": "collectibles",
+      "SourceCategory": "Electronic Product"
+    },
+    "15030040006": {
+      "Group": "collectibles",
+      "SourceCategory": "Electronic Product"
+    },
+    "15030040007": {
+      "Group": "collectibles",
+      "SourceCategory": "Electronic Product"
+    },
+    "15030040013": {
+      "Group": "collectibles",
+      "SourceCategory": "Electronic Product"
+    },
+    "15030050001": {
+      "Group": "collectibles",
+      "SourceCategory": "Electronic Product"
+    },
+    "15030050002": {
+      "Group": "collectibles",
+      "SourceCategory": "Electronic Product"
+    },
+    "15030050019": {
+      "Group": "collectibles",
+      "SourceCategory": "Tool & Material"
+    },
+    "15040010003": {
+      "Group": "collectibles",
+      "SourceCategory": "Craftwork"
+    },
+    "15040010007": {
+      "Group": "collectibles",
+      "SourceCategory": "Household Item"
+    },
+    "15040010008": {
+      "Group": "collectibles",
+      "SourceCategory": "Household Item"
+    },
+    "15040010014": {
+      "Group": "collectibles",
+      "SourceCategory": "Craftwork"
+    },
+    "15040010019": {
+      "Group": "collectibles",
+      "SourceCategory": "Medical Item"
+    },
+    "15040050002": {
+      "Group": "collectibles",
+      "SourceCategory": "Craftwork"
+    },
+    "15060010001": {
+      "Group": "collectibles",
+      "SourceCategory": "Medical Item"
+    },
+    "15060010002": {
+      "Group": "collectibles",
+      "SourceCategory": "Medical Item"
+    },
+    "15060010004": {
+      "Group": "collectibles",
+      "SourceCategory": "Medical Item"
+    },
+    "15060010006": {
+      "Group": "collectibles",
+      "SourceCategory": "Medical Item"
+    },
+    "15060010008": {
+      "Group": "collectibles",
+      "SourceCategory": "Medical Item"
+    },
+    "15060010009": {
+      "Group": "collectibles",
+      "SourceCategory": "Medical Item"
+    },
+    "15060040001": {
+      "Group": "collectibles",
+      "SourceCategory": "Medical Item"
+    },
+    "15060040002": {
+      "Group": "collectibles",
+      "SourceCategory": "Medical Item"
+    },
+    "15060040004": {
+      "Group": "collectibles",
+      "SourceCategory": "Medical Item"
+    },
+    "15060080001": {
+      "Group": "collectibles",
+      "SourceCategory": "Household Item"
+    },
+    "15060080004": {
+      "Group": "collectibles",
+      "SourceCategory": "Household Item"
+    },
+    "15060080005": {
+      "Group": "collectibles",
+      "SourceCategory": "Household Item"
+    },
+    "15060080008": {
+      "Group": "collectibles",
+      "SourceCategory": "Household Item"
+    },
+    "15060080010": {
+      "Group": "collectibles",
+      "SourceCategory": "Household Item"
+    },
+    "15060080011": {
+      "Group": "collectibles",
+      "SourceCategory": "Household Item"
+    },
+    "15060080014": {
+      "Group": "collectibles",
+      "SourceCategory": "Household Item"
+    },
+    "15060080015": {
+      "Group": "collectibles",
+      "SourceCategory": "Household Item"
+    },
+    "15070010005": {
+      "Group": "collectibles",
+      "SourceCategory": "Intel"
+    },
+    "15070010006": {
+      "Group": "collectibles",
+      "SourceCategory": "Intel"
+    },
+    "15070040001": {
+      "Group": "collectibles",
+      "SourceCategory": "Intel"
+    },
+    "15070040002": {
+      "Group": "collectibles",
+      "SourceCategory": "Intel"
+    },
+    "15070040003": {
+      "Group": "collectibles",
+      "SourceCategory": "Intel"
+    },
+    "15070050001": {
+      "Group": "collectibles",
+      "SourceCategory": "Intel"
+    },
+    "15070050002": {
+      "Group": "collectibles",
+      "SourceCategory": "Intel"
+    },
+    "15070050003": {
+      "Group": "collectibles",
+      "SourceCategory": "Intel"
+    },
+    "15080010003": {
+      "Group": "collectibles",
+      "SourceCategory": "Craftwork"
+    },
+    "15080010004": {
+      "Group": "collectibles",
+      "SourceCategory": "Craftwork"
+    },
+    "15080040001": {
+      "Group": "collectibles",
+      "SourceCategory": "Craftwork"
+    },
+    "15080040002": {
+      "Group": "collectibles",
+      "SourceCategory": "Craftwork"
+    },
+    "15080040003": {
+      "Group": "collectibles",
+      "SourceCategory": "Craftwork"
+    },
+    "15080050002": {
+      "Group": "collectibles",
+      "SourceCategory": "Household Item"
+    },
+    "15080050003": {
+      "Group": "collectibles",
+      "SourceCategory": "Craftwork"
+    },
+    "15080050004": {
+      "Group": "collectibles",
+      "SourceCategory": "Craftwork"
+    },
+    "15080050008": {
+      "Group": "collectibles",
+      "SourceCategory": "Craftwork"
+    },
+    "15080050009": {
+      "Group": "collectibles",
+      "SourceCategory": "Craftwork"
+    },
+    "15080050011": {
+      "Group": "collectibles",
+      "SourceCategory": "Craftwork"
+    },
+    "15080050012": {
+      "Group": "collectibles",
+      "SourceCategory": "Craftwork"
+    },
+    "15080050013": {
+      "Group": "collectibles",
+      "SourceCategory": "Intel"
+    },
+    "15080050015": {
+      "Group": "collectibles",
+      "SourceCategory": "Craftwork"
+    },
+    "15080050045": {
+      "Group": "collectibles",
+      "SourceCategory": "Intel"
+    },
+    "15080050056": {
+      "Group": "collectibles",
+      "SourceCategory": "Intel"
+    },
+    "15080050057": {
+      "Group": "collectibles",
+      "SourceCategory": "Medical Item"
+    },
+    "15080050058": {
+      "Group": "collectibles",
+      "SourceCategory": "Medical Item"
+    },
+    "15080050066": {
+      "Group": "collectibles",
+      "SourceCategory": "Household Item"
+    },
+    "15080050098": {
+      "Group": "collectibles",
+      "SourceCategory": "Energy Fuel"
+    },
+    "15080050099": {
+      "Group": "collectibles",
+      "SourceCategory": "Energy Fuel"
+    },
+    "15080050100": {
+      "Group": "collectibles",
+      "SourceCategory": "Energy Fuel"
+    },
+    "15080050101": {
+      "Group": "collectibles",
+      "SourceCategory": "Energy Fuel"
+    },
+    "15080050102": {
+      "Group": "collectibles",
+      "SourceCategory": "Energy Fuel"
+    },
+    "15080050103": {
+      "Group": "collectibles",
+      "SourceCategory": "Energy Fuel"
+    },
+    "15080050105": {
+      "Group": "collectibles",
+      "SourceCategory": "Energy Fuel"
+    },
+    "15080050107": {
+      "Group": "collectibles",
+      "SourceCategory": "Energy Fuel"
+    },
+    "15080050108": {
+      "Group": "collectibles",
+      "SourceCategory": "Energy Fuel"
+    },
+    "15080050109": {
+      "Group": "collectibles",
+      "SourceCategory": "Energy Fuel"
+    },
+    "15080050110": {
+      "Group": "collectibles",
+      "SourceCategory": "Energy Fuel"
+    },
+    "15080050111": {
+      "Group": "collectibles",
+      "SourceCategory": "Energy Fuel"
+    },
+    "15080050112": {
+      "Group": "collectibles",
+      "SourceCategory": "Energy Fuel"
+    },
+    "15090010024": {
+      "Group": "collectibles",
+      "SourceCategory": "Intel"
+    },
+    "13020000167": {
+      "Group": "attachments",
+      "SourceCategory": "accBarrel"
+    },
+    "13020000173": {
+      "Group": "attachments",
+      "SourceCategory": "accBarrel"
+    },
+    "13020000230": {
+      "Group": "attachments",
+      "SourceCategory": "accBarrel"
+    },
+    "13020000231": {
+      "Group": "attachments",
+      "SourceCategory": "accBarrel"
+    },
+    "13020000239": {
+      "Group": "attachments",
+      "SourceCategory": "accBarrel"
+    },
+    "13020000291": {
+      "Group": "attachments",
+      "SourceCategory": "accBarrel"
+    },
+    "13020000347": {
+      "Group": "attachments",
+      "SourceCategory": "accBarrel"
+    },
+    "13020000348": {
+      "Group": "attachments",
+      "SourceCategory": "accBarrel"
+    },
+    "13020000355": {
+      "Group": "attachments",
+      "SourceCategory": "accBarrel"
+    },
+    "13020000362": {
+      "Group": "attachments",
+      "SourceCategory": "accBarrel"
+    },
+    "13020000366": {
+      "Group": "attachments",
+      "SourceCategory": "accBarrel"
+    },
+    "13020000372": {
+      "Group": "attachments",
+      "SourceCategory": "accBarrel"
+    },
+    "13030000060": {
+      "Group": "attachments",
+      "SourceCategory": "accBackGrip"
+    },
+    "13030000106": {
+      "Group": "attachments",
+      "SourceCategory": "accBackGrip"
+    },
+    "13030000109": {
+      "Group": "attachments",
+      "SourceCategory": "accBackGrip"
+    },
+    "13030000110": {
+      "Group": "attachments",
+      "SourceCategory": "accBackGrip"
+    },
+    "13030000111": {
+      "Group": "attachments",
+      "SourceCategory": "accBackGrip"
+    },
+    "13030000112": {
+      "Group": "attachments",
+      "SourceCategory": "accBackGrip"
+    },
+    "13030000113": {
+      "Group": "attachments",
+      "SourceCategory": "accBackGrip"
+    },
+    "13030000114": {
+      "Group": "attachments",
+      "SourceCategory": "accBackGrip"
+    },
+    "13030000115": {
+      "Group": "attachments",
+      "SourceCategory": "accStock"
+    },
+    "13030000117": {
+      "Group": "attachments",
+      "SourceCategory": "accBackGrip"
+    },
+    "13030000121": {
+      "Group": "attachments",
+      "SourceCategory": "accBackGrip"
+    },
+    "13030000124": {
+      "Group": "attachments",
+      "SourceCategory": "accStock"
+    },
+    "13030000125": {
+      "Group": "attachments",
+      "SourceCategory": "accStock"
+    },
+    "13030000127": {
+      "Group": "attachments",
+      "SourceCategory": "accBackGrip"
+    },
+    "13030000164": {
+      "Group": "attachments",
+      "SourceCategory": "accBackGrip"
+    },
+    "13040000006": {
+      "Group": "attachments",
+      "SourceCategory": "accStock"
+    },
+    "13040000009": {
+      "Group": "attachments",
+      "SourceCategory": "accStock"
+    },
+    "13040000091": {
+      "Group": "attachments",
+      "SourceCategory": "accStock"
+    },
+    "13040000092": {
+      "Group": "attachments",
+      "SourceCategory": "accStock"
+    },
+    "13040000100": {
+      "Group": "attachments",
+      "SourceCategory": "accStock"
+    },
+    "13040000107": {
+      "Group": "attachments",
+      "SourceCategory": "accStock"
+    },
+    "13050000178": {
+      "Group": "attachments",
+      "SourceCategory": "accHandGuard"
+    },
+    "13050000180": {
+      "Group": "attachments",
+      "SourceCategory": "accHandGuard"
+    },
+    "13050000181": {
+      "Group": "attachments",
+      "SourceCategory": "accHandGuard"
+    },
+    "13050000182": {
+      "Group": "attachments",
+      "SourceCategory": "accHandGuard"
+    },
+    "13050000183": {
+      "Group": "attachments",
+      "SourceCategory": "accHandGuard"
+    },
+    "13050000186": {
+      "Group": "attachments",
+      "SourceCategory": "accHandGuard"
+    },
+    "13050000188": {
+      "Group": "attachments",
+      "SourceCategory": "accHandGuard"
+    },
+    "13050000191": {
+      "Group": "attachments",
+      "SourceCategory": "accHandGuard"
+    },
+    "13050000254": {
+      "Group": "attachments",
+      "SourceCategory": "accHandGuard"
+    },
+    "13050000281": {
+      "Group": "attachments",
+      "SourceCategory": "accHandGuard"
+    },
+    "13050000325": {
+      "Group": "attachments",
+      "SourceCategory": "accHandGuard"
+    },
+    "13110000040": {
+      "Group": "attachments",
+      "SourceCategory": "accScope"
+    },
+    "13110000042": {
+      "Group": "attachments",
+      "SourceCategory": "accScope"
+    },
+    "13110000043": {
+      "Group": "attachments",
+      "SourceCategory": "accScope"
+    },
+    "13110000044": {
+      "Group": "attachments",
+      "SourceCategory": "accScope"
+    },
+    "13110000046": {
+      "Group": "attachments",
+      "SourceCategory": "accScope"
+    },
+    "13110000049": {
+      "Group": "attachments",
+      "SourceCategory": "accScope"
+    },
+    "13110000051": {
+      "Group": "attachments",
+      "SourceCategory": "accScope"
+    },
+    "13110000052": {
+      "Group": "attachments",
+      "SourceCategory": "accScope"
+    },
+    "13110000056": {
+      "Group": "attachments",
+      "SourceCategory": "accScope"
+    },
+    "13120000030": {
+      "Group": "attachments",
+      "SourceCategory": "accMagazine"
+    },
+    "13120000035": {
+      "Group": "attachments",
+      "SourceCategory": "accMagazine"
+    },
+    "13120000036": {
+      "Group": "attachments",
+      "SourceCategory": "accMagazine"
+    },
+    "13120000049": {
+      "Group": "attachments",
+      "SourceCategory": "accMagazine"
+    },
+    "13120000053": {
+      "Group": "attachments",
+      "SourceCategory": "accMagazine"
+    },
+    "13120000054": {
+      "Group": "attachments",
+      "SourceCategory": "accMagazine"
+    },
+    "13120000150": {
+      "Group": "attachments",
+      "SourceCategory": "accMagazine"
+    },
+    "13120000173": {
+      "Group": "attachments",
+      "SourceCategory": "accMagazine"
+    },
+    "13120000174": {
+      "Group": "attachments",
+      "SourceCategory": "accMagazine"
+    },
+    "13120000234": {
+      "Group": "attachments",
+      "SourceCategory": "accMagazine"
+    },
+    "13120000254": {
+      "Group": "attachments",
+      "SourceCategory": "accMagazine"
+    },
+    "13120000260": {
+      "Group": "attachments",
+      "SourceCategory": "accMagazine"
+    },
+    "13130000155": {
+      "Group": "attachments",
+      "SourceCategory": "accMuzzle"
+    },
+    "13130000157": {
+      "Group": "attachments",
+      "SourceCategory": "accMuzzle"
+    },
+    "13130000158": {
+      "Group": "attachments",
+      "SourceCategory": "accMuzzle"
+    },
+    "13130000159": {
+      "Group": "attachments",
+      "SourceCategory": "accMuzzle"
+    },
+    "13130000160": {
+      "Group": "attachments",
+      "SourceCategory": "accMuzzle"
+    },
+    "13130000164": {
+      "Group": "attachments",
+      "SourceCategory": "accMuzzle"
+    },
+    "13130000165": {
+      "Group": "attachments",
+      "SourceCategory": "accMuzzle"
+    },
+    "13130000174": {
+      "Group": "attachments",
+      "SourceCategory": "accMuzzle"
+    },
+    "13130000175": {
+      "Group": "attachments",
+      "SourceCategory": "accMuzzle"
+    },
+    "13130000178": {
+      "Group": "attachments",
+      "SourceCategory": "accMuzzle"
+    },
+    "13130000184": {
+      "Group": "attachments",
+      "SourceCategory": "accMuzzle"
+    },
+    "13130000201": {
+      "Group": "attachments",
+      "SourceCategory": "accMuzzle"
+    },
+    "13140000021": {
+      "Group": "attachments",
+      "SourceCategory": "accForeGrip"
+    },
+    "13140000022": {
+      "Group": "attachments",
+      "SourceCategory": "accForeGrip"
+    },
+    "13140000023": {
+      "Group": "attachments",
+      "SourceCategory": "accForeGrip"
+    },
+    "13140000024": {
+      "Group": "attachments",
+      "SourceCategory": "accForeGrip"
+    },
+    "13140000025": {
+      "Group": "attachments",
+      "SourceCategory": "accForeGrip"
+    },
+    "13140000026": {
+      "Group": "attachments",
+      "SourceCategory": "accForeGrip"
+    },
+    "13140000027": {
+      "Group": "attachments",
+      "SourceCategory": "accForeGrip"
+    },
+    "13140000028": {
+      "Group": "attachments",
+      "SourceCategory": "accForeGrip"
+    },
+    "13140000037": {
+      "Group": "attachments",
+      "SourceCategory": "accForeGrip"
+    },
+    "13160000005": {
+      "Group": "attachments",
+      "SourceCategory": "accFunctional"
+    },
+    "13160000006": {
+      "Group": "attachments",
+      "SourceCategory": "accFunctional"
+    },
+    "13160000007": {
+      "Group": "attachments",
+      "SourceCategory": "accFunctional"
+    },
+    "13160000008": {
+      "Group": "attachments",
+      "SourceCategory": "accFunctional"
+    },
+    "13160000009": {
+      "Group": "attachments",
+      "SourceCategory": "accFunctional"
+    },
+    "13160000013": {
+      "Group": "attachments",
+      "SourceCategory": "accFunctional"
+    },
+    "13160000015": {
+      "Group": "attachments",
+      "SourceCategory": "accFunctional"
+    },
+    "13170000001": {
+      "Group": "attachments",
+      "SourceCategory": "accFunctional"
+    },
+    "13170000002": {
+      "Group": "attachments",
+      "SourceCategory": "accFunctional"
+    },
+    "13170000003": {
+      "Group": "attachments",
+      "SourceCategory": "accFunctional"
+    },
+    "13200000006": {
+      "Group": "attachments",
+      "SourceCategory": "accHandGuard"
+    },
+    "13220000001": {
+      "Group": "attachments",
+      "SourceCategory": "accHandGuard"
+    },
+    "13320000001": {
+      "Group": "attachments",
+      "SourceCategory": "accFunctional"
+    },
+    "13320000005": {
+      "Group": "attachments",
+      "SourceCategory": "accFunctional"
+    },
+    "11070001001": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070001002": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070001003": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070001004": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070002001": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070002002": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070002003": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070002004": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070003001": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070003002": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070003003": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070003004": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070004001": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070004002": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070004003": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070004004": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070005001": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070005003": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11070005004": {
+      "Group": "containers",
+      "SourceCategory": "chest"
+    },
+    "11080001001": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080001002": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080001003": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080001004": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080001005": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080002001": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080002002": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080002003": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080002004": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080003001": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080003002": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080003003": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080003004": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080003005": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080004001": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080004002": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080004003": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080004004": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080004005": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080005001": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080005002": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080005003": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080005004": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080006002": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080006003": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11080006004": {
+      "Group": "containers",
+      "SourceCategory": "bag"
+    },
+    "11010006002": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010006003": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010006004": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010005001": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010005002": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010005003": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010005004": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010004001": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010004002": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010004003": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010004004": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010003001": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010003002": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010003003": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010003004": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010002001": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010002002": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010002003": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010002004": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010001001": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010001002": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010001003": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11010001004": {
+      "Group": "armor",
+      "SourceCategory": "helmet"
+    },
+    "11050006001": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050006002": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050006003": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050006004": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050005001": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050005002": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050005003": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050005004": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050004001": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050004002": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050004003": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050004004": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050004007": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050003001": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050003002": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050003003": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050003004": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050002001": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050002002": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050002003": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050002004": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050001001": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050001002": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050001003": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "11050001004": {
+      "Group": "armor",
+      "SourceCategory": "armor"
+    },
+    "14020000001": {
+      "Group": "consumables",
+      "SourceCategory": "heal"
+    },
+    "14020000002": {
+      "Group": "consumables",
+      "SourceCategory": "heal"
+    },
+    "14020000003": {
+      "Group": "consumables",
+      "SourceCategory": "heal"
+    },
+    "14020000004": {
+      "Group": "consumables",
+      "SourceCategory": "heal"
+    },
+    "14020000005": {
+      "Group": "consumables",
+      "SourceCategory": "heal"
+    },
+    "14020000006": {
+      "Group": "consumables",
+      "SourceCategory": "heal"
+    },
+    "14030000001": {
+      "Group": "consumables",
+      "SourceCategory": "surgery"
+    },
+    "14030000002": {
+      "Group": "consumables",
+      "SourceCategory": "surgery"
+    },
+    "14030000003": {
+      "Group": "consumables",
+      "SourceCategory": "surgery"
+    },
+    "14040000001": {
+      "Group": "consumables",
+      "SourceCategory": "bandage"
+    },
+    "14040000002": {
+      "Group": "consumables",
+      "SourceCategory": "bandage"
+    },
+    "14050000001": {
+      "Group": "consumables",
+      "SourceCategory": "painkiller"
+    },
+    "14050000002": {
+      "Group": "consumables",
+      "SourceCategory": "painkiller"
+    },
+    "14050000003": {
+      "Group": "consumables",
+      "SourceCategory": "painkiller"
+    },
+    "14060000001": {
+      "Group": "consumables",
+      "SourceCategory": "repair"
+    },
+    "14060000002": {
+      "Group": "consumables",
+      "SourceCategory": "repair"
+    },
+    "14060000003": {
+      "Group": "consumables",
+      "SourceCategory": "repair"
+    },
+    "14060000004": {
+      "Group": "consumables",
+      "SourceCategory": "repair"
+    },
+    "14060000005": {
+      "Group": "consumables",
+      "SourceCategory": "repair"
+    },
+    "14060000006": {
+      "Group": "consumables",
+      "SourceCategory": "repair"
+    },
+    "14060000007": {
+      "Group": "consumables",
+      "SourceCategory": "repair"
+    },
+    "14060000008": {
+      "Group": "consumables",
+      "SourceCategory": "repair"
+    },
+    "14070000001": {
+      "Group": "consumables",
+      "SourceCategory": "booster"
+    },
+    "14070000003": {
+      "Group": "consumables",
+      "SourceCategory": "booster"
+    },
+    "14070000004": {
+      "Group": "consumables",
+      "SourceCategory": "booster"
+    },
+    "14070000005": {
+      "Group": "consumables",
+      "SourceCategory": "booster"
+    },
+    "14070000006": {
+      "Group": "consumables",
+      "SourceCategory": "booster"
+    },
+    "14070000007": {
+      "Group": "consumables",
+      "SourceCategory": "booster"
+    },
+    "14070000008": {
+      "Group": "consumables",
+      "SourceCategory": "booster"
+    },
+    "14070000009": {
+      "Group": "consumables",
+      "SourceCategory": "booster"
+    },
+    "37100100001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37100200001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37100300001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37100400001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37100500001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37120100001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37120200001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37120300001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37120400001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37120500001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37130200001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37130300001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37130400001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37130500001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37110100001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37110200001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37110300001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37110400001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37110500001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37150400001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37150500001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37150600001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37170300001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37170400001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37170500001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37170600001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37180300001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37180400001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37180500001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37180600001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37240700001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37140300001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37140400001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37140500001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37160300001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37160400002": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37160400001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37160500001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37260300001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37260400001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37260500001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37210000001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37210100001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37210200001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37210300001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37210400001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37210500001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37200000001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37200100001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37200200001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37200300001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37200400001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37190000001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37190100001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37190200001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37190300001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37190400001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37220000001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37220200001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37220300001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37220400001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37230200001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37230300001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37230400001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37250000001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37250000002": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37250100001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37250200002": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37250300001": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37250300002": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "37250400002": {
+      "Group": "ammo",
+      "SourceCategory": null
+    },
+    "18010000012": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18010000006": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18010000016": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18010000021": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18010000023": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18010000038": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18010000010": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18010000024": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18010000014": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18010000013": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18010000015": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18010000037": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18010000001": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18010000008": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18010000018": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18010000031": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18010000017": {
+      "Group": "guns",
+      "SourceCategory": "gunRifle"
+    },
+    "18020000008": {
+      "Group": "guns",
+      "SourceCategory": "gunSMG"
+    },
+    "18020000009": {
+      "Group": "guns",
+      "SourceCategory": "gunSMG"
+    },
+    "18020000006": {
+      "Group": "guns",
+      "SourceCategory": "gunSMG"
+    },
+    "18020000002": {
+      "Group": "guns",
+      "SourceCategory": "gunSMG"
+    },
+    "18020000003": {
+      "Group": "guns",
+      "SourceCategory": "gunSMG"
+    },
+    "18020000005": {
+      "Group": "guns",
+      "SourceCategory": "gunSMG"
+    },
+    "18020000001": {
+      "Group": "guns",
+      "SourceCategory": "gunSMG"
+    },
+    "18020000010": {
+      "Group": "guns",
+      "SourceCategory": "gunSMG"
+    },
+    "18020000004": {
+      "Group": "guns",
+      "SourceCategory": "gunSMG"
+    },
+    "18050000004": {
+      "Group": "guns",
+      "SourceCategory": "gunMP"
+    },
+    "18050000007": {
+      "Group": "guns",
+      "SourceCategory": "gunMP"
+    },
+    "18050000031": {
+      "Group": "guns",
+      "SourceCategory": "gunMP"
+    },
+    "18050000006": {
+      "Group": "guns",
+      "SourceCategory": "gunMP"
+    },
+    "18050000005": {
+      "Group": "guns",
+      "SourceCategory": "gunMP"
+    },
+    "18050000003": {
+      "Group": "guns",
+      "SourceCategory": "gunMP"
+    },
+    "18050000002": {
+      "Group": "guns",
+      "SourceCategory": "gunMP"
+    },
+    "18060000011": {
+      "Group": "guns",
+      "SourceCategory": "gunSniper"
+    },
+    "18060000007": {
+      "Group": "guns",
+      "SourceCategory": "gunSniper"
+    },
+    "18060000008": {
+      "Group": "guns",
+      "SourceCategory": "gunSniper"
+    },
+    "18060000009": {
+      "Group": "guns",
+      "SourceCategory": "gunSniper"
+    },
+    "18040000003": {
+      "Group": "guns",
+      "SourceCategory": "gunLMG"
+    },
+    "18040000001": {
+      "Group": "guns",
+      "SourceCategory": "gunLMG"
+    },
+    "18040000002": {
+      "Group": "guns",
+      "SourceCategory": "gunLMG"
+    },
+    "18030000001": {
+      "Group": "guns",
+      "SourceCategory": "gunShotgun"
+    },
+    "18030000004": {
+      "Group": "guns",
+      "SourceCategory": "gunShotgun"
+    },
+    "18030000002": {
+      "Group": "guns",
+      "SourceCategory": "gunShotgun"
+    },
+    "18070000003": {
+      "Group": "guns",
+      "SourceCategory": "gunPistol"
+    },
+    "18070000004": {
+      "Group": "guns",
+      "SourceCategory": "gunPistol"
+    },
+    "18070000033": {
+      "Group": "guns",
+      "SourceCategory": "gunPistol"
+    },
+    "18070000002": {
+      "Group": "guns",
+      "SourceCategory": "gunPistol"
+    },
+    "18070000006": {
+      "Group": "guns",
+      "SourceCategory": "gunPistol"
+    },
+    "18070000010": {
+      "Group": "guns",
+      "SourceCategory": "gunPistol"
+    },
+    "18070000005": {
+      "Group": "guns",
+      "SourceCategory": "gunPistol"
+    },
+    "15050100019": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050100008": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050100013": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050100014": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050100016": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050100006": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050100004": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050100001": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050100003": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050100007": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050100011": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050100009": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050200001": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050200005": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050200004": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050200003": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050200002": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050200011": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050200012": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050200009": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050200007": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050200010": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050200008": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050200006": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300001": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300013": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300005": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300019": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300008": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300015": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300020": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300011": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300014": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300032": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300026": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300025": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300017": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300029": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300021": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300031": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050300033": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400001": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400006": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400005": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400002": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400013": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400016": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400017": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400003": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400011": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400018": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400014": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400015": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400004": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400012": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400010": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400009": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400007": {
+      "Group": "keys",
+      "SourceCategory": null
+    },
+    "15050400008": {
+      "Group": "keys",
+      "SourceCategory": null
+    }
+  },
+  "IconFallbacks": [
+    {
+      "ID": "13020000167",
+      "Name": ".357 Revolver Long Barrel",
+      "SourceIcon": "icons_attachments/T_357_Revolver_Long_Barrel_13020000167.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13020000173",
+      "Name": "AR SpecOps Integrally Suppressed Combo",
+      "SourceIcon": "icons_attachments/T_AR_SpecOps_Integrally_Suppressed_Combo_13020000173.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13020000230",
+      "Name": "SV-98 Sublime Ultra-Long Barrel",
+      "SourceIcon": "icons_attachments/T_SV_98_Sublime_Ultra_Long_Barrel_13020000230.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13020000231",
+      "Name": "SV-98 Dragonfly Light Barrel",
+      "SourceIcon": "icons_attachments/T_SV_98_Dragonfly_Light_Barrel_13020000231.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13020000239",
+      "Name": "M249 Rhino Long Barrel",
+      "SourceIcon": "icons_attachments/T_M249_Rhino_Long_Barrel_13020000239.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13020000291",
+      "Name": "SV-98 Agile Short Barrel",
+      "SourceIcon": "icons_attachments/T_SV_98_Agile_Short_Barrel_13020000291.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13020000347",
+      "Name": "AR Carbon Fiber Barrel Combo",
+      "SourceIcon": "icons_attachments/T_AR_Carbon_Fiber_Barrel_Combo_13020000347.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13020000348",
+      "Name": "AR Standard Barrel Combo",
+      "SourceIcon": "icons_attachments/T_AR_Standard_Barrel_Combo_13020000348.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13020000355",
+      "Name": "AKM Performance Barrel Combo",
+      "SourceIcon": "icons_attachments/T_AKM_Performance_Barrel_Combo_13020000355.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13020000362",
+      "Name": "K416 SpecOps Short Barrel Combo",
+      "SourceIcon": "icons_attachments/T_K416_SpecOps_Short_Barrel_Combo_13020000362.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13020000366",
+      "Name": "AUG Dawn Zero Integrally Suppressed Barrel",
+      "SourceIcon": "icons_attachments/T_AUG_Dawn_Zero_Integrally_Suppressed_Barrel_13020000366.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13020000372",
+      "Name": "QBZ95-1 Practical Short Barrel",
+      "SourceIcon": "icons_attachments/T_QBZ95_1_Practical_Short_Barrel_13020000372.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13030000060",
+      "Name": "Revolver Sniper Rear Grip",
+      "SourceIcon": "icons_attachments/T_Revolver_Sniper_Rear_Grip_13030000060.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13030000106",
+      "Name": "G3 Rear Grip",
+      "SourceIcon": "icons_attachments/T_G3_Rear_Grip_13030000106.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13030000109",
+      "Name": "416 Practical Rear Grip",
+      "SourceIcon": "icons_attachments/T_416_Practical_Rear_Grip_13030000109.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13030000110",
+      "Name": "M7 Stable Rear Grip",
+      "SourceIcon": "icons_attachments/T_M7_Stable_Rear_Grip_13030000110.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13030000111",
+      "Name": "Phantom Rear Grip",
+      "SourceIcon": "icons_attachments/T_Phantom_Rear_Grip_13030000111.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13030000112",
+      "Name": "Invasion Rear Grip",
+      "SourceIcon": "icons_attachments/T_Invasion_Rear_Grip_13030000112.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13030000113",
+      "Name": "Hurricane D-1 Rear Grip",
+      "SourceIcon": "icons_attachments/T_Hurricane_D_1_Rear_Grip_13030000113.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13030000114",
+      "Name": "Marksman D-2 Rear Grip",
+      "SourceIcon": "icons_attachments/T_Marksman_D_2_Rear_Grip_13030000114.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13030000115",
+      "Name": "Restricted Zone Integral Stock",
+      "SourceIcon": "icons_attachments/T_Restricted_Zone_Integral_Stock_13030000115.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13030000117",
+      "Name": "AK Practical Rear Grip",
+      "SourceIcon": "icons_attachments/T_AK_Practical_Rear_Grip_13030000117.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13030000121",
+      "Name": "AK Marksman Rear Grip",
+      "SourceIcon": "icons_attachments/T_AK_Marksman_Rear_Grip_13030000121.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13030000124",
+      "Name": "SVD Polymer Integral Stock",
+      "SourceIcon": "icons_attachments/T_SVD_Polymer_Integral_Stock_13030000124.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13030000125",
+      "Name": "VSS Elite Integral Stock",
+      "SourceIcon": "icons_attachments/T_VSS_Elite_Integral_Stock_13030000125.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13030000127",
+      "Name": "XK Anti-Slip Rear Grip",
+      "SourceIcon": "icons_attachments/T_XK_Anti_Slip_Rear_Grip_13030000127.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13030000164",
+      "Name": "MP7 Balanced Rear Grip",
+      "SourceIcon": "icons_attachments/T_MP7_Balanced_Rear_Grip_13030000164.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13040000006",
+      "Name": "Lightning Rail Stock",
+      "SourceIcon": "icons_attachments/T_Lightning_Rail_Stock_13040000006.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13040000009",
+      "Name": "Core Rail Stock",
+      "SourceIcon": "icons_attachments/T_Core_Rail_Stock_13040000009.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13040000091",
+      "Name": "SG552 Bolt Cover",
+      "SourceIcon": "icons_attachments/T_SG552_Bolt_Cover_13040000091.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13040000092",
+      "Name": "SMG-45 Bolt Cover",
+      "SourceIcon": "icons_attachments/T_SMG_45_Bolt_Cover_13040000092.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13040000100",
+      "Name": "G3 Stock",
+      "SourceIcon": "icons_attachments/T_G3_Stock_13040000100.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13040000107",
+      "Name": "Cardinal Stable Stock",
+      "SourceIcon": "icons_attachments/T_Cardinal_Stable_Stock_13040000107.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13050000178",
+      "Name": "SR-25 Elite Handguard",
+      "SourceIcon": "icons_attachments/T_SR_25_Elite_Handguard_13050000178.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13050000180",
+      "Name": "Mini-14 Polymer Stock",
+      "SourceIcon": "icons_attachments/T_Mini_14_Polymer_Stock_13050000180.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13050000181",
+      "Name": "Mini-14 Polymer Integral Stock",
+      "SourceIcon": "icons_attachments/T_Mini_14_Polymer_Integral_Stock_13050000181.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13050000182",
+      "Name": "Mini-14 Adv. Frame System",
+      "SourceIcon": "icons_attachments/T_Mini_14_Adv_Frame_System_13050000182.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13050000183",
+      "Name": "M14 Adv. Frame System",
+      "SourceIcon": "icons_attachments/T_M14_Adv_Frame_System_13050000183.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13050000186",
+      "Name": "M249 Rail Handguard",
+      "SourceIcon": "icons_attachments/T_M249_Rail_Handguard_13050000186.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13050000188",
+      "Name": "M1014 Rail Handguard",
+      "SourceIcon": "icons_attachments/T_M1014_Rail_Handguard_13050000188.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13050000191",
+      "Name": "M870 Rail Handguard",
+      "SourceIcon": "icons_attachments/T_M870_Rail_Handguard_13050000191.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13050000254",
+      "Name": "SKS Advanced Handguard",
+      "SourceIcon": "icons_attachments/T_SKS_Advanced_Handguard_13050000254.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13050000281",
+      "Name": "UZI Rail Handguard",
+      "SourceIcon": "icons_attachments/T_UZI_Rail_Handguard_13050000281.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13050000325",
+      "Name": "M249 Bipod Handguard",
+      "SourceIcon": "icons_attachments/T_M249_Bipod_Handguard_13050000325.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13110000040",
+      "Name": "Holographic Sight",
+      "SourceIcon": "icons_attachments/T_Holographic_Sight_13110000040.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13110000042",
+      "Name": "Russian Accuracy 2x Scope",
+      "SourceIcon": "icons_attachments/T_Russian_Accuracy_2x_Scope_13110000042.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13110000043",
+      "Name": "Panoramic Red Dot Sight",
+      "SourceIcon": "icons_attachments/T_Panoramic_Red_Dot_Sight_13110000043.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13110000044",
+      "Name": "XRO Quick Response Sight",
+      "SourceIcon": "icons_attachments/T_XRO_Quick_Response_Sight_13110000044.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13110000046",
+      "Name": "Reflex Sight",
+      "SourceIcon": "icons_attachments/T_Reflex_Sight_13110000046.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13110000049",
+      "Name": "PSO Battle 2.5x Scope",
+      "SourceIcon": "icons_attachments/T_PSO_Battle_2_5x_Scope_13110000049.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13110000051",
+      "Name": "HAMR Combined Scope",
+      "SourceIcon": "icons_attachments/T_HAMR_Combined_Scope_13110000051.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13110000052",
+      "Name": "Recon 1.5/5 Adjustable Scope",
+      "SourceIcon": "icons_attachments/T_Recon_1_5_5_Adjustable_Scope_13110000052.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13110000056",
+      "Name": "Optical Sniper 8x Scope",
+      "SourceIcon": "icons_attachments/T_Optical_Sniper_8x_Scope_13110000056.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13120000030",
+      "Name": "5.56x45 30-Round Polymer Mag",
+      "SourceIcon": "icons_attachments/T_5_56x45_30_Round_Polymer_Mag_13120000030.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13120000035",
+      "Name": "Mini-14 20-Round Mag",
+      "SourceIcon": "icons_attachments/T_Mini_14_20_Round_Mag_13120000035.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13120000036",
+      "Name": "5.56x45 30-Round Aluminum Mag",
+      "SourceIcon": "icons_attachments/T_5_56x45_30_Round_Aluminum_Mag_13120000036.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13120000049",
+      "Name": "M14 30-Round Mag",
+      "SourceIcon": "icons_attachments/T_M14_30_Round_Mag_13120000049.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13120000053",
+      "Name": "M14 50-Round Drum Mag",
+      "SourceIcon": "icons_attachments/T_M14_50_Round_Drum_Mag_13120000053.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13120000054",
+      "Name": "G3 50-Round Drum Mag",
+      "SourceIcon": "icons_attachments/T_G3_50_Round_Drum_Mag_13120000054.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13120000150",
+      "Name": "SR-25 20-Round Mag",
+      "SourceIcon": "icons_attachments/T_SR_25_20_Round_Mag_13120000150.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13120000173",
+      "Name": "G3 30-Round Mag",
+      "SourceIcon": "icons_attachments/T_G3_30_Round_Mag_13120000173.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13120000174",
+      "Name": "SCAR-H 50-Round Drum Mag",
+      "SourceIcon": "icons_attachments/T_SCAR_H_50_Round_Drum_Mag_13120000174.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13120000234",
+      "Name": "M4 45-Round Extended Mag",
+      "SourceIcon": "icons_attachments/T_M4_45_Round_Extended_Mag_13120000234.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13120000254",
+      "Name": "VSS 45-Round Mag",
+      "SourceIcon": "icons_attachments/T_VSS_45_Round_Mag_13120000254.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13120000260",
+      "Name": "ASh-12 30-Round Extended Mag",
+      "SourceIcon": "icons_attachments/T_ASh_12_30_Round_Extended_Mag_13120000260.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13130000155",
+      "Name": "Practical Flash Hider",
+      "SourceIcon": "icons_attachments/T_Practical_Flash_Hider_13130000155.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13130000157",
+      "Name": "Practical Suppressor",
+      "SourceIcon": "icons_attachments/T_Practical_Suppressor_13130000157.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13130000158",
+      "Name": "Steel Muzzle Brake",
+      "SourceIcon": "icons_attachments/T_Steel_Muzzle_Brake_13130000158.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13130000159",
+      "Name": "Blazing Fire Suppressor",
+      "SourceIcon": "icons_attachments/T_Blazing_Fire_Suppressor_13130000159.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13130000160",
+      "Name": "Titanium Contest Muzzle Brake",
+      "SourceIcon": "icons_attachments/T_Titanium_Contest_Muzzle_Brake_13130000160.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13130000164",
+      "Name": "Whisper Tactical Suppressor",
+      "SourceIcon": "icons_attachments/T_Whisper_Tactical_Suppressor_13130000164.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13130000165",
+      "Name": "Poseidon Flash Hider",
+      "SourceIcon": "icons_attachments/T_Poseidon_Flash_Hider_13130000165.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13130000174",
+      "Name": "Bell Mouth Flash Hider",
+      "SourceIcon": "icons_attachments/T_Bell_Mouth_Flash_Hider_13130000174.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13130000175",
+      "Name": "AK Practical Compensator",
+      "SourceIcon": "icons_attachments/T_AK_Practical_Compensator_13130000175.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13130000178",
+      "Name": "Birdcage Flash Hider",
+      "SourceIcon": "icons_attachments/T_Birdcage_Flash_Hider_13130000178.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13130000184",
+      "Name": "Shotgun Practical Choke",
+      "SourceIcon": "icons_attachments/T_Shotgun_Practical_Choke_13130000184.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13130000201",
+      "Name": "OPS Suppressor",
+      "SourceIcon": "icons_attachments/T_OPS_Suppressor_13130000201.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13140000021",
+      "Name": "Practical Vertical Foregrip",
+      "SourceIcon": "icons_attachments/T_Practical_Vertical_Foregrip_13140000021.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13140000022",
+      "Name": "Phase Combat Foregrip",
+      "SourceIcon": "icons_attachments/T_Phase_Combat_Foregrip_13140000022.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13140000023",
+      "Name": "Mini Hand Stop",
+      "SourceIcon": "icons_attachments/T_Mini_Hand_Stop_13140000023.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13140000024",
+      "Name": "Competition Hand Stop",
+      "SourceIcon": "icons_attachments/T_Competition_Hand_Stop_13140000024.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13140000025",
+      "Name": "VFG Knight Foregrip",
+      "SourceIcon": "icons_attachments/T_VFG_Knight_Foregrip_13140000025.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13140000026",
+      "Name": "Angled Hand Stop",
+      "SourceIcon": "icons_attachments/T_Angled_Hand_Stop_13140000026.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13140000027",
+      "Name": "Tactical Angled Foregrip",
+      "SourceIcon": "icons_attachments/T_Tactical_Angled_Foregrip_13140000027.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13140000028",
+      "Name": "ZFSG Tactical Grip",
+      "SourceIcon": "icons_attachments/T_ZFSG_Tactical_Grip_13140000028.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13140000037",
+      "Name": "Folding Grip",
+      "SourceIcon": "icons_attachments/T_Folding_Grip_13140000037.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13160000005",
+      "Name": "PEQ-2 Red Laser-Light Combo",
+      "SourceIcon": "icons_attachments/T_PEQ_2_Red_Laser_Light_Combo_13160000005.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13160000006",
+      "Name": "LA-3C Green Laser-Light Combo",
+      "SourceIcon": "icons_attachments/T_LA_3C_Green_Laser_Light_Combo_13160000006.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13160000007",
+      "Name": "Flare Tactical Flashlight",
+      "SourceIcon": "icons_attachments/T_Flare_Tactical_Flashlight_13160000007.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13160000008",
+      "Name": "Practical Weapon Light‏‏‎‏",
+      "SourceIcon": "icons_attachments/T_Practical_Weapon_Light_13160000008.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13160000009",
+      "Name": "PERST-7 Blue Laser-Light Combo",
+      "SourceIcon": "icons_attachments/T_PERST_7_Blue_Laser_Light_Combo_13160000009.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13160000013",
+      "Name": "CAR-15 Bound Flashlight",
+      "SourceIcon": "icons_attachments/T_CAR_15_Bound_Flashlight_13160000013.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13160000015",
+      "Name": "Underbarrel Pistol Light",
+      "SourceIcon": "icons_attachments/T_Underbarrel_Pistol_Light_13160000015.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13170000001",
+      "Name": "AWM Bipod",
+      "SourceIcon": "icons_attachments/T_AWM_Bipod_13170000001.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13170000002",
+      "Name": "PKM Bipod",
+      "SourceIcon": "icons_attachments/T_PKM_Bipod_13170000002.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13170000003",
+      "Name": "SV-98 Bipod",
+      "SourceIcon": "icons_attachments/T_SV_98_Bipod_13170000003.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13200000006",
+      "Name": "AWM M-Lok Kit",
+      "SourceIcon": "icons_attachments/T_AWM_M_Lok_Kit_13200000006.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13220000001",
+      "Name": "95 Longbow Platform Kit",
+      "SourceIcon": "icons_attachments/T_95_Longbow_Platform_Kit_13220000001.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13320000001",
+      "Name": "Ranger Handguard",
+      "SourceIcon": "icons_attachments/T_Ranger_Handguard_13320000001.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "13320000005",
+      "Name": "KC Hound Handguard",
+      "SourceIcon": "icons_attachments/T_KC_Hound_Handguard_13320000005.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050100019",
+      "Name": "East Wing Manager's Office",
+      "SourceIcon": "icons_keys/T_East_Wing_Manager_s_Office_15050100019.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050100008",
+      "Name": "Substation Tech Room",
+      "SourceIcon": "icons_keys/T_Substation_Tech_Room_15050100008.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050100013",
+      "Name": "West Wing Control Room",
+      "SourceIcon": "icons_keys/T_West_Wing_Control_Room_15050100013.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050100014",
+      "Name": "West Wing Monitoring Room",
+      "SourceIcon": "icons_keys/T_West_Wing_Monitoring_Room_15050100014.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050100016",
+      "Name": "Equipment Collection Room",
+      "SourceIcon": "icons_keys/T_Equipment_Collection_Room_15050100016.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050100006",
+      "Name": "Ticket Office",
+      "SourceIcon": "icons_keys/T_Ticket_Office_15050100006.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050100004",
+      "Name": "Barracks Storage Room",
+      "SourceIcon": "icons_keys/T_Barracks_Storage_Room_15050100004.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050100001",
+      "Name": "Cement Plant Office",
+      "SourceIcon": "icons_keys/T_Cement_Plant_Office_15050100001.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050100003",
+      "Name": "Cement Plant - Dormitory 201",
+      "SourceIcon": "icons_keys/T_Cement_Plant_Dormitory_201_15050100003.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050100007",
+      "Name": "Central VIP Room",
+      "SourceIcon": "icons_keys/T_Central_VIP_Room_15050100007.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050100011",
+      "Name": "West Wing Infirmary",
+      "SourceIcon": "icons_keys/T_West_Wing_Infirmary_15050100011.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050100009",
+      "Name": "Substation Dormitory",
+      "SourceIcon": "icons_keys/T_Substation_Dormitory_15050100009.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050200001",
+      "Name": "CEO Office Reception Room",
+      "SourceIcon": "icons_keys/T_CEO_Office_Reception_Room_15050200001.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050200005",
+      "Name": "Test Range Core",
+      "SourceIcon": "icons_keys/T_Test_Range_Core_15050200005.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050200004",
+      "Name": "Black Chamber Server Room",
+      "SourceIcon": "icons_keys/T_Black_Chamber_Server_Room_15050200004.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050200003",
+      "Name": "Test Range Data Center",
+      "SourceIcon": "icons_keys/T_Test_Range_Data_Center_15050200003.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050200002",
+      "Name": "Eastern Suspension Bridge",
+      "SourceIcon": "icons_keys/T_Eastern_Suspension_Bridge_15050200002.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050200011",
+      "Name": "Test Range Glass Room",
+      "SourceIcon": "icons_keys/T_Test_Range_Glass_Room_15050200011.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050200012",
+      "Name": "No.3 Dormitory Back Room",
+      "SourceIcon": "icons_keys/T_No_3_Dormitory_Back_Room_15050200012.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050200009",
+      "Name": "Employee Passage",
+      "SourceIcon": "icons_keys/T_Employee_Passage_15050200009.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050200007",
+      "Name": "West Gate",
+      "SourceIcon": "icons_keys/T_West_Gate_15050200007.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050200010",
+      "Name": "Assembly Workshop 2F Lab",
+      "SourceIcon": "icons_keys/T_Assembly_Workshop_2F_Lab_15050200010.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050200008",
+      "Name": "Central Command Room 3F",
+      "SourceIcon": "icons_keys/T_Central_Command_Room_3F_15050200008.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050200006",
+      "Name": "Buoyancy Lab Infirmary",
+      "SourceIcon": "icons_keys/T_Buoyancy_Lab_Infirmary_15050200006.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300001",
+      "Name": "King's Suite",
+      "SourceIcon": "icons_keys/T_King_s_Suite_15050300001.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300013",
+      "Name": "Radar Station UAV Platform",
+      "SourceIcon": "icons_keys/T_Radar_Station_UAV_Platform_15050300013.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300005",
+      "Name": "Prince's Suite",
+      "SourceIcon": "icons_keys/T_Prince_s_Suite_15050300005.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300019",
+      "Name": "Lab Building Archive Room",
+      "SourceIcon": "icons_keys/T_Lab_Building_Archive_Room_15050300019.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300008",
+      "Name": "Spades Room",
+      "SourceIcon": "icons_keys/T_Spades_Room_15050300008.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300015",
+      "Name": "Radar Station Data Center",
+      "SourceIcon": "icons_keys/T_Radar_Station_Data_Center_15050300015.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300020",
+      "Name": "Lab Building Office",
+      "SourceIcon": "icons_keys/T_Lab_Building_Office_15050300020.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300011",
+      "Name": "Diamonds Room",
+      "SourceIcon": "icons_keys/T_Diamonds_Room_15050300011.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300014",
+      "Name": "Radar Station Control Room",
+      "SourceIcon": "icons_keys/T_Radar_Station_Control_Room_15050300014.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300032",
+      "Name": "General's Room",
+      "SourceIcon": "icons_keys/T_General_s_Room_15050300032.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300026",
+      "Name": "Town Diner",
+      "SourceIcon": "icons_keys/T_Town_Diner_15050300026.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300025",
+      "Name": "Cargo Plane Conference Room",
+      "SourceIcon": "icons_keys/T_Cargo_Plane_Conference_Room_15050300025.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300017",
+      "Name": "Radar Station Conference Room",
+      "SourceIcon": "icons_keys/T_Radar_Station_Conference_Room_15050300017.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300029",
+      "Name": "Checkpoint Storeroom",
+      "SourceIcon": "icons_keys/T_Checkpoint_Storeroom_15050300029.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300021",
+      "Name": "Radar Station Side Entrance Keycard",
+      "SourceIcon": "icons_keys/T_Radar_Station_Side_Entrance_Keycard_15050300021.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300031",
+      "Name": "Farm Admin Room",
+      "SourceIcon": "icons_keys/T_Farm_Admin_Room_15050300031.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050300033",
+      "Name": "Small Train Station Ticket Office",
+      "SourceIcon": "icons_keys/T_Small_Train_Station_Ticket_Office_15050300033.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400001",
+      "Name": "Underground Vault Storage",
+      "SourceIcon": "icons_keys/T_Underground_Vault_Storage_15050400001.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400006",
+      "Name": "Hotel Dining Room",
+      "SourceIcon": "icons_keys/T_Hotel_Dining_Room_15050400006.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400005",
+      "Name": "Old Bath VIP Room",
+      "SourceIcon": "icons_keys/T_Old_Bath_VIP_Room_15050400005.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400002",
+      "Name": "Museum Exhibition Suite",
+      "SourceIcon": "icons_keys/T_Museum_Exhibition_Suite_15050400002.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400013",
+      "Name": "CEO Conference Room",
+      "SourceIcon": "icons_keys/T_CEO_Conference_Room_15050400013.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400016",
+      "Name": "Relink Implant Surgery Room",
+      "SourceIcon": "icons_keys/T_Relink_Implant_Surgery_Room_15050400016.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400017",
+      "Name": "Medical Conference Room",
+      "SourceIcon": "icons_keys/T_Medical_Conference_Room_15050400017.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400003",
+      "Name": "Museum Abandoned Exhibition Hall",
+      "SourceIcon": "icons_keys/T_Museum_Abandoned_Exhibition_Hall_15050400003.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400011",
+      "Name": "Interrogation Room 1",
+      "SourceIcon": "icons_keys/T_Interrogation_Room_1_15050400011.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400018",
+      "Name": "Outpatient Room",
+      "SourceIcon": "icons_keys/T_Outpatient_Room_15050400018.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400014",
+      "Name": "New Tower of Babel Power Supply Access Card",
+      "SourceIcon": "icons_keys/T_New_Tower_of_Babel_Power_Supply_Access_15050400014.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400015",
+      "Name": "Biological Data Server Room",
+      "SourceIcon": "icons_keys/T_Biological_Data_Server_Room_15050400015.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400004",
+      "Name": "Museum Surveillance Room",
+      "SourceIcon": "icons_keys/T_Museum_Surveillance_Room_15050400004.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400012",
+      "Name": "Ocean Surveillance Room",
+      "SourceIcon": "icons_keys/T_Ocean_Surveillance_Room_15050400012.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400010",
+      "Name": "Old Bath Diner",
+      "SourceIcon": "icons_keys/T_Old_Bath_Diner_15050400010.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400009",
+      "Name": "East Town Residential Bedroom",
+      "SourceIcon": "icons_keys/T_East_Town_Residential_Bedroom_15050400009.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400007",
+      "Name": "Hotel Staff Break Room",
+      "SourceIcon": "icons_keys/T_Hotel_Staff_Break_Room_15050400007.png",
+      "Reason": "matching local texture unavailable"
+    },
+    {
+      "ID": "15050400008",
+      "Name": "West Town Residential Bedroom",
+      "SourceIcon": "icons_keys/T_West_Town_Residential_Bedroom_15050400008.png",
+      "Reason": "matching local texture unavailable"
+    }
+  ],
+  "DefaultedFields": [
+    {
+      "ID": "15010010004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15010010008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15010010013",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15010010015",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15010050001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15020010001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15020010002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15020010003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15020010005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15020010006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15020010007",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15020010008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15020010015",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15020010016",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15020010024",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15020010031",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15020010033",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15020010035",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15020010036",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15020050007",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15020050008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15030010001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15030010002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15030010007",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15030010008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15030010009",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15030010012",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15030040001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15030040003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15030040005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15030040006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15030040007",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15030040013",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15030050001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15030050002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15030050019",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15040010003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15040010007",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15040010008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15040010014",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15040010019",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15040050002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060010001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060010002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060010004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060010006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060010008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060010009",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060040001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060040002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060040004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060080001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060080004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060080005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060080008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060080010",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060080011",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060080014",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15060080015",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15070010005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15070010006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15070040001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15070040002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15070040003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15070050001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15070050002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15070050003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080010003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080010004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080040001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080040002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080040003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050009",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050011",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050012",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050013",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050015",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050045",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050056",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050057",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050058",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050066",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050098",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050099",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050100",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050101",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050102",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050103",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050105",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050107",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050108",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050109",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050110",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050111",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15080050112",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15090010024",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13020000167",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13020000173",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13020000230",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13020000231",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13020000239",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13020000291",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13020000347",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13020000348",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13020000355",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13020000362",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13020000366",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13020000372",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13030000060",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13030000106",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13030000109",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13030000110",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13030000111",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13030000112",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13030000113",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13030000114",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13030000115",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13030000117",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13030000121",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13030000124",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13030000125",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13030000127",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13030000164",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13040000006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13040000009",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13040000091",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13040000092",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13040000100",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13040000107",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13050000178",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13050000180",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13050000181",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13050000182",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13050000183",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13050000186",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13050000188",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13050000191",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13050000254",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13050000281",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13050000325",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13110000040",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13110000042",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13110000043",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13110000044",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13110000046",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13110000049",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13110000051",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13110000052",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13110000056",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13120000030",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13120000035",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13120000036",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13120000049",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13120000053",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13120000054",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13120000150",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13120000173",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13120000174",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13120000234",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13120000254",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13120000260",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13130000155",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13130000157",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13130000158",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13130000159",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13130000160",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13130000164",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13130000165",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13130000174",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13130000175",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13130000178",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13130000184",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13130000201",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13140000021",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13140000022",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13140000023",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13140000024",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13140000025",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13140000026",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13140000027",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13140000028",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13140000037",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13160000005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13160000006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13160000007",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13160000008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13160000009",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13160000013",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13160000015",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13170000001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13170000002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13170000003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13200000006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13220000001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13320000001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "13320000005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070001001",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070001001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070001002",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070001002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070001003",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070001003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070001004",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070001004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070002001",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070002001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070002002",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070002002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070002003",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070002003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070002004",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070002004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070003001",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070003001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070003002",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070003002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070003003",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070003003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070003004",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070003004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070004001",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070004001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070004002",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070004002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070004003",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070004003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070004004",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070004004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070005001",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070005001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070005003",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070005003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11070005004",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11070005004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080001001",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080001001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080001002",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080001002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080001003",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080001003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080001004",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080001004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080001005",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080001005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080002001",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080002001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080002002",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080002002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080002003",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080002003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080002004",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080002004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080003001",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080003001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080003002",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080003002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080003003",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080003003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080003004",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080003004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080003005",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080003005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080004001",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080004001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080004002",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080004002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080004003",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080004003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080004004",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080004004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080004005",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080004005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080005001",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080005001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080005002",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080005002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080005003",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080005003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080005004",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080005004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080006002",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080006002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080006003",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080006003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11080006004",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "11080006004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010006002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010006003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010006004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010005001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010005002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010005003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010005004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010004001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010004002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010004003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010004004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010003001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010003002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010003003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010003004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010002001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010002002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010002003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010002004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010001001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010001002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010001003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11010001004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050006001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050006002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050006003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050006004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050005001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050005002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050005003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050005004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050004001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050004002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050004003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050004004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050004007",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050003001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050003002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050003003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050003004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050002001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050002002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050002003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050002004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050001001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050001002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050001003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "11050001004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14020000001",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14020000001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14020000002",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14020000002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14020000003",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14020000003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14020000004",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14020000004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14020000005",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14020000005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14020000006",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14020000006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14030000001",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14030000001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14030000002",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14030000002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14030000003",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14030000003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14040000001",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14040000001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14040000002",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14040000002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14050000001",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14050000001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14050000002",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14050000002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14050000003",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14050000003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14060000001",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14060000001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14060000002",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14060000002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14060000003",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14060000003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14060000004",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14060000004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14060000005",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14060000005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14060000006",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14060000006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14060000007",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14060000007",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14060000008",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14060000008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14070000001",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14070000001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14070000003",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14070000003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14070000004",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14070000004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14070000005",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14070000005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14070000006",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14070000006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14070000007",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14070000007",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14070000008",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14070000008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "14070000009",
+      "Field": "Weight",
+      "Value": 1.0,
+      "Reason": "source unavailable; existing project value or 1.0 test default"
+    },
+    {
+      "ID": "14070000009",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37100100001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37100200001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37100300001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37100400001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37100500001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37120100001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37120200001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37120300001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37120400001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37120500001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37130200001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37130300001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37130400001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37130500001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37110100001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37110200001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37110300001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37110400001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37110500001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37150400001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37150500001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37150600001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37170300001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37170400001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37170500001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37170600001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37180300001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37180400001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37180500001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37180600001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37240700001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37140300001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37140400001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37140500001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37160300001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37160400002",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37160400001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37160500001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37260300001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37260400001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37260500001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37210000001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37210100001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37210200001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37210300001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37210400001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37210500001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37200000001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37200100001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37200200001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37200300001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37200400001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37190000001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37190100001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37190200001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37190300001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37190400001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37220000001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37220200001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37220300001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37220400001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37230200001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37230300001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37230400001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37250000001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37250000002",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37250100001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37250200002",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37250300001",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37250300002",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "37250400002",
+      "Field": "MaxStack",
+      "Value": 60,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000012",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000016",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000021",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000023",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000038",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000010",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000024",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000014",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000013",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000015",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000037",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000018",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000031",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18010000017",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18020000008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18020000009",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18020000006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18020000002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18020000003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18020000005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18020000001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18020000010",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18020000004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18050000004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18050000007",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18050000031",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18050000006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18050000005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18050000003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18050000002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18060000011",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18060000007",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18060000008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18060000009",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18040000003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18040000001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18040000002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18030000001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18030000004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18030000002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18070000003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18070000004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18070000033",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18070000002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18070000006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18070000010",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "18070000005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050100019",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050100008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050100013",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050100014",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050100016",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050100006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050100004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050100001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050100003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050100007",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050100011",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050100009",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050200001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050200005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050200004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050200003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050200002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050200011",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050200012",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050200009",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050200007",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050200010",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050200008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050200006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300013",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300019",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300015",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300020",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300011",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300014",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300032",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300026",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300025",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300017",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300029",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300021",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300031",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050300033",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400001",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400006",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400005",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400002",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400013",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400016",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400017",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400003",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400011",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400018",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400014",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400015",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400004",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400012",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400010",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400009",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400007",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    },
+    {
+      "ID": "15050400008",
+      "Field": "MaxStack",
+      "Value": 1,
+      "Reason": "project test policy; not verified per-item game stack limit"
+    }
+  ],
+  "Excluded": "World loot-container actors are separate from inventory items",
+  "ItemLevel": "Source grade/itemLevel; a source value of zero is retained as unknown/ungraded, not changed to one"
+}

@@ -1,0 +1,47 @@
+{
+  "UserID": "demo-player-001",
+  "Level": 12,
+  "BlackSiteLevels": {
+    "StashLevel": 10,
+    "CommandCenterLevel": 6,
+    "TrainingCenterLevel": 7,
+    "FiringRangeLevel": 7,
+    "DivingCenterLevel": 2,
+    "CollectionRoomLevel": 1,
+    "DecontaminationRoomLevel": 0
+  },
+  "MainStashContainerGUID": "4cb62615-4315-52f4-9991-8e32865ba451",
+  "StashContainers": [
+    {
+      "ContainerGUID": "4cb62615-4315-52f4-9991-8e32865ba451",
+      "LayoutRowName": "SafeBox_Basic",
+      "Items": [
+        {
+          "ItemGUID": "eff008e7-5519-5ba1-b39e-819b5c2d27d3",
+          "ItemDefinitionID": "15010010004",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "4cb62615-4315-52f4-9991-8e32865ba451",
+            "GridIndex": 0,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": true,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        }
+      ],
+      "StorageTag": {
+        "TagName": "Storage.Stash.Main"
+      },
+      "ContainerLevel": 0,
+      "InstalledSlotIndex": 0
+    }
+  ]
+}

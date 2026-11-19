@@ -113,6 +113,12 @@ bool UJsonHelper::MakeLoginResultFromJson(const TSharedPtr<FJsonObject>& JsonObj
     TArray<FStashData> StashContainers;
     TArray<FInventoryItem> InstalledStashBoxes;
     TArray<FInventoryItem> StashItems;
+    TArray<FInventoryItem> EquippedItems;
+    if (JsonObject->HasField(TEXT("EquippedItems"))
+        && !ReadStructArray(*JsonObject, TEXT("EquippedItems"), EquippedItems))
+    {
+        return false;
+    }
     if (JsonObject->HasField(TEXT("StashContainers")))
     {
         if (!MainStashContainerGUID.IsValid()
@@ -187,6 +193,7 @@ bool UJsonHelper::MakeLoginResultFromJson(const TSharedPtr<FJsonObject>& JsonObj
     OutResult.MainStashContainerGUID = MainStashContainerGUID;
     OutResult.StashContainers = MoveTemp(StashContainers);
     OutResult.InstalledStashBoxes = MoveTemp(InstalledStashBoxes);
+    OutResult.EquippedItems = MoveTemp(EquippedItems);
 
     return true;
 }

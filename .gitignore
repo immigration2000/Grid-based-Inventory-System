@@ -95,3 +95,9 @@ Plugins/**/Binaries/*
 Plugins/**/Intermediate/*
 
 # End of https://www.toptal.com/developers/gitignore/api/unrealengine
+
+# Local ASP.NET build output and per-machine configuration
+Server/**/bin/
+Server/**/obj/
+Server/**/appsettings.Local.json
+Server/**/TestResults/

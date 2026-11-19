@@ -1,0 +1,67 @@
+{
+  "UserID": "demo-player-001",
+  "Level": 12,
+  "BlackSiteLevels": {
+    "StashLevel": 10,
+    "CommandCenterLevel": 6,
+    "TrainingCenterLevel": 7,
+    "FiringRangeLevel": 7,
+    "DivingCenterLevel": 2,
+    "CollectionRoomLevel": 1,
+    "DecontaminationRoomLevel": 0
+  },
+  "MainStashContainerGUID": "aea690e2-8ae6-54e5-bf1e-4de9bd9c2c0a",
+  "StashContainers": [
+    {
+      "ContainerGUID": "aea690e2-8ae6-54e5-bf1e-4de9bd9c2c0a",
+      "LayoutRowName": "SafeBox_Ultimate",
+      "Items": [
+        {
+          "ItemGUID": "1d03dde5-a866-5377-9d8e-f6ad6252fee0",
+          "ItemDefinitionID": "15010010004",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "aea690e2-8ae6-54e5-bf1e-4de9bd9c2c0a",
+            "GridIndex": 0,
+            "CellPosition": {
+              "X": 1,
+              "Y": 2
+            },
+            "bRotated": true,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "0583d95f-44f8-5b63-b3a4-5d71eb5d8474",
+          "ItemDefinitionID": "15010010015",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "aea690e2-8ae6-54e5-bf1e-4de9bd9c2c0a",
+            "GridIndex": 0,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        }
+      ],
+      "StorageTag": {
+        "TagName": "Storage.Stash.Main"
+      },
+      "ContainerLevel": 0,
+      "InstalledSlotIndex": 0
+    }
+  ]
+}

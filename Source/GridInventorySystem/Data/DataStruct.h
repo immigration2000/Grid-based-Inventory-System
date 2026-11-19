@@ -202,6 +202,10 @@ USTRUCT(BlueprintType) struct FPlayerData {
 
 	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
 	TArray<FInventoryItem> InstalledStashBoxes;
+
+	// Non-container equipment. Storage equipment stays in FStashData.InstalledBoxItem.
+	UPROPERTY(BlueprintReadWrite, Category = "Inventory")
+	TArray<FInventoryItem> EquippedItems;
 	//..추가 예정
 };
 

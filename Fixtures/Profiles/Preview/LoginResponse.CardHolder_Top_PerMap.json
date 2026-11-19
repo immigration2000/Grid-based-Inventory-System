@@ -1,0 +1,267 @@
+{
+  "UserID": "demo-player-001",
+  "Level": 12,
+  "BlackSiteLevels": {
+    "StashLevel": 10,
+    "CommandCenterLevel": 6,
+    "TrainingCenterLevel": 7,
+    "FiringRangeLevel": 7,
+    "DivingCenterLevel": 2,
+    "CollectionRoomLevel": 1,
+    "DecontaminationRoomLevel": 0
+  },
+  "MainStashContainerGUID": "693cc8ae-7e28-5ae2-8934-5e204b8188d6",
+  "StashContainers": [
+    {
+      "ContainerGUID": "693cc8ae-7e28-5ae2-8934-5e204b8188d6",
+      "LayoutRowName": "CardHolder_Top_PerMap",
+      "Items": [
+        {
+          "ItemGUID": "2be509f0-a7fe-50ae-bd64-22b78b4019f0",
+          "ItemDefinitionID": "15050100008",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "693cc8ae-7e28-5ae2-8934-5e204b8188d6",
+            "GridIndex": 0,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "091aada1-4de3-5bcc-8b9c-826507899490",
+          "ItemDefinitionID": "15050100019",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "693cc8ae-7e28-5ae2-8934-5e204b8188d6",
+            "GridIndex": 1,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "c03f6597-ebcb-5a1f-952f-111770785f22",
+          "ItemDefinitionID": "15050100008",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "693cc8ae-7e28-5ae2-8934-5e204b8188d6",
+            "GridIndex": 2,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "c9cf949a-4f96-5a8a-af21-d83b5fab3e00",
+          "ItemDefinitionID": "15050100019",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "693cc8ae-7e28-5ae2-8934-5e204b8188d6",
+            "GridIndex": 3,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "cc9ea971-e00c-5c2a-ae9a-9551e35bcdd0",
+          "ItemDefinitionID": "15050100008",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "693cc8ae-7e28-5ae2-8934-5e204b8188d6",
+            "GridIndex": 4,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "49180c26-a1a7-5881-8018-12870f4471e9",
+          "ItemDefinitionID": "15050100019",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "693cc8ae-7e28-5ae2-8934-5e204b8188d6",
+            "GridIndex": 5,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "7e8bc54a-bb11-55a3-baf2-27d54c0e5bfe",
+          "ItemDefinitionID": "15050100008",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "693cc8ae-7e28-5ae2-8934-5e204b8188d6",
+            "GridIndex": 6,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "0a5b120d-47f8-550b-ba6c-b7ef0071f35f",
+          "ItemDefinitionID": "15050100019",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "693cc8ae-7e28-5ae2-8934-5e204b8188d6",
+            "GridIndex": 7,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "d660eb48-cf32-5f45-8f67-0b7f710b1c2a",
+          "ItemDefinitionID": "15050100008",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "693cc8ae-7e28-5ae2-8934-5e204b8188d6",
+            "GridIndex": 8,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "bae5e899-ea3a-53ec-818f-e88580902bc3",
+          "ItemDefinitionID": "15050100019",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "693cc8ae-7e28-5ae2-8934-5e204b8188d6",
+            "GridIndex": 9,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "5cc1100c-7733-5a15-acd1-f6554f649402",
+          "ItemDefinitionID": "15050100008",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "693cc8ae-7e28-5ae2-8934-5e204b8188d6",
+            "GridIndex": 10,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "88aa53c7-d44f-540c-b424-7b56c87abf01",
+          "ItemDefinitionID": "15050100019",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "693cc8ae-7e28-5ae2-8934-5e204b8188d6",
+            "GridIndex": 11,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        }
+      ],
+      "StorageTag": {
+        "TagName": "Storage.Stash.Main"
+      },
+      "ContainerLevel": 0,
+      "InstalledSlotIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "UserID": "demo-player-001",
+  "Level": 12,
+  "BlackSiteLevels": {
+    "StashLevel": 10,
+    "CommandCenterLevel": 6,
+    "TrainingCenterLevel": 7,
+    "FiringRangeLevel": 7,
+    "DivingCenterLevel": 2,
+    "CollectionRoomLevel": 1,
+    "DecontaminationRoomLevel": 0
+  },
+  "MainStashContainerGUID": "ea5f9e26-b028-54d5-ba00-4597a62c4bc7",
+  "StashContainers": [
+    {
+      "ContainerGUID": "ea5f9e26-b028-54d5-ba00-4597a62c4bc7",
+      "LayoutRowName": "CardHolder_Advanced_PerMap",
+      "Items": [
+        {
+          "ItemGUID": "756f7387-a3ab-5b60-a6e0-4790d155dd57",
+          "ItemDefinitionID": "15050100008",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "ea5f9e26-b028-54d5-ba00-4597a62c4bc7",
+            "GridIndex": 0,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "67e3cf71-b841-598b-b483-d52258a35d66",
+          "ItemDefinitionID": "15050100019",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "ea5f9e26-b028-54d5-ba00-4597a62c4bc7",
+            "GridIndex": 1,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "59f0fd15-9392-574d-9f3c-c7019eaec4d7",
+          "ItemDefinitionID": "15050100008",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "ea5f9e26-b028-54d5-ba00-4597a62c4bc7",
+            "GridIndex": 2,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "13fd8576-79f6-50b8-a620-153a8171d6d6",
+          "ItemDefinitionID": "15050100019",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "ea5f9e26-b028-54d5-ba00-4597a62c4bc7",
+            "GridIndex": 3,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "4e5c3370-6b3c-5b83-b4b2-f87e2b59a4d7",
+          "ItemDefinitionID": "15050100008",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "ea5f9e26-b028-54d5-ba00-4597a62c4bc7",
+            "GridIndex": 4,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        },
+        {
+          "ItemGUID": "29727f7d-dd9d-5eb5-8749-f5c63758c7b8",
+          "ItemDefinitionID": "15050100019",
+          "Quantity": 1,
+          "MaxDurability": 0,
+          "CurrentDurability": 0,
+          "Location": {
+            "LocationType": 1,
+            "ContainerGUID": "ea5f9e26-b028-54d5-ba00-4597a62c4bc7",
+            "GridIndex": 5,
+            "CellPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "bRotated": false,
+            "EquipmentSlotTag": {
+              "TagName": "None"
+            }
+          }
+        }
+      ],
+      "StorageTag": {
+        "TagName": "Storage.Stash.Main"
+      },
+      "ContainerLevel": 0,
+      "InstalledSlotIndex": 0
+    }
+  ]
+}

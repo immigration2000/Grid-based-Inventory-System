@@ -2,124 +2,1311 @@
   {
     "Name": "Backpack_Sling_11080001001",
     "Grids": [
-      { "GridSize": { "X": 2, "Y": 3 }, "GridPosition": { "X": 0, "Y": 0 } }
+      {
+        "GridSize": {
+          "X": 2,
+          "Y": 3
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
     ]
   },
   {
     "Name": "Backpack_HeavyClimbing_11080006002",
     "Grids": [
-      { "GridSize": { "X": 5, "Y": 6 }, "GridPosition": { "X": 0, "Y": 0 } },
-      { "GridSize": { "X": 1, "Y": 2 }, "GridPosition": { "X": 0, "Y": 6 } },
-      { "GridSize": { "X": 3, "Y": 2 }, "GridPosition": { "X": 1, "Y": 6 } },
-      { "GridSize": { "X": 1, "Y": 2 }, "GridPosition": { "X": 4, "Y": 6 } }
+      {
+        "GridSize": {
+          "X": 5,
+          "Y": 6
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 6
+        }
+      },
+      {
+        "GridSize": {
+          "X": 3,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 1,
+          "Y": 6
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 4,
+          "Y": 6
+        }
+      }
     ]
   },
   {
     "Name": "ChestRig_D01Light_11070002003",
     "Grids": [
-      { "GridSize": { "X": 1, "Y": 1 }, "GridPosition": { "X": 0, "Y": 0 } },
-      { "GridSize": { "X": 1, "Y": 1 }, "GridPosition": { "X": 0, "Y": 1 } },
-      { "GridSize": { "X": 1, "Y": 2 }, "GridPosition": { "X": 1, "Y": 0 } },
-      { "GridSize": { "X": 1, "Y": 2 }, "GridPosition": { "X": 2, "Y": 0 } },
-      { "GridSize": { "X": 1, "Y": 2 }, "GridPosition": { "X": 3, "Y": 0 } }
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 1
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 1,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 2,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 3,
+          "Y": 0
+        }
+      }
     ]
   },
   {
     "Name": "ChestRig_DARAssault_11070005004",
     "Grids": [
-      { "GridSize": { "X": 2, "Y": 1 }, "GridPosition": { "X": 0, "Y": 0 } },
-      { "GridSize": { "X": 2, "Y": 2 }, "GridPosition": { "X": 0, "Y": 1 } },
-      { "GridSize": { "X": 1, "Y": 3 }, "GridPosition": { "X": 0, "Y": 3 } },
-      { "GridSize": { "X": 1, "Y": 3 }, "GridPosition": { "X": 1, "Y": 3 } },
-      { "GridSize": { "X": 2, "Y": 1 }, "GridPosition": { "X": 2, "Y": 0 } },
-      { "GridSize": { "X": 2, "Y": 2 }, "GridPosition": { "X": 2, "Y": 1 } },
-      { "GridSize": { "X": 2, "Y": 3 }, "GridPosition": { "X": 2, "Y": 3 } }
+      {
+        "GridSize": {
+          "X": 2,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 2,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 1
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 3
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 3
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 3
+        },
+        "GridPosition": {
+          "X": 1,
+          "Y": 3
+        }
+      },
+      {
+        "GridSize": {
+          "X": 2,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 2,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 2,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 2,
+          "Y": 1
+        }
+      },
+      {
+        "GridSize": {
+          "X": 2,
+          "Y": 3
+        },
+        "GridPosition": {
+          "X": 2,
+          "Y": 3
+        }
+      }
     ]
   },
   {
     "Name": "ChestRig_DRCAdvancedRecon_Half_11070004003",
     "Grids": [
-      { "GridSize": { "X": 2, "Y": 2 }, "GridPosition": { "X": 0, "Y": 0 } },
-      { "GridSize": { "X": 2, "Y": 2 }, "GridPosition": { "X": 2, "Y": 0 } },
-      { "GridSize": { "X": 1, "Y": 3 }, "GridPosition": { "X": 0.5, "Y": 2 } },
-      { "GridSize": { "X": 1, "Y": 3 }, "GridPosition": { "X": 1.5, "Y": 2 } },
-      { "GridSize": { "X": 1, "Y": 3 }, "GridPosition": { "X": 2.5, "Y": 2 } }
+      {
+        "GridSize": {
+          "X": 2,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 2,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 2,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 3
+        },
+        "GridPosition": {
+          "X": 0.5,
+          "Y": 2
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 3
+        },
+        "GridPosition": {
+          "X": 1.5,
+          "Y": 2
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 3
+        },
+        "GridPosition": {
+          "X": 2.5,
+          "Y": 2
+        }
+      }
     ]
   },
   {
     "Name": "Stash_Main_00",
     "Grids": [
-      { "GridSize": { "X": 9, "Y": 35 }, "GridPosition": { "X": 0, "Y": 0 } }
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 35
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
     ]
   },
   {
     "Name": "Stash_Main_01",
     "Grids": [
-      { "GridSize": { "X": 9, "Y": 36 }, "GridPosition": { "X": 0, "Y": 0 } }
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 36
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
     ]
   },
   {
     "Name": "Stash_Main_02",
     "Grids": [
-      { "GridSize": { "X": 9, "Y": 37 }, "GridPosition": { "X": 0, "Y": 0 } }
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 37
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
     ]
   },
   {
     "Name": "Stash_Main_03",
     "Grids": [
-      { "GridSize": { "X": 9, "Y": 38 }, "GridPosition": { "X": 0, "Y": 0 } }
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 38
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
     ]
   },
   {
     "Name": "Stash_Main_04",
     "Grids": [
-      { "GridSize": { "X": 9, "Y": 39 }, "GridPosition": { "X": 0, "Y": 0 } }
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 39
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
     ]
   },
   {
     "Name": "Stash_Main_05",
     "Grids": [
-      { "GridSize": { "X": 9, "Y": 40 }, "GridPosition": { "X": 0, "Y": 0 } }
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 40
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
     ]
   },
   {
     "Name": "Stash_Main_06",
     "Grids": [
-      { "GridSize": { "X": 9, "Y": 41 }, "GridPosition": { "X": 0, "Y": 0 } }
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 41
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
     ]
   },
   {
     "Name": "Stash_Main_07",
     "Grids": [
-      { "GridSize": { "X": 9, "Y": 42 }, "GridPosition": { "X": 0, "Y": 0 } }
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 42
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
     ]
   },
   {
     "Name": "Stash_Main_08",
     "Grids": [
-      { "GridSize": { "X": 9, "Y": 43 }, "GridPosition": { "X": 0, "Y": 0 } }
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 43
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
     ]
   },
   {
     "Name": "Stash_Main_09",
     "Grids": [
-      { "GridSize": { "X": 9, "Y": 44 }, "GridPosition": { "X": 0, "Y": 0 } }
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 44
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
     ]
   },
   {
     "Name": "Stash_Main_10",
     "Grids": [
-      { "GridSize": { "X": 9, "Y": 45 }, "GridPosition": { "X": 0, "Y": 0 } }
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 45
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
     ]
   },
   {
     "Name": "Pocket",
     "Grids": [
-      { "GridSize": { "X": 1, "Y": 1 }, "GridPosition": { "X": 0, "Y": 0 } },
-      { "GridSize": { "X": 1, "Y": 1 }, "GridPosition": { "X": 1, "Y": 0 } },
-      { "GridSize": { "X": 1, "Y": 1 }, "GridPosition": { "X": 2, "Y": 0 } },
-      { "GridSize": { "X": 1, "Y": 1 }, "GridPosition": { "X": 3, "Y": 0 } },
-      { "GridSize": { "X": 1, "Y": 1 }, "GridPosition": { "X": 4, "Y": 0 } }
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 1,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 2,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 3,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 4,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_File_Basic",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 4
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Weapon_Intermediate",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 6
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Weapon_Premium",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 8
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Weapon_GTI",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 12
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Material_Rookie",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Material_Basic",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 4
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Material_Intermediate",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 6
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Material_Premium",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 10
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Material_GTI",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 16
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Medical_Basic",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 4
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Medical_Premium",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 8
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Gear_Intermediate",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 6
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Gear_Premium",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 8
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Gear_GTI",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 14
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Ammo_Basic",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 4
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Ammo_Premium",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 8
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Item_Premium",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 8
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Item_GTI",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 10
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Collectible_Intermediate",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 6
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "Stash_Expansion_Collectible_Premium",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 9,
+          "Y": 12
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "SafeBox_Basic",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 2,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "SafeBox_Advanced",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 2,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "SafeBox_Premium",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 3,
+          "Y": 2
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "SafeBox_Ultimate",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 3,
+          "Y": 3
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "CardHolder_Basic_PerMap",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 1,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 2,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 3,
+          "Y": 0
+        }
+      }
+    ]
+  },
+  {
+    "Name": "CardHolder_Advanced_PerMap",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 1,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 2,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 3,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 4,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 1
+        }
+      }
+    ]
+  },
+  {
+    "Name": "CardHolder_Premium_PerMap",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 1,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 2,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 3,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 4,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 1
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 1,
+          "Y": 1
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 2,
+          "Y": 1
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 3,
+          "Y": 1
+        }
+      }
+    ]
+  },
+  {
+    "Name": "CardHolder_Top_PerMap",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 1,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 2,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 3,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 4,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 1
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 1,
+          "Y": 1
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 2,
+          "Y": 1
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 3,
+          "Y": 1
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 4,
+          "Y": 1
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 2
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 1,
+          "Y": 2
+        }
+      }
+    ]
+  },
+  {
+    "Name": "CardHolder_SpecOps_PerMap",
+    "Grids": [
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 1,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 2,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 3,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 4,
+          "Y": 0
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 1
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 1,
+          "Y": 1
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 2,
+          "Y": 1
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 3,
+          "Y": 1
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 4,
+          "Y": 1
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 0,
+          "Y": 2
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 1,
+          "Y": 2
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 2,
+          "Y": 2
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 3,
+          "Y": 2
+        }
+      },
+      {
+        "GridSize": {
+          "X": 1,
+          "Y": 1
+        },
+        "GridPosition": {
+          "X": 4,
+          "Y": 2
+        }
+      }
     ]
   }
 ]

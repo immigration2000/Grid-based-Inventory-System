@@ -737,6 +737,14 @@ bool UItemManagerComponent::Func_InitStashContainers(const FStashData& MainStash
 		else
 		{
 			const FGameplayTag Slot = Box.Location.EquipmentSlotTag;
+			FailureReason = CheckEquipmentDefinition(ItemDefinitions, Box.ItemDefinitionID, Slot);
+			if (!FailureReason.IsNone()) return false;
+			const FGameplayTag ExpectedStorage = GetEquipmentStorageTag(Slot);
+			if (!ExpectedStorage.IsValid() || Container.StorageTag != ExpectedStorage)
+			{
+				FailureReason = TEXT("StorageTagMismatch");
+				return false;
+			}
 			if (EquipmentSlots.Contains(Slot))
 			{
 				FailureReason = TEXT("EquipmentSlotOccupied");
@@ -755,45 +763,53 @@ bool UItemManagerComponent::Func_InitStashContainers(const FStashData& MainStash
 	MainStashContainerGUID = MainGUID;
 	StashItemDefinitions = ItemDefinitions;
 	StashContainerLayouts = ContainerLayouts;
+	EquippedItems.Reset();
+	NotifyInventoryChanged();
 	return true;
 }
 
 bool UItemManagerComponent::Func_InitStashFromPlayerData(const FPlayerData& PlayerData,
 	UDataTable* ItemDefinitions, UDataTable* ContainerLayouts, FName& FailureReason)
 {
+	// Validate on an isolated component so a bad load never replaces the live inventory.
+	UItemManagerComponent* Candidate = NewObject<UItemManagerComponent>();
+	Candidate->StorageRules = StorageRules;
+	Candidate->ContainerLayoutOverrides = ContainerLayoutOverrides;
+	Candidate->EquipmentSlotOverrides = EquipmentSlotOverrides;
+	FStashData MainStash;
+	TArray<FStashData> ExpansionContainers;
 	if (PlayerData.StashContainers.IsEmpty())
 	{
-		FStashData LegacyMain;
-		LegacyMain.ContainerGUID = PlayerData.MainStashContainerGUID;
-		LegacyMain.LayoutRowName = FName(*FString::Printf(TEXT("Stash_Main_%02d"), PlayerData.BlackSiteLevels.StashLevel));
-		LegacyMain.ContainerLevel = PlayerData.BlackSiteLevels.StashLevel;
-		LegacyMain.Items = PlayerData.StashItems;
-		return Func_InitStashContainers(LegacyMain, {}, PlayerData.InstalledStashBoxes,
-			ItemDefinitions, ContainerLayouts, FailureReason);
+		MainStash.ContainerGUID = PlayerData.MainStashContainerGUID;
+		MainStash.LayoutRowName = FName(*FString::Printf(TEXT("Stash_Main_%02d"), PlayerData.BlackSiteLevels.StashLevel));
+		MainStash.Items = PlayerData.StashItems;
 	}
-
-	const FStashData* Main = nullptr;
-	TArray<FStashData> ExpansionContainers;
-	for (const FStashData& Container : PlayerData.StashContainers)
+	else
 	{
-		if (Container.ContainerGUID == PlayerData.MainStashContainerGUID && !Main)
+		const FStashData* Main = nullptr;
+		for (const FStashData& Container : PlayerData.StashContainers)
 		{
-			Main = &Container;
+			if (Container.ContainerGUID == PlayerData.MainStashContainerGUID && !Main) Main = &Container;
+			else ExpansionContainers.Add(Container);
 		}
-		else
+		if (!Main || !Main->ContainerGUID.IsValid())
 		{
-			ExpansionContainers.Add(Container);
+			FailureReason = TEXT("MainStashNotFound");
+			return false;
 		}
+		MainStash = *Main;
 	}
-	if (!Main || !Main->ContainerGUID.IsValid())
-	{
-		FailureReason = TEXT("MainStashNotFound");
-		return false;
-	}
-	FStashData MainStash = *Main;
 	MainStash.ContainerLevel = PlayerData.BlackSiteLevels.StashLevel;
-	return Func_InitStashContainers(MainStash, ExpansionContainers, PlayerData.InstalledStashBoxes,
-		ItemDefinitions, ContainerLayouts, FailureReason);
+	if (!Candidate->Func_InitStashContainers(MainStash, ExpansionContainers, PlayerData.InstalledStashBoxes,
+		ItemDefinitions, ContainerLayouts, FailureReason)
+		|| !Candidate->InitializeEquippedItems(PlayerData.EquippedItems, FailureReason)) return false;
+	StashContainers = MoveTemp(Candidate->StashContainers);
+	EquippedItems = MoveTemp(Candidate->EquippedItems);
+	MainStashContainerGUID = Candidate->MainStashContainerGUID;
+	StashItemDefinitions = ItemDefinitions;
+	StashContainerLayouts = ContainerLayouts;
+	NotifyInventoryChanged();
+	return true;
 }
 
 bool UItemManagerComponent::Func_GetStashContainer(FGuid ContainerGUID, FStashData& Container) const
@@ -838,6 +854,10 @@ FAddItemResult UItemManagerComponent::Func_AddItemToContainer(FGuid ContainerGUI
 	}
 	if (NewItem.ItemGUID.IsValid())
 	{
+		for (const auto& Entry : EquippedItems)
+		{
+			if (Entry.Value.ItemGUID == NewItem.ItemGUID) return ItemFailure(TEXT("DuplicateItem"));
+		}
 		const FStashData* Owner = StashContainers.Find(NewItem.ItemGUID);
 		if (NewItem.ItemGUID == MainStashContainerGUID || (Owner && Owner->InstalledBoxItem.ItemGUID.IsValid()))
 		{
@@ -860,8 +880,10 @@ FAddItemResult UItemManagerComponent::Func_AddItemToContainer(FGuid ContainerGUI
 			}
 		}
 	}
-	return Func_AddItem(*Container, StashItemDefinitions, StashContainerLayouts,
+	FAddItemResult Result = Func_AddItem(*Container, StashItemDefinitions, StashContainerLayouts,
 		NewItem, bIsAutoPlace, TargetGridIndex, TargetPosition);
+	if (Result.bIsSuccess) NotifyInventoryChanged();
+	return Result;
 }
 
 FAddItemResult UItemManagerComponent::Func_MoveItemBetweenContainers(FGuid SourceContainerGUID, FGuid TargetContainerGUID,
@@ -882,8 +904,10 @@ FAddItemResult UItemManagerComponent::Func_MoveItemBetweenContainers(FGuid Sourc
 			return ItemFailure(TEXT("CircularContainerNesting"));
 		}
 	}
-	return Func_MoveItem(*Source, *Target, StashItemDefinitions, StashContainerLayouts,
+	FAddItemResult Result = Func_MoveItem(*Source, *Target, StashItemDefinitions, StashContainerLayouts,
 		ItemGUID, bIsAutoPlace, TargetGridIndex, TargetPosition, bRotated);
+	if (Result.bIsSuccess) NotifyInventoryChanged();
+	return Result;
 }
 
 bool UItemManagerComponent::Func_RemoveItemFromContainer(FGuid ContainerGUID, FGuid ItemGUID,
@@ -909,6 +933,7 @@ bool UItemManagerComponent::Func_RemoveItemFromContainer(FGuid ContainerGUID, FG
 		return false;
 	}
 	StashContainers.Remove(ItemGUID);
+	NotifyInventoryChanged();
 	return true;
 }
 
@@ -941,8 +966,10 @@ bool UItemManagerComponent::Func_SwapItemsBetweenContainers(FGuid SourceContaine
 			return false;
 		}
 	}
-	return Func_SwapItem(*Source, *Target, StashItemDefinitions, StashContainerLayouts,
+	const bool Success = Func_SwapItem(*Source, *Target, StashItemDefinitions, StashContainerLayouts,
 		SourceItemGUID, TargetItemGUID, FailureReason);
+	if (Success) NotifyInventoryChanged();
+	return Success;
 }
 
 bool UItemManagerComponent::Func_MergeStacksBetweenContainers(FGuid SourceContainerGUID, FGuid TargetContainerGUID,
@@ -961,8 +988,10 @@ bool UItemManagerComponent::Func_MergeStacksBetweenContainers(FGuid SourceContai
 		FailureReason = TEXT("ContainerCannotStack");
 		return false;
 	}
-	return Func_MergeStack(*Source, *Target, StashItemDefinitions, SourceItemGUID, TargetItemGUID,
+	const bool Success = Func_MergeStack(*Source, *Target, StashItemDefinitions, SourceItemGUID, TargetItemGUID,
 		MovedQuantity, FailureReason);
+	if (Success) NotifyInventoryChanged();
+	return Success;
 }
 
 bool UItemManagerComponent::Func_InstallStashBox(FGuid BoxItemGUID, FName BoxLayoutRowName,
@@ -1012,6 +1041,7 @@ bool UItemManagerComponent::Func_InstallStashBox(FGuid BoxItemGUID, FName BoxLay
 	}
 	Existing->InstalledBoxItem = MoveTemp(Installed);
 	Existing->InstalledSlotIndex = SlotIndex;
+	NotifyInventoryChanged();
 	return true;
 }
 
@@ -1034,14 +1064,11 @@ bool UItemManagerComponent::Func_EquipContainerItem(FGuid SourceContainerGUID, F
 		FailureReason = TEXT("InvalidEquipmentSlot");
 		return false;
 	}
-	for (const auto& Entry : StashContainers)
+	FInventoryItem Occupant;
+	if (Func_GetEquippedItem(EquipmentSlotTag, Occupant))
 	{
-		if (IsEquippedContainer(Entry.Value)
-			&& Entry.Value.InstalledBoxItem.Location.EquipmentSlotTag == EquipmentSlotTag)
-		{
-			FailureReason = TEXT("EquipmentSlotOccupied");
-			return false;
-		}
+		FailureReason = TEXT("EquipmentSlotOccupied");
+		return false;
 	}
 
 	FStashData* Source = StashContainers.Find(SourceContainerGUID);
@@ -1053,7 +1080,33 @@ bool UItemManagerComponent::Func_EquipContainerItem(FGuid SourceContainerGUID, F
 		FailureReason = TEXT("InvalidContainerItem");
 		return false;
 	}
-	if (Container && !LayoutRowName.IsNone() && Container->LayoutRowName != LayoutRowName)
+	const FInventoryItem& SourceItem = Source->Items[ItemIndex];
+	FailureReason = CheckEquipmentDefinition(StashItemDefinitions, SourceItem.ItemDefinitionID, EquipmentSlotTag);
+	if (!FailureReason.IsNone()) return false;
+	const FGameplayTag ExpectedStorage = GetEquipmentStorageTag(EquipmentSlotTag);
+	if (!ExpectedStorage.IsValid() || StorageTag != ExpectedStorage)
+	{
+		FailureReason = TEXT("StorageTagMismatch");
+		return false;
+	}
+	if (!IsStoredIn(SourceItem, *Source))
+	{
+		FailureReason = TEXT("InvalidItemLocation");
+		return false;
+	}
+	FName ExpectedLayout;
+	if (!Func_GetContainerLayoutForItem(SourceItem.ItemDefinitionID, ExpectedLayout))
+	{
+		FailureReason = TEXT("ContainerLayoutNotFound");
+		return false;
+	}
+	if (!LayoutRowName.IsNone() && LayoutRowName != ExpectedLayout)
+	{
+		FailureReason = TEXT("ContainerLayoutMismatch");
+		return false;
+	}
+	LayoutRowName = ExpectedLayout;
+	if (Container && Container->LayoutRowName != LayoutRowName)
 	{
 		FailureReason = TEXT("ContainerLayoutMismatch");
 		return false;
@@ -1085,6 +1138,7 @@ bool UItemManagerComponent::Func_EquipContainerItem(FGuid SourceContainerGUID, F
 	}
 	Container->InstalledSlotIndex = INDEX_NONE;
 	Container->InstalledBoxItem = MoveTemp(Equipped);
+	NotifyInventoryChanged();
 	return true;
 }
 
@@ -1114,6 +1168,7 @@ FAddItemResult UItemManagerComponent::ReturnContainerItemToMain(FStashData& Cont
 	{
 		Container.InstalledBoxItem = FInventoryItem{};
 		Container.InstalledSlotIndex = INDEX_NONE;
+		NotifyInventoryChanged();
 	}
 	return Result;
 }

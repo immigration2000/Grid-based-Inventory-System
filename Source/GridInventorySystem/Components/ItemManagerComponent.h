@@ -9,6 +9,8 @@
 
 class UDataTable;
 
+DECLARE_DYNAMIC_MULTICAST_DELEGATE(FOnInventoryChanged);
+
 UCLASS( ClassGroup=(Custom), Blueprintable, BlueprintType, meta=(BlueprintSpawnableComponent) )
 class GRIDINVENTORYSYSTEM_API UItemManagerComponent : public UActorComponent
 {
@@ -29,6 +31,54 @@ public:
 public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Inventory|Storage")
 	TObjectPtr<UDataTable> StorageRules;
+
+	// Bind once, then re-read authoritative data after successful edits.
+	UPROPERTY(BlueprintAssignable, Category = "Inventory")
+	FOnInventoryChanged OnInventoryChanged;
+
+	// Layout names normally end in _<ItemDefinitionID>. Use overrides for other names.
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Inventory|Equipment")
+	TMap<FName, FName> ContainerLayoutOverrides;
+
+	// Non-fixture secure cases need an explicit safe-box / key-holder slot rule.
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Inventory|Equipment")
+	TMap<FName, FGameplayTag> EquipmentSlotOverrides;
+
+	UFUNCTION(BlueprintPure, Category = "Inventory|Equipment")
+	bool Func_GetEquippedItem(FGameplayTag EquipmentSlotTag, FInventoryItem& Item) const;
+
+	UFUNCTION(BlueprintPure, Category = "Inventory|Equipment")
+	bool Func_CanEquipItem(FName ItemDefinitionID, FGameplayTag EquipmentSlotTag, FName& FailureReason) const;
+
+	UFUNCTION(BlueprintPure, Category = "Inventory|Equipment")
+	bool Func_GetContainerLayoutForItem(FName ItemDefinitionID, FName& LayoutRowName) const;
+
+	UFUNCTION(BlueprintPure, Category = "Inventory|Storage")
+	bool Func_GetContainerByStorageTag(FGameplayTag StorageTag, FStashData& Container) const;
+
+	UFUNCTION(BlueprintCallable, Category = "Inventory|Equipment")
+	bool Func_EquipItemFromContainer(FGuid SourceContainerGUID, FGuid ItemGUID,
+		FGameplayTag EquipmentSlotTag, FName& FailureReason);
+
+	UFUNCTION(BlueprintCallable, Category = "Inventory|Equipment")
+	FAddItemResult Func_UnequipItemToContainer(FGameplayTag EquipmentSlotTag, FGuid TargetContainerGUID,
+		bool bIsAutoPlace, int32 TargetGridIndex, FIntPoint TargetPosition, bool bRotated);
+
+	UFUNCTION(BlueprintCallable, Category = "Inventory|Equipment")
+	bool Func_MoveEquippedItem(FGameplayTag SourceSlotTag, FGameplayTag TargetSlotTag, FName& FailureReason);
+
+	// Unified route: grid/grid, grid/equipment, equipment/grid, equipment/equipment.
+	UFUNCTION(BlueprintCallable, Category = "Inventory|Drag Drop")
+	FAddItemResult Func_DropItem(const FInventoryItem& DraggedItem, const FItemLocation& TargetLocation);
+
+	// Refresh inventory fields before saving/sending a player snapshot.
+	UFUNCTION(BlueprintCallable, Category = "Inventory")
+	bool Func_WriteInventoryToPlayerData(UPARAM(ref) FPlayerData& PlayerData) const;
+
+	// GridLocalPointer must use CV_Items geometry, not viewport coordinates.
+	UFUNCTION(BlueprintPure, Category = "Inventory|Drag Drop")
+	static bool Func_GetDropCellPosition(FVector2D GridLocalPointer, FVector2D GrabOffsetInCells,
+		float CellSize, FIntPoint ItemSize, FIntPoint GridSize, bool bRotated, FIntPoint& TargetCell);
 
 	UFUNCTION(BlueprintCallable, Category = "Inventory", meta = (DisplayName = "Func_AddItem"))
 	FAddItemResult Func_AddItem(UPARAM(ref) FStashData& InOutStashData,
@@ -112,6 +162,15 @@ public:
 	FAddItemResult Func_UnequipContainerItem(FGuid ContainerItemGUID, bool bRotated);
 
 private:
+	UPROPERTY(BlueprintReadOnly, Category = "Inventory|Equipment", meta = (AllowPrivateAccess = "true"))
+	TMap<FGameplayTag, FInventoryItem> EquippedItems;
+
+	FName CheckEquipmentDefinition(const UDataTable* Definitions, FName ItemDefinitionID,
+		FGameplayTag EquipmentSlotTag) const;
+	FGameplayTag GetEquipmentStorageTag(FGameplayTag EquipmentSlotTag) const;
+	bool InitializeEquippedItems(const TArray<FInventoryItem>& Items, FName& FailureReason);
+	void NotifyInventoryChanged();
+
 	UPROPERTY(BlueprintReadOnly, Category = "Inventory|Stash", meta = (AllowPrivateAccess = "true"))
 	TMap<FGuid, FStashData> StashContainers;
 
