@@ -38,6 +38,9 @@ public static class PlayerJson
                 if (id == Guid.Empty || !containerIDs.Add(id)) return "DuplicateOrInvalidContainerGUID";
                 if (string.IsNullOrWhiteSpace(container["LayoutRowName"]?.GetValue<string>())) return "MissingLayout";
                 int installedSlot = container["InstalledSlotIndex"]?.GetValue<int>() ?? -1;
+                int level = container["ContainerLevel"]?.GetValue<int>() ?? 0;
+                if (level < 0 || installedSlot < -1 || (id != main && installedSlot == 0))
+                    return "InvalidStorageState";
                 if (installedSlot >= 0 && !installedSlots.Add(installedSlot)) return "DuplicateInstalledSlot";
                 if (id == main && installedSlot != 0) return "InvalidMainStashSlot";
                 if (container["Items"] is not JsonArray items) return "MissingItems";
@@ -51,15 +54,23 @@ public static class PlayerJson
                         return "InvalidGridItem";
                 }
                 JsonNode? box = container["InstalledBoxItem"];
-                if (box != null && GuidValue(box["ItemGUID"]) != Guid.Empty)
+                bool hasBox = box != null && GuidValue(box["ItemGUID"]) != Guid.Empty;
+                if (installedSlot > 0 && !hasBox) return "MissingInstalledBoxItem";
+                if (hasBox)
                 {
-                    if (!ValidItem(box, itemIDs) || GuidValue(box["ItemGUID"]) != id) return "InvalidContainerItem";
+                    if (id == main || !ValidItem(box, itemIDs) || GuidValue(box!["ItemGUID"]) != id
+                        || box["Quantity"]!.GetValue<int>() != 1) return "InvalidContainerItem";
                     if (box["Location"] is not JsonObject loc) return "InvalidContainerItemLocation";
-                    if (IsType(loc, "EquipmentSlot", 2) && !ValidSlot(loc, slots)) return "DuplicateOrInvalidSlot";
-                    if (!IsType(loc, "EquipmentSlot", 2) && !IsType(loc, "Unplaced", 0)) return "InvalidContainerItemLocation";
+                    if (installedSlot > 0)
+                    {
+                        if (!IsType(loc, "Unplaced", 0)) return "InvalidContainerItemLocation";
+                    }
+                    else if (!IsType(loc, "EquipmentSlot", 2) || !ValidSlot(loc, slots))
+                        return "DuplicateOrInvalidSlot";
                 }
             }
             if (!containerIDs.Contains(main)) return "MainStashNotFound";
+            if (itemIDs.Contains(main)) return "InvalidContainerItem";
             foreach (JsonNode? item in equipment)
             {
                 if (!ValidItem(item, itemIDs) || containerIDs.Contains(GuidValue(item?["ItemGUID"]))

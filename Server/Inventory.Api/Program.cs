@@ -40,21 +40,9 @@ if (builder.Configuration.GetValue("Database:Initialize", true))
     using var scope = app.Services.CreateScope();
     var db = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
     await db.Database.EnsureCreatedAsync();
-    string userID = builder.Configuration["Seed:UserID"] ?? "demo-player-001";
-    if (!await db.Players.AnyAsync(p => p.UserID == userID))
-    {
-        var data = PlayerJson.Read(await File.ReadAllTextAsync(Path.Combine(AppContext.BaseDirectory, "Seed", "PlayerData.json")));
-        data["UserID"] = userID;
-        // Older fixtures omit the new normal-equipment array.
-        data["EquippedItems"] ??= new System.Text.Json.Nodes.JsonArray();
-        string? error = PlayerJson.Validate(data, userID);
-        if (error != null) throw new InvalidOperationException("Invalid seed: " + error);
-        var player = new PlayerAccount { UserID = userID, PlayerJson = data.ToJsonString() };
-        string password = builder.Configuration["Seed:Password"] ?? throw new InvalidOperationException("Seed password required");
-        player.PasswordHash = scope.ServiceProvider.GetRequiredService<PasswordHasher<PlayerAccount>>().HashPassword(player, password);
-        db.Players.Add(player);
-        await db.SaveChangesAsync();
-    }
+    await DevelopmentPlayerSeeder.EnsureAsync(db,
+        scope.ServiceProvider.GetRequiredService<PasswordHasher<PlayerAccount>>(), builder.Configuration,
+        Path.Combine(AppContext.BaseDirectory, "Seed"));
 }
 await app.RunAsync();
 

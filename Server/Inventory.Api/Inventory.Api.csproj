@@ -10,5 +10,6 @@
     <!-- Keep the SQL driver's cryptography dependency on the patched .NET 10 line. -->
     <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.15" />
     <Content Include="../../Fixtures/Profiles/LoginResponse.DragDrop.json" Link="Seed/PlayerData.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Update="Seed/Players/*.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

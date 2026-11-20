@@ -11,6 +11,7 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Logging;
 
 // Exercise the actual API controllers over HTTP; this database is a TEST DOUBLE.
@@ -38,6 +39,32 @@ using (var scope = app.Services.CreateScope())
     account.PasswordHash = scope.ServiceProvider.GetRequiredService<PasswordHasher<PlayerAccount>>().HashPassword(account, password);
     db.Players.Add(account);
     await db.SaveChangesAsync();
+    var settings = new Dictionary<string, string?> { ["Seed:UserID"] = userID, ["Seed:Password"] = password };
+    for (int i = 0; i < 3; i++)
+    {
+        string id = $"test-player-{i + 1:000}";
+        settings[$"Seed:Accounts:{i}:UserID"] = id;
+        settings[$"Seed:Accounts:{i}:Fixture"] = $"Players/{id}.json";
+    }
+    var config = new ConfigurationBuilder().AddInMemoryCollection(settings).Build();
+    var hasher = scope.ServiceProvider.GetRequiredService<PasswordHasher<PlayerAccount>>();
+    string seedDirectory = Path.Combine(AppContext.BaseDirectory, "Seed");
+    Assert(await DevelopmentPlayerSeeder.EnsureAsync(db, hasher, config, seedDirectory) == 3, "three additional accounts inserted");
+    var profiles = await db.Players.Where(p => p.UserID.StartsWith("test-player-")).ToListAsync();
+    Assert(profiles.All(p => PlayerJson.Validate(PlayerJson.Read(p.PlayerJson), p.UserID) == null), "all account snapshots validate");
+    Assert(profiles.All(p => hasher.VerifyHashedPassword(p, p.PasswordHash, password) != PasswordVerificationResult.Failed), "all accounts use hashed passwords");
+    var edited = profiles[0];
+    var editedData = PlayerJson.Read(edited.PlayerJson);
+    editedData["StashContainers"]![0]!["Items"]![0]!["Location"]!["CellPosition"]!["Y"] = 10;
+    edited.PlayerJson = editedData.ToJsonString();
+    edited.InventoryVersion++;
+    await db.SaveChangesAsync();
+    string savedJson = edited.PlayerJson;
+    string savedHash = edited.PasswordHash;
+    Assert(await DevelopmentPlayerSeeder.EnsureAsync(db, hasher, config, seedDirectory) == 0, "seeding twice creates no duplicates");
+    await db.Entry(edited).ReloadAsync();
+    Assert(edited.PlayerJson == savedJson && edited.InventoryVersion == 2 && edited.PasswordHash == savedHash,
+        "restart seeding preserves saved inventory, version and password");
 }
 await app.StartAsync();
 using var client = new HttpClient { BaseAddress = new Uri(app.Urls.Single()) };
@@ -104,6 +131,35 @@ await CheckStatus(await Save(invalid, version + 1), HttpStatusCode.BadRequest, "
 invalid = seed.DeepClone().AsObject();
 invalid["StashContainers"]![0]!["Items"]![0]!["Location"]!["ContainerGUID"] = Guid.NewGuid().ToString();
 await CheckStatus(await Save(invalid, version + 1), HttpStatusCode.BadRequest, "wrong source container rejected");
+invalid = PlayerJson.Read(seed.ToJsonString());
+var expansionWithoutItem = invalid["StashContainers"]!.AsArray()
+    .First(c => c!["InstalledSlotIndex"]!.GetValue<int>() > 0)!.AsObject();
+expansionWithoutItem.Remove("InstalledBoxItem");
+await CheckStatus(await Save(invalid, version + 1), HttpStatusCode.BadRequest, "installed expansion requires its box item");
+invalid = PlayerJson.Read(seed.ToJsonString());
+var negativeLevel = invalid["StashContainers"]!.AsArray()
+    .First(c => c!["InstalledSlotIndex"]!.GetValue<int>() > 0)!;
+negativeLevel["ContainerLevel"] = -1;
+await CheckStatus(await Save(invalid, version + 1), HttpStatusCode.BadRequest, "negative container level rejected");
+invalid = PlayerJson.Read(seed.ToJsonString());
+invalid["StashContainers"]![1]!["InstalledSlotIndex"] = -2;
+await CheckStatus(await Save(invalid, version + 1), HttpStatusCode.BadRequest, "invalid detached slot rejected");
+invalid = PlayerJson.Read(seed.ToJsonString());
+var stackedBox = invalid["StashContainers"]!.AsArray()
+    .First(c => c!["InstalledSlotIndex"]!.GetValue<int>() > 0)!;
+stackedBox["InstalledBoxItem"]!["Quantity"] = 2;
+await CheckStatus(await Save(invalid, version + 1), HttpStatusCode.BadRequest, "installed box quantity must be one");
+invalid = PlayerJson.Read(seed.ToJsonString());
+var equippedExpansion = invalid["StashContainers"]!.AsArray()
+    .First(c => c!["InstalledSlotIndex"]!.GetValue<int>() > 0)!;
+equippedExpansion["InstalledBoxItem"]!["Location"] = new JsonObject
+    { ["LocationType"] = "EquipmentSlot", ["EquipmentSlotTag"] = "Slot.Backpack" };
+await CheckStatus(await Save(invalid, version + 1), HttpStatusCode.BadRequest, "expansion cannot also occupy an equipment slot");
+invalid = PlayerJson.Read(seed.ToJsonString());
+var unequippedBox = invalid["StashContainers"]!.AsArray()
+    .First(c => c!["InstalledSlotIndex"]!.GetValue<int>() > 0)!;
+unequippedBox["InstalledSlotIndex"] = -1;
+await CheckStatus(await Save(invalid, version + 1), HttpStatusCode.BadRequest, "retained container item requires an equipment slot outside stash");
 Assert((await GetInventory())["InventoryVersion"]!.GetValue<long>() == version + 1, "failed saves do not change version");
 Console.WriteLine("PASS: HTTP contract checks. Database provider: EF InMemory test double, not MSSQL.");
 await app.StopAsync();
