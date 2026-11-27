@@ -2,6 +2,7 @@ using Inventory.Api.Data;
 using Inventory.Api.Models;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Data.Sqlite;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers().AddJsonOptions(options =>
@@ -9,9 +10,27 @@ builder.Services.AddControllers().AddJsonOptions(options =>
     options.JsonSerializerOptions.PropertyNamingPolicy = null;
     options.JsonSerializerOptions.PropertyNameCaseInsensitive = true;
 });
+string provider = builder.Configuration["Database:Provider"] ?? "MSSQL";
+string connection = builder.Configuration.GetConnectionString("Inventory")
+    ?? throw new InvalidOperationException("ConnectionStrings:Inventory is required");
+bool useSqlite = provider.Equals("SQLite", StringComparison.OrdinalIgnoreCase);
+if (useSqlite)
+{
+    var sqlite = new SqliteConnectionStringBuilder(connection);
+    if (sqlite.DataSource != ":memory:")
+    {
+        sqlite.DataSource = Path.GetFullPath(sqlite.DataSource, builder.Environment.ContentRootPath);
+        Directory.CreateDirectory(Path.GetDirectoryName(sqlite.DataSource)!);
+    }
+    connection = sqlite.ToString();
+}
+else if (!provider.Equals("MSSQL", StringComparison.OrdinalIgnoreCase))
+    throw new InvalidOperationException("Database:Provider must be MSSQL or SQLite");
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("Inventory")
-        ?? throw new InvalidOperationException("ConnectionStrings:Inventory is required")));
+{
+    if (useSqlite) options.UseSqlite(connection);
+    else options.UseSqlServer(connection);
+});
 builder.Services.AddMemoryCache();
 builder.Services.AddSingleton<SessionStore>();
 builder.Services.AddSingleton<PasswordHasher<PlayerAccount>>();
@@ -31,7 +50,7 @@ app.MapGet("/health/live", () => Results.Ok(new { Status = "Alive" }));
 app.MapGet("/health/ready", async (ApplicationDbContext db, CancellationToken ct) =>
 {
     await db.Players.AsNoTracking().Select(p => p.UserID).Take(1).ToListAsync(ct);
-    return Results.Ok(new { Status = "Ready", Database = "MSSQL" });
+    return Results.Ok(new { Status = "Ready", Database = useSqlite ? "SQLite" : "MSSQL" });
 });
 app.MapControllers();
 

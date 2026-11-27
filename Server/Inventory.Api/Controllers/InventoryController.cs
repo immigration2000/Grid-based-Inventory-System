@@ -28,7 +28,15 @@ public class InventoryController : ControllerBase
     }
 
     [HttpPut]
-    public async Task<IActionResult> Save([FromBody] SaveInventoryRequest request, CancellationToken ct)
+    public Task<IActionResult> Save([FromBody] SaveInventoryRequest request, CancellationToken ct)
+        => SaveSnapshot(request, false, ct);
+
+    [HttpPost("/api/logout")]
+    public Task<IActionResult> Logout([FromBody] SaveInventoryRequest request, CancellationToken ct)
+        => SaveSnapshot(request, true, ct);
+
+    // Only revoke the used session after the database commit succeeds.
+    private async Task<IActionResult> SaveSnapshot(SaveInventoryRequest request, bool logout, CancellationToken ct)
     {
         string? userID = sessions.GetUserID(Request);
         if (userID == null) return Unauthorized();
@@ -53,6 +61,7 @@ public class InventoryController : ControllerBase
         player.UpdatedAt = DateTime.UtcNow;
         try { await context.SaveChangesAsync(ct); }
         catch (DbUpdateConcurrencyException) { return Conflict(new { Error = "InventoryVersionConflict" }); }
+        if (logout) sessions.Remove(Request);
         return Ok(new { player.InventoryVersion });
     }
 }

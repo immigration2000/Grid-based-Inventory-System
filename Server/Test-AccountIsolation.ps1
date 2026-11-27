@@ -1,6 +1,7 @@
 param(
     [string]$BaseUrl = 'http://127.0.0.1:9999',
-    [string]$Password = 'DevInventory!123'
+    [string]$Password = 'DevInventory!123',
+    [ValidateSet('MSSQL','SQLite')][string]$ExpectedDatabase = 'MSSQL'
 )
 $ErrorActionPreference = 'Stop'
 function Login-Player([string]$UserID) {
@@ -16,7 +17,7 @@ function Assert-Check([bool]$Condition, [string]$Message) {
 }
 
 $ready = Invoke-RestMethod "$BaseUrl/health/ready"
-Assert-Check ($ready.Database -eq 'MSSQL' -and $ready.Status -eq 'Ready') 'real MSSQL is ready'
+Assert-Check ($ready.Database -eq $ExpectedDatabase -and $ready.Status -eq 'Ready') "real $ExpectedDatabase is ready"
 $players = @()
 $allGUIDs = [Collections.Generic.HashSet[Guid]]::new()
 $signatures = [Collections.Generic.HashSet[string]]::new()
@@ -83,4 +84,4 @@ try {
         Write-Output "Account A final version: $($restored.InventoryVersion)"
     }
 }
-Write-Output 'PASS: three-account login, GUID ownership, distinct items, save isolation and re-login checked against MSSQL.'
+Write-Output "PASS: three-account login, GUID ownership, distinct items, save isolation and re-login checked against $ExpectedDatabase."

@@ -28,4 +28,11 @@ public class SessionStore
         if (token.Length != 64 || !token.All(Uri.IsHexDigit)) return null;
         return cache.Get<string>("session:" + token);
     }
+
+    public void Remove(HttpRequest request)
+    {
+        string header = request.Headers.Authorization.ToString();
+        if (header.StartsWith("Bearer ", StringComparison.OrdinalIgnoreCase))
+            cache.Remove("session:" + header[7..]);
+    }
 }

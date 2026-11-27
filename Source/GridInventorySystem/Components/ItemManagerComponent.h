@@ -75,6 +75,10 @@ public:
 	UFUNCTION(BlueprintCallable, Category = "Inventory")
 	bool Func_WriteInventoryToPlayerData(UPARAM(ref) FPlayerData& PlayerData) const;
 
+	// Call after removing the old account's UI on successful logout.
+	UFUNCTION(BlueprintCallable, Category = "Inventory|Session")
+	void Func_ClearInventory();
+
 	// GridLocalPointer must use CV_Items geometry, not viewport coordinates.
 	UFUNCTION(BlueprintPure, Category = "Inventory|Drag Drop")
 	static bool Func_GetDropCellPosition(FVector2D GridLocalPointer, FVector2D GrabOffsetInCells,

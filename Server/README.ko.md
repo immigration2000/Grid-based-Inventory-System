@@ -1,4 +1,52 @@
-# 로컬 .NET API ↔ UE ↔ MSSQL
+# 로컬 .NET API ↔ UE ↔ MSSQL / SQLite
+
+## 2026-11-27 복원: 로그아웃과 설치 없는 배포
+
+- 로비의 `Btn_Logout` → HUD `RequestLogout` → `Subsystem_Network.LogoutAndSave(ItemMgr)` 순서로 실행한다.
+- 성공하면 서버 저장을 먼저 완료하고 해당 토큰을 폐기한다. HUD는 로비 제거 → `Func_ClearInventory` → 새 로그인 위젯 생성 순서로 처리한다. 비밀번호도 비운다.
+- 실패하면 로비를 다시 활성화하고 현재 인벤토리를 유지한다. 다른 로그인 세션은 유지하며, 버전 충돌은 기존처럼 409로 거절한다.
+- `OnLogoutCompleted(bool, Error)`는 HUD의 `BindFunc`에서 바인딩하고 EndPlay에서 해제한다. `OnSaveInventoryCompleted`와 구분한다.
+- 창 닫기/프로세스 강제 종료는 로그아웃 저장과 다르다. 종료 전에 저장 또는 로그아웃을 사용한다.
+
+개발 서버는 루트 `Start-Server.bat`으로 실행한다. 기본 MSSQL 설정은 유지했다. `Database:Provider=SQLite`와 `ConnectionStrings:Inventory=Data Source=Data/Inventory.db`로 파일 DB를 선택할 수 있다. 상대 DB 경로는 서버의 ContentRoot 기준이다.
+
+다른 PC용은 `DeltaForce` 폴더 전체를 복사하여 `Start-Server.bat` → `Start-Client.bat` 순서로 실행한다. SQL Server와 .NET SDK 없이 실행하며 서버 데이터는 `Server/Data/Inventory.db`에 보관한다. 서버 PC가 다르면 `ClientConnection.json`의 BaseUrl을 `http://서버LAN주소:9999/api`로 바꾼다. 상세 설명은 `Portable/README.ko.md`에 있다. 기존 MSSQL 저장 내용은 자동 이전하지 않는다.
+
+Windows Development 클라이언트를 패키징한 뒤 배포 폴더를 다시 만드는 명령:
+
+```powershell
+.\Server\Publish-DeltaForce.ps1 -ClientPackagePath '.\Saved\RestoreStage\Windows'
+```
+
+UE 5.8 에디터를 종료하고 프로젝트 루트에서 클라이언트까지 다시 생성하려면 다음 검증된 명령을 사용한다. Zen 서버 없이 로컬 파일로 Cook하며, 두 맵을 포함한다.
+
+```powershell
+$buildCache = Join-Path $env:TEMP 'GridInventoryReviewDDC'
+[Environment]::SetEnvironmentVariable('UE-LocalDataCachePath', $buildCache, 'Process')
+& "$env:ProgramFiles/Epic Games/UE_5.8/Engine/Build/BatchFiles/RunUAT.bat" BuildCookRun `
+  "-project=$PWD/GridInventorySystem.uproject" -noP4 -platform=Win64 -clientconfig=Development `
+  -build -cook -stage -pak -iostore -prereqs -nodebuginfo -unattended -utf8output `
+  '-UbtArgs=-NoUBA -MaxParallelActions=3' `
+  '-map=/Game/Level/Lvl_ThirdPerson+/Game/Level/Lv_TestMap' `
+  "-stagingdirectory=$PWD/Saved/RestoreStage" `
+  '-AdditionalCookerOptions=-SkipZenStore -NoZenAutoLaunch -ddc=InstalledNoZenLocalFallback'
+```
+
+2026-11-27 이 명령으로 Development 패키징이 성공했고, 배포 클라이언트의 NullRHI 실행에서 실제 GameMode와 서버 주소 INI 적용을 확인했다. 복사된 클라이언트 43개 파일은 원본과 SHA-256이 같았다. 실제 화면 배치와 다른 물리 PC에서의 실행은 별도 확인 대상이다.
+
+재생성 전에 해당 폴더의 서버/클라이언트를 종료한다. 기존 `Server/Data`와 `ClientConnection.json`은 보존한다.
+
+SQLite HTTP 검증:
+
+```powershell
+.\Server\Smoke-Test.ps1 -ExpectedDatabase SQLite
+.\Server\Test-AccountIsolation.ps1 -ExpectedDatabase SQLite
+$env:GRID_CHECK_SQLITE = '1'
+& 'C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/ThirdParty/DotNet/10.0/win-x64/dotnet.exe' run --project .\Server\Inventory.Api.Checks\Inventory.Api.Checks.csproj
+Remove-Item Env:GRID_CHECK_SQLITE
+```
+
+2026-11-27 검증: 원본 프로젝트의 C++ 빌드, BP 44개 컴파일(오류/경고 0), UE 자동화 6개가 통과했다. SQLite HTTP 회귀 검사는 실제 UE reflection 출력 JSON도 사용했다. 원본 프로젝트의 NullRHI PIE에서 연결 실패 후 복구, 아이템 이동, 로그아웃, BPC/세션 초기화, 재로그인 좌표 복원, 계정 전환을 확인했다. 테스트 좌표는 원래대로 복구했다. 설치된 .NET을 사용하지 않는 실행 조건에서 자체 포함 서버의 시작, 4계정 데이터/버전의 프로세스 재시작 후 유지도 확인했다. 아래는 기존 MSSQL 개발 흐름과 검증 기록이다.
 
 기준: [kimhoyul/WepApiStudy의 ServerStudy](https://github.com/kimhoyul/WepApiStudy/tree/master/ServerStudy).
 같은 Controller → ApplicationDbContext → EF Core → MSSQL 구성을 사용한다.
@@ -268,8 +316,9 @@ POST /api/login       Body: { "UserID": "...", "UserPW": "..." }
 GET  /api/inventory   Header: Authorization: Bearer <AccessToken>
 PUT  /api/inventory   Header: Authorization: Bearer <AccessToken>
                       Body: { "InventoryVersion": 1, "PlayerData": { ... } }
+POST /api/logout      같은 Header/Body. 저장 성공 후 사용한 토큰 폐기.
 GET  /health/live     API 프로세스 확인
-GET  /health/ready    실제 MSSQL 테이블 조회 확인
+GET  /health/ready    선택된 MSSQL/SQLite 테이블 조회 확인
 ```
 
 로그인 응답은 기존 FPlayerData JSON에 `AccessToken`, `InventoryVersion` 두 필드를 더한 형태다.

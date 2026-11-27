@@ -12,7 +12,9 @@ public class ApplicationDbContext : DbContext
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         // Match UE's account string exactly, including case.
-        modelBuilder.Entity<PlayerAccount>().Property(p => p.UserID)
-            .UseCollation("Latin1_General_100_BIN2");
+        // SQLite already uses case-sensitive BINARY collation by default.
+        if (Database.IsSqlServer())
+            modelBuilder.Entity<PlayerAccount>().Property(p => p.UserID)
+                .UseCollation("Latin1_General_100_BIN2");
     }
 }

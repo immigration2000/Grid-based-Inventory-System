@@ -96,27 +96,38 @@ void USubsystem_Network::CompleteLoginFromJson(const FString& Body, bool bRequir
 
 void USubsystem_Network::SaveInventory(UItemManagerComponent* ItemManager)
 {
-    if (bIsRequestInFlight) { FailSave(TEXT("RequestAlreadyInFlight")); return; }
-    if (AccessToken.IsEmpty() || InventoryVersion <= 0) { FailSave(TEXT("NotLoggedInToServer")); return; }
-    if (!IsValid(ItemManager)) { FailSave(TEXT("InvalidItemManager")); return; }
+    BeginInventoryRequest(ItemManager, false);
+}
+
+void USubsystem_Network::LogoutAndSave(UItemManagerComponent* ItemManager)
+{
+    BeginInventoryRequest(ItemManager, true);
+}
+
+void USubsystem_Network::BeginInventoryRequest(UItemManagerComponent* ItemManager, bool bLogout)
+{
+    if (bIsRequestInFlight) { FailSave(TEXT("RequestAlreadyInFlight"), bLogout); return; }
+    if (AccessToken.IsEmpty() || InventoryVersion <= 0) { FailSave(TEXT("NotLoggedInToServer"), bLogout); return; }
+    if (!IsValid(ItemManager)) { FailSave(TEXT("InvalidItemManager"), bLogout); return; }
     FPlayerData Snapshot = LastLoginResult;
-    if (!ItemManager->Func_WriteInventoryToPlayerData(Snapshot)) { FailSave(TEXT("SnapshotFailed")); return; }
+    if (!ItemManager->Func_WriteInventoryToPlayerData(Snapshot)) { FailSave(TEXT("SnapshotFailed"), bLogout); return; }
     const TSharedPtr<FJsonObject> Data = FJsonObjectConverter::UStructToJsonObject(Snapshot);
-    if (!Data.IsValid()) { FailSave(TEXT("SnapshotSerializationFailed")); return; }
+    if (!Data.IsValid()) { FailSave(TEXT("SnapshotSerializationFailed"), bLogout); return; }
     const TSharedRef<FJsonObject> BodyObject = MakeShared<FJsonObject>();
     BodyObject->SetNumberField(TEXT("InventoryVersion"), InventoryVersion);
     BodyObject->SetObjectField(TEXT("PlayerData"), Data);
     FString Body;
     if (!FJsonSerializer::Serialize(BodyObject, TJsonWriterFactory<>::Create(&Body)))
     {
-        FailSave(TEXT("SnapshotSerializationFailed"));
+        FailSave(TEXT("SnapshotSerializationFailed"), bLogout);
         return;
     }
     PendingSaveData = MoveTemp(Snapshot);
+    bLogoutRequest = bLogout;
     LastError.Reset();
     PendingRequest = FHttpModule::Get().CreateRequest();
-    PendingRequest->SetURL(Endpoint(TEXT("/inventory")));
-    PendingRequest->SetVerb(TEXT("PUT"));
+    PendingRequest->SetURL(Endpoint(bLogout ? TEXT("/logout") : TEXT("/inventory")));
+    PendingRequest->SetVerb(bLogout ? TEXT("POST") : TEXT("PUT"));
     PendingRequest->SetTimeout(15.0f);
     PendingRequest->SetHeader(TEXT("Content-Type"), TEXT("application/json"));
     PendingRequest->SetHeader(TEXT("Authorization"), TEXT("Bearer ") + AccessToken);
@@ -128,7 +139,8 @@ void USubsystem_Network::SaveInventory(UItemManagerComponent* ItemManager)
         bIsRequestInFlight = false;
         PendingRequest.Reset();
         PendingSaveData = FPlayerData{};
-        FailSave(TEXT("RequestStartFailed"));
+        bLogoutRequest = false;
+        FailSave(TEXT("RequestStartFailed"), bLogout);
     }
 }
 
@@ -137,11 +149,13 @@ void USubsystem_Network::OnSaveInventoryResponse(FHttpRequestPtr Request, FHttpR
     if (Request != PendingRequest) return;
     PendingRequest.Reset();
     bIsRequestInFlight = false;
+    const bool bLogout = bLogoutRequest;
+    bLogoutRequest = false;
     const FString Error = ResponseError(Response, bConnectedSuccessfully);
     if (!Error.IsEmpty())
     {
         PendingSaveData = FPlayerData{};
-        FailSave(Error);
+        FailSave(Error, bLogout);
         return;
     }
     TSharedPtr<FJsonObject> Object;
@@ -150,14 +164,21 @@ void USubsystem_Network::OnSaveInventoryResponse(FHttpRequestPtr Request, FHttpR
         || !Object->TryGetNumberField(TEXT("InventoryVersion"), Version) || Version != InventoryVersion + 1)
     {
         PendingSaveData = FPlayerData{};
-        FailSave(TEXT("InvalidSaveResponse"));
+        FailSave(TEXT("InvalidSaveResponse"), bLogout);
         return;
     }
     InventoryVersion = Version;
     LastLoginResult = MoveTemp(PendingSaveData);
     PendingSaveData = FPlayerData{};
     LastError.Reset();
-    OnSaveInventoryCompleted.Broadcast(true, FString());
+    if (bLogout)
+    {
+        AccessToken.Reset();
+        InventoryVersion = 0;
+        LastLoginResult = FPlayerData{};
+        OnLogoutCompleted.Broadcast(true, FString());
+    }
+    else OnSaveInventoryCompleted.Broadcast(true, FString());
 }
 
 FString USubsystem_Network::ResponseError(FHttpResponsePtr Response, bool bConnectedSuccessfully)
@@ -177,11 +198,12 @@ void USubsystem_Network::FailLogin(const FString& Error)
     OnTryLoginCompleted.Broadcast(false, FPlayerData{});
 }
 
-void USubsystem_Network::FailSave(const FString& Error)
+void USubsystem_Network::FailSave(const FString& Error, bool bLogout)
 {
     LastError = Error;
     UE_LOG(LogTemp, Warning, TEXT("Inventory save failed: %s"), *Error);
-    OnSaveInventoryCompleted.Broadcast(false, Error);
+    if (bLogout) OnLogoutCompleted.Broadcast(false, Error);
+    else OnSaveInventoryCompleted.Broadcast(false, Error);
 }
 
 void USubsystem_Network::Deinitialize()
@@ -193,6 +215,7 @@ void USubsystem_Network::Deinitialize()
         PendingRequest.Reset();
     }
     bIsRequestInFlight = false;
+    bLogoutRequest = false;
     AccessToken.Reset();
     InventoryVersion = 0;
     PendingSaveData = FPlayerData{};

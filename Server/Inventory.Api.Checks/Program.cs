@@ -13,15 +13,23 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Logging;
+using Microsoft.Data.Sqlite;
 
-// Exercise the actual API controllers over HTTP; this database is a TEST DOUBLE.
+// GRID_CHECK_SQLITE=1 runs these same HTTP contracts against the real SQLite engine.
 var builder = WebApplication.CreateBuilder(args);
 builder.Logging.ClearProviders();
 builder.Logging.AddSimpleConsole().SetMinimumLevel(LogLevel.Error);
 builder.WebHost.UseUrls("http://127.0.0.1:0");
 builder.Services.AddControllers().AddApplicationPart(typeof(LoginController).Assembly)
     .AddJsonOptions(o => { o.JsonSerializerOptions.PropertyNamingPolicy = null; o.JsonSerializerOptions.PropertyNameCaseInsensitive = true; });
-builder.Services.AddDbContext<ApplicationDbContext>(o => o.UseInMemoryDatabase("inventory-contract-check"));
+bool useSqlite = Environment.GetEnvironmentVariable("GRID_CHECK_SQLITE") == "1";
+using var sqliteConnection = new SqliteConnection("Data Source=:memory:");
+if (useSqlite) await sqliteConnection.OpenAsync();
+builder.Services.AddDbContext<ApplicationDbContext>(o =>
+{
+    if (useSqlite) o.UseSqlite(sqliteConnection);
+    else o.UseInMemoryDatabase("inventory-contract-check");
+});
 builder.Services.AddMemoryCache();
 builder.Services.AddSingleton<SessionStore>();
 builder.Services.AddSingleton<PasswordHasher<PlayerAccount>>();
@@ -35,6 +43,7 @@ Assert(PlayerJson.Validate(seed, userID) == null, "seed snapshot validates");
 using (var scope = app.Services.CreateScope())
 {
     var db = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
+    await db.Database.EnsureCreatedAsync();
     var account = new PlayerAccount { UserID = userID, PlayerJson = seed.ToJsonString() };
     account.PasswordHash = scope.ServiceProvider.GetRequiredService<PasswordHasher<PlayerAccount>>().HashPassword(account, password);
     db.Players.Add(account);
@@ -70,6 +79,7 @@ await app.StartAsync();
 using var client = new HttpClient { BaseAddress = new Uri(app.Urls.Single()) };
 await CheckStatus(await client.GetAsync("/api/inventory"), HttpStatusCode.Unauthorized, "missing session rejected");
 await CheckStatus(await client.PostAsJsonAsync("/api/login", new { UserID = userID, UserPW = "wrong" }), HttpStatusCode.Unauthorized, "wrong password rejected");
+await CheckStatus(await client.PostAsJsonAsync("/api/login", new { UserID = userID.ToUpperInvariant(), UserPW = password }), HttpStatusCode.Unauthorized, "account IDs remain case-sensitive");
 await CheckStatus(await client.PostAsJsonAsync("/api/login", new { UserID = userID, UserPW = "" }), HttpStatusCode.BadRequest, "empty password rejected");
 var login = await Login();
 string token = login["AccessToken"]!.GetValue<string>();
@@ -161,7 +171,24 @@ var unequippedBox = invalid["StashContainers"]!.AsArray()
 unequippedBox["InstalledSlotIndex"] = -1;
 await CheckStatus(await Save(invalid, version + 1), HttpStatusCode.BadRequest, "retained container item requires an equipment slot outside stash");
 Assert((await GetInventory())["InventoryVersion"]!.GetValue<long>() == version + 1, "failed saves do not change version");
-Console.WriteLine("PASS: HTTP contract checks. Database provider: EF InMemory test double, not MSSQL.");
+var logoutData = await GetInventory();
+long logoutVersion = logoutData["InventoryVersion"]!.GetValue<long>();
+logoutData["StashContainers"]![0]!["Items"]![0]!["Location"]!["CellPosition"]!["Y"] = 12;
+Task<HttpResponseMessage> Logout(long expected) => client.PostAsJsonAsync("/api/logout", new { InventoryVersion = expected, PlayerData = logoutData });
+await CheckStatus(await Logout(logoutVersion - 1), HttpStatusCode.Conflict, "stale logout rejected");
+Assert((await GetInventory())["InventoryVersion"]!.GetValue<long>() == logoutVersion, "failed logout retains session and version");
+var parallelSession = await Login();
+await CheckStatus(await Logout(logoutVersion), HttpStatusCode.OK, "logout saves current inventory");
+await CheckStatus(await client.GetAsync("/api/inventory"), HttpStatusCode.Unauthorized, "logged-out token cannot read");
+await CheckStatus(await Save(logoutData, logoutVersion + 1), HttpStatusCode.Unauthorized, "logged-out token cannot save");
+await CheckStatus(await Logout(logoutVersion + 1), HttpStatusCode.Unauthorized, "logged-out token cannot logout again");
+client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", parallelSession["AccessToken"]!.GetValue<string>());
+Assert((await GetInventory())["InventoryVersion"]!.GetValue<long>() == logoutVersion + 1, "other sessions survive logout");
+var afterLogout = await Login();
+Assert(afterLogout["InventoryVersion"]!.GetValue<long>() == logoutVersion + 1
+    && afterLogout["StashContainers"]![0]!["Items"]![0]!["Location"]!["CellPosition"]!["Y"]!.GetValue<int>() == 12,
+    "login after logout restores last saved coordinate");
+Console.WriteLine(useSqlite ? "PASS: HTTP contracts with actual SQLite engine." : "PASS: HTTP contracts with EF InMemory test double.");
 await app.StopAsync();
 
 async Task<JsonObject> Login()

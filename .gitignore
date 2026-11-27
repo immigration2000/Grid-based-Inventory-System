@@ -101,3 +101,6 @@ Server/**/bin/
 Server/**/obj/
 Server/**/appsettings.Local.json
 Server/**/TestResults/
+
+# Generated portable client/server bundle
+/DeltaForce/

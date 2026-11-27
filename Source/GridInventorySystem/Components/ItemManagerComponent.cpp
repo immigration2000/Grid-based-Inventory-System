@@ -812,6 +812,16 @@ bool UItemManagerComponent::Func_InitStashFromPlayerData(const FPlayerData& Play
 	return true;
 }
 
+void UItemManagerComponent::Func_ClearInventory()
+{
+	StashContainers.Reset();
+	EquippedItems.Reset();
+	MainStashContainerGUID.Invalidate();
+	StashItemDefinitions = nullptr;
+	StashContainerLayouts = nullptr;
+	// The old session UI is being removed; do not rebuild it with empty data.
+}
+
 bool UItemManagerComponent::Func_GetStashContainer(FGuid ContainerGUID, FStashData& Container) const
 {
 	const FStashData* Found = StashContainers.Find(ContainerGUID);
