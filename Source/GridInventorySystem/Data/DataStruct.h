@@ -216,7 +216,26 @@ USTRUCT(BlueprintType) struct FNetLoginRequest {
 	UPROPERTY(BlueprintReadWrite) FString UserPW;
 };
 
+UENUM(BlueprintType)
+enum class EMatchingState : uint8
+{
+	Idle = 0,
+	Requesting = 1,
+	Matching = 2,
+	Canceling = 3,
+	Matched = 4
+};
 
+USTRUCT(BlueprintType)
+struct FMatchingReservation
+{
+    GENERATED_BODY()
+    UPROPERTY(BlueprintReadOnly, Category = "Matching") FGuid RaidId;
+    UPROPERTY(BlueprintReadOnly, Category = "Matching") FGuid EntryId;
+    UPROPERTY(BlueprintReadOnly, Category = "Matching") FString MapId;
+    UPROPERTY(BlueprintReadOnly, Category = "Matching") FString Status;
+    UPROPERTY(BlueprintReadOnly, Category = "Matching") FDateTime CreatedAt;
+};
 
 UCLASS()
 class GRIDINVENTORYSYSTEM_API UDataStruct : public UObject

@@ -24,6 +24,13 @@ FString USubsystem_Network::Endpoint(const TCHAR* Route) const
     return Root + Route;
 }
 
+bool USubsystem_Network::UsesBackendApi() const
+{
+    FString Root = BaseUrl;
+    Root.RemoveFromEnd(TEXT("/"));
+    return Root.EndsWith(TEXT("/api"));
+}
+
 void USubsystem_Network::TryLogin(FNetLoginRequest res)
 {
     if (bIsRequestInFlight) { FailLogin(TEXT("RequestAlreadyInFlight")); return; }
@@ -31,17 +38,27 @@ void USubsystem_Network::TryLogin(FNetLoginRequest res)
     InventoryVersion = 0;
     LastLoginResult = FPlayerData{};
     LastError.Reset();
+    ResetMatchingClient();
     if (res.UserID.TrimStartAndEnd().IsEmpty() || res.UserPW.IsEmpty())
     {
         FailLogin(TEXT("MissingCredentials"));
         return;
     }
     PendingRequest = FHttpModule::Get().CreateRequest();
-    PendingRequest->SetURL(Endpoint(TEXT("/login")));
+    PendingRequest->SetURL(Endpoint(UsesBackendApi() ? TEXT("/auth/login") : TEXT("/login")));
     PendingRequest->SetVerb(TEXT("POST"));
     PendingRequest->SetTimeout(15.0f);
     PendingRequest->SetHeader(TEXT("Content-Type"), TEXT("application/json"));
-    PendingRequest->SetContentAsString(UJsonHelper::MakeJsonFromLoginRequest(res));
+    if (UsesBackendApi())
+    {
+        const TSharedRef<FJsonObject> Json = MakeShared<FJsonObject>();
+        Json->SetStringField(TEXT("userId"), res.UserID);
+        Json->SetStringField(TEXT("password"), res.UserPW);
+        FString Body;
+        FJsonSerializer::Serialize(Json, TJsonWriterFactory<>::Create(&Body));
+        PendingRequest->SetContentAsString(Body);
+    }
+    else PendingRequest->SetContentAsString(UJsonHelper::MakeJsonFromLoginRequest(res));
     PendingRequest->OnProcessRequestComplete().BindUObject(this, &USubsystem_Network::OnTryLoginResponse);
     bIsRequestInFlight = true;
     if (!PendingRequest->ProcessRequest())
@@ -59,7 +76,53 @@ void USubsystem_Network::OnTryLoginResponse(FHttpRequestPtr Request, FHttpRespon
     bIsRequestInFlight = false;
     const FString Error = ResponseError(Response, bConnectedSuccessfully);
     if (!Error.IsEmpty()) { FailLogin(Error); return; }
+    if (UsesBackendApi())
+    {
+        TSharedPtr<FJsonObject> Json;
+        FString UserID, Token;
+        if (!ParseObject(Response->GetContentAsString(), Json)
+            || !Json->TryGetStringField(TEXT("token"), Token) || Token.IsEmpty()
+            || !Json->TryGetStringField(TEXT("userId"), UserID) || UserID.IsEmpty())
+        { FailLogin(TEXT("InvalidLoginResponse")); return; }
+        AccessToken = MoveTemp(Token);
+        LastLoginResult.UserID = MoveTemp(UserID);
+        PendingRequest = FHttpModule::Get().CreateRequest();
+        PendingRequest->SetURL(Endpoint(TEXT("/inventory")));
+        PendingRequest->SetVerb(TEXT("GET"));
+        PendingRequest->SetTimeout(15.0f);
+        PendingRequest->SetHeader(TEXT("Authorization"), TEXT("Bearer ") + AccessToken);
+        PendingRequest->OnProcessRequestComplete().BindUObject(this, &USubsystem_Network::OnV1InventoryResponse);
+        bIsRequestInFlight = true;
+        if (!PendingRequest->ProcessRequest())
+        {
+            bIsRequestInFlight = false;
+            PendingRequest.Reset(); AccessToken.Reset();
+            FailLogin(TEXT("RequestStartFailed"));
+        }
+        return;
+    }
     CompleteLoginFromJson(Response->GetContentAsString(), true);
+}
+
+void USubsystem_Network::OnV1InventoryResponse(FHttpRequestPtr Request, FHttpResponsePtr Response, bool bConnectedSuccessfully)
+{
+    if (Request != PendingRequest) return;
+    PendingRequest.Reset();
+    bIsRequestInFlight = false;
+    const FString Error = ResponseError(Response, bConnectedSuccessfully);
+    if (!Error.IsEmpty()) { AccessToken.Reset(); FailLogin(Error); return; }
+    TSharedPtr<FJsonObject> Json;
+    FPlayerData Result;
+    int64 Revision = 0;
+    if (!ParseObject(Response->GetContentAsString(), Json)
+        || !UJsonHelper::MakePlayerDataFromInventoryV1(Json, LastLoginResult.UserID, Result, Revision))
+    { AccessToken.Reset(); FailLogin(TEXT("InvalidInventoryResponse")); return; }
+    InventoryVersion = Revision;
+    LastLoginResult = MoveTemp(Result);
+    LastError.Reset();
+    UE_LOG(LogTemp, Display, TEXT("Inventory v1 login completed: revision=%lld, containers=%d"), InventoryVersion, LastLoginResult.StashContainers.Num());
+    OnTryLoginCompleted.Broadcast(true, LastLoginResult);
+    RefreshMatchingStatus();
 }
 
 void USubsystem_Network::LoadMockLoginResult()
@@ -68,6 +131,7 @@ void USubsystem_Network::LoadMockLoginResult()
     AccessToken.Reset();
     InventoryVersion = 0;
     LastLoginResult = FPlayerData{};
+    ResetMatchingClient();
     FString Body;
     const FString Path = FPaths::Combine(FPaths::ProjectDir(), TEXT("Fixtures"), TEXT("LoginResponse.json"));
     if (!FFileHelper::LoadFileToString(Body, *Path)) { FailLogin(TEXT("MockFileNotFound")); return; }
@@ -108,6 +172,26 @@ void USubsystem_Network::BeginInventoryRequest(UItemManagerComponent* ItemManage
 {
     if (bIsRequestInFlight) { FailSave(TEXT("RequestAlreadyInFlight"), bLogout); return; }
     if (AccessToken.IsEmpty() || InventoryVersion <= 0) { FailSave(TEXT("NotLoggedInToServer"), bLogout); return; }
+    if (UsesBackendApi())
+    {
+        if (MatchingState != EMatchingState::Idle || MatchingRequest.IsValid())
+        { FailSave(TEXT("CancelMatchingBeforeLogout"), bLogout); return; }
+        if (!bLogout) { FailSave(TEXT("ServerCommandsRequired")); return; }
+        bLogoutRequest = true;
+        PendingRequest = FHttpModule::Get().CreateRequest();
+        PendingRequest->SetURL(Endpoint(TEXT("/auth/logout")));
+        PendingRequest->SetVerb(TEXT("POST"));
+        PendingRequest->SetTimeout(15.0f);
+        PendingRequest->SetHeader(TEXT("Authorization"), TEXT("Bearer ") + AccessToken);
+        PendingRequest->OnProcessRequestComplete().BindUObject(this, &USubsystem_Network::OnSaveInventoryResponse);
+        bIsRequestInFlight = true;
+        if (!PendingRequest->ProcessRequest())
+        {
+            bIsRequestInFlight = false; bLogoutRequest = false; PendingRequest.Reset();
+            FailSave(TEXT("RequestStartFailed"), true);
+        }
+        return;
+    }
     if (!IsValid(ItemManager)) { FailSave(TEXT("InvalidItemManager"), bLogout); return; }
     FPlayerData Snapshot = LastLoginResult;
     if (!ItemManager->Func_WriteInventoryToPlayerData(Snapshot)) { FailSave(TEXT("SnapshotFailed"), bLogout); return; }
@@ -158,6 +242,14 @@ void USubsystem_Network::OnSaveInventoryResponse(FHttpRequestPtr Request, FHttpR
         FailSave(Error, bLogout);
         return;
     }
+    if (UsesBackendApi() && bLogout)
+    {
+        AccessToken.Reset(); InventoryVersion = 0; LastLoginResult = FPlayerData{};
+        LastError.Reset();
+        ResetMatchingClient();
+        OnLogoutCompleted.Broadcast(true, FString());
+        return;
+    }
     TSharedPtr<FJsonObject> Object;
     int64 Version = 0;
     if (!ParseObject(Response->GetContentAsString(), Object)
@@ -187,7 +279,8 @@ FString USubsystem_Network::ResponseError(FHttpResponsePtr Response, bool bConne
     if (EHttpResponseCodes::IsOk(Response->GetResponseCode())) return FString();
     TSharedPtr<FJsonObject> Object;
     FString Error;
-    if (ParseObject(Response->GetContentAsString(), Object) && (Object->TryGetStringField(TEXT("Error"), Error) || Object->TryGetStringField(TEXT("error"), Error))) return Error;
+    if (ParseObject(Response->GetContentAsString(), Object) && (Object->TryGetStringField(TEXT("errorCode"), Error)
+        || Object->TryGetStringField(TEXT("Error"), Error) || Object->TryGetStringField(TEXT("error"), Error))) return Error;
     return FString::Printf(TEXT("HTTP_%d"), Response->GetResponseCode());
 }
 
@@ -208,6 +301,7 @@ void USubsystem_Network::FailSave(const FString& Error, bool bLogout)
 
 void USubsystem_Network::Deinitialize()
 {
+    ResetMatchingClient(false);
     if (PendingRequest.IsValid())
     {
         PendingRequest->OnProcessRequestComplete().Unbind();

@@ -1,6 +1,7 @@
 #pragma once
 
 #include "CoreMinimal.h"
+#include "Data/DataStruct.h"
 #include "Engine/DataTable.h"
 #include "InventoryTestTypes.generated.h"
 
@@ -26,4 +27,21 @@ class UInventoryTestChangeCounter : public UObject
 public:
 	int32 Count = 0;
 	UFUNCTION() void Changed() { ++Count; }
+};
+
+UCLASS()
+class UMatchingStateTestObserver : public UObject
+{
+    GENERATED_BODY()
+public:
+    int32 Count = 0;
+    EMatchingState State = EMatchingState::Idle;
+    FGuid EntryId;
+
+    UFUNCTION() void Changed(EMatchingState NewState, const FMatchingReservation& Reservation, const FString& Error)
+    {
+        ++Count;
+        State = NewState;
+        EntryId = Reservation.EntryId;
+    }
 };
