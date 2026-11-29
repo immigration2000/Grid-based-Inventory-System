@@ -45,3 +45,28 @@ public:
         EntryId = Reservation.EntryId;
     }
 };
+
+UCLASS()
+class UServerLoginTestObserver : public UObject
+{
+    GENERATED_BODY()
+public:
+    int32 LoginCount = 0;
+    int32 LogoutCount = 0;
+    bool bLastSuccess = false;
+    FString LastError;
+
+    UFUNCTION() void LoginCompleted(bool bSuccess, const FString& Error)
+    {
+        ++LoginCount;
+        bLastSuccess = bSuccess;
+        LastError = Error;
+    }
+
+    UFUNCTION() void LogoutCompleted(bool bSuccess, const FString& Error)
+    {
+        ++LogoutCount;
+        bLastSuccess = bSuccess;
+        LastError = Error;
+    }
+};
