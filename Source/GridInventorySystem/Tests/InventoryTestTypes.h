@@ -2,6 +2,7 @@
 
 #include "CoreMinimal.h"
 #include "Data/DataStruct.h"
+#include "Data/ServerPlayerData.h"
 #include "Engine/DataTable.h"
 #include "InventoryTestTypes.generated.h"
 
@@ -53,8 +54,10 @@ class UServerLoginTestObserver : public UObject
 public:
     int32 LoginCount = 0;
     int32 LogoutCount = 0;
+    int32 PlayerDataCount = 0;
     bool bLastSuccess = false;
     FString LastError;
+    FServerPlayerData PlayerData;
 
     UFUNCTION() void LoginCompleted(bool bSuccess, const FString& Error)
     {
@@ -68,5 +71,13 @@ public:
         ++LogoutCount;
         bLastSuccess = bSuccess;
         LastError = Error;
+    }
+
+    UFUNCTION() void PlayerDataCompleted(bool bSuccess, const FServerPlayerData& Data, const FString& Error)
+    {
+        ++PlayerDataCount;
+        bLastSuccess = bSuccess;
+        LastError = Error;
+        PlayerData = Data;
     }
 };
