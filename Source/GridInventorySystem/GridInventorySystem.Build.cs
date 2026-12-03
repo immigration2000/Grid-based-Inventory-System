@@ -12,7 +12,8 @@ public class GridInventorySystem : ModuleRules
             "HTTP",
             "Json",
             "JsonUtilities",
-            "GameplayTags"
+            "GameplayTags",
+            "OnlineSubsystem"
         });
 
 		PrivateDependencyModuleNames.AddRange(new string[] {  });

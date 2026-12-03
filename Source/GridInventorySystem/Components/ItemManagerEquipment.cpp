@@ -227,6 +227,7 @@ bool UItemManagerComponent::InitializeEquippedItems(const TArray<FInventoryItem>
 bool UItemManagerComponent::Func_EquipItemFromContainer(FGuid SourceGUID, FGuid ItemGUID,
 	FGameplayTag Slot, FName& Reason)
 {
+	if (bHasBackendSnapshot) { Reason = TEXT("BackendCommandsRequired"); return false; }
 	FStashData* Source = StashContainers.Find(SourceGUID);
 	const int32 Index = Source ? Source->Items.IndexOfByPredicate([ItemGUID](const FInventoryItem& I) { return I.ItemGUID == ItemGUID; }) : INDEX_NONE;
 	if (Index == INDEX_NONE) { Reason = TEXT("ItemNotFound"); return false; }
@@ -258,6 +259,7 @@ bool UItemManagerComponent::Func_EquipItemFromContainer(FGuid SourceGUID, FGuid 
 FAddItemResult UItemManagerComponent::Func_UnequipItemToContainer(FGameplayTag Slot, FGuid TargetGUID,
 	bool bAuto, int32 Grid, FIntPoint Position, bool bRotated)
 {
+	if (bHasBackendSnapshot) { return Failure(TEXT("BackendCommandsRequired")); }
 	FInventoryItem Item;
 	if (!Func_GetEquippedItem(Slot, Item)) return Failure(TEXT("EquipmentSlotEmpty"));
 	FStashData* Target = StashContainers.Find(TargetGUID);
@@ -277,6 +279,7 @@ FAddItemResult UItemManagerComponent::Func_UnequipItemToContainer(FGameplayTag S
 
 bool UItemManagerComponent::Func_MoveEquippedItem(FGameplayTag Source, FGameplayTag Target, FName& Reason)
 {
+	if (bHasBackendSnapshot) { Reason = TEXT("BackendCommandsRequired"); return false; }
 	Reason = NAME_None;
 	FInventoryItem Item;
 	if (!Func_GetEquippedItem(Source, Item)) { Reason = TEXT("EquipmentSlotEmpty"); return false; }
@@ -291,6 +294,7 @@ bool UItemManagerComponent::Func_MoveEquippedItem(FGameplayTag Source, FGameplay
 
 FAddItemResult UItemManagerComponent::Func_DropItem(const FInventoryItem& Dragged, const FItemLocation& Target)
 {
+	if (bHasBackendSnapshot) { return Failure(TEXT("BackendCommandsRequired")); }
 	FInventoryItem Current;
 	const FItemLocation& Source = Dragged.Location;
 	if (Source.LocationType == EItemLocationType::Grid)
@@ -333,6 +337,7 @@ FAddItemResult UItemManagerComponent::Func_DropItem(const FInventoryItem& Dragge
 
 bool UItemManagerComponent::Func_WriteInventoryToPlayerData(FPlayerData& Data) const
 {
+	if (bHasBackendSnapshot) { return false; }
 	if (!StashContainers.Contains(MainStashContainerGUID)) return false;
 	Data.MainStashContainerGUID = MainStashContainerGUID;
 	StashContainers.GenerateValueArray(Data.StashContainers);

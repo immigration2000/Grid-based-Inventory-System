@@ -1,5 +1,4 @@
 #if WITH_DEV_AUTOMATION_TESTS
-
 #include "Misc/AutomationTest.h"
 #include "Misc/FileHelper.h"
 #include "Misc/Paths.h"
@@ -8,6 +7,7 @@
 #include "JsonObjectConverter.h"
 #include "Serialization/JsonReader.h"
 #include "Serialization/JsonSerializer.h"
+#include "Serialization/JsonWriter.h"
 
 IMPLEMENT_SIMPLE_AUTOMATION_TEST(FInventoryNetworkContractTest, "GridInventory.Network.SnapshotContract",
     EAutomationTestFlags::EditorContext | EAutomationTestFlags::EngineFilter)
