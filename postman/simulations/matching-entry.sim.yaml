@@ -1,0 +1,6 @@
+simulation: matching-entry
+routing: path
+mocks:
+  - name: DeltaForce matching API
+    routeKey: backend
+    path: postman/mocks/matching-entry/config.yaml

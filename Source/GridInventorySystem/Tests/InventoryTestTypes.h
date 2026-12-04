@@ -2,8 +2,8 @@
 
 #include "CoreMinimal.h"
 #include "Data/DataStruct.h"
-#include "Data/ServerPlayerData.h"
 #include "Engine/DataTable.h"
+#include "Subsystem/Subsystem_Network.h"
 #include "InventoryTestTypes.generated.h"
 
 // Transient table fixtures; these are not gameplay layout definitions.
@@ -38,46 +38,30 @@ public:
     int32 Count = 0;
     EMatchingState State = EMatchingState::Idle;
     FGuid EntryId;
+    int32 ReadyCount = 0;
+    FMatchingGameEntry GameEntry;
+    UPROPERTY() TObjectPtr<USubsystem_Network> Network;
+    bool bCancelOnMatched = false;
+    bool bLoginOnMatched = false;
+    bool bReadyCacheVisible = false;
 
     UFUNCTION() void Changed(EMatchingState NewState, const FMatchingReservation& Reservation, const FString& Error)
     {
         ++Count;
         State = NewState;
         EntryId = Reservation.EntryId;
-    }
-};
-
-UCLASS()
-class UServerLoginTestObserver : public UObject
-{
-    GENERATED_BODY()
-public:
-    int32 LoginCount = 0;
-    int32 LogoutCount = 0;
-    int32 PlayerDataCount = 0;
-    bool bLastSuccess = false;
-    FString LastError;
-    FServerPlayerData PlayerData;
-
-    UFUNCTION() void LoginCompleted(bool bSuccess, const FString& Error)
-    {
-        ++LoginCount;
-        bLastSuccess = bSuccess;
-        LastError = Error;
+        if (Network && NewState == EMatchingState::Matched)
+        {
+            if (bCancelOnMatched) Network->CancelMatching();
+            if (bLoginOnMatched) Network->TryLogin(FNetLoginRequest{});
+        }
     }
 
-    UFUNCTION() void LogoutCompleted(bool bSuccess, const FString& Error)
+    UFUNCTION() void Ready(const FMatchingGameEntry& Entry)
     {
-        ++LogoutCount;
-        bLastSuccess = bSuccess;
-        LastError = Error;
-    }
-
-    UFUNCTION() void PlayerDataCompleted(bool bSuccess, const FServerPlayerData& Data, const FString& Error)
-    {
-        ++PlayerDataCount;
-        bLastSuccess = bSuccess;
-        LastError = Error;
-        PlayerData = Data;
+        ++ReadyCount; GameEntry = Entry;
+        FMatchingGameEntry Cached;
+        bReadyCacheVisible = Network && Network->GetMatchingGameEntry(Cached) && Cached.MatchId == Entry.MatchId
+            && Network->MatchingState == EMatchingState::Matched;
     }
 };

@@ -104,3 +104,7 @@ Server/**/TestResults/
 
 # Generated portable client/server bundle
 /DeltaForce/
+
+# M1 local generated output
+Server/artifacts/
+!Server/DeltaForce.Server.slnx

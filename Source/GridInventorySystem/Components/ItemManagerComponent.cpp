@@ -631,6 +631,7 @@ bool UItemManagerComponent::Func_InitStashContainers(const FStashData& MainStash
 	const TArray<FStashData>& ExpansionContainers, const TArray<FInventoryItem>& InstalledBoxes,
 	UDataTable* ItemDefinitions, UDataTable* ContainerLayouts, FName& FailureReason)
 {
+	if (bHasBackendSnapshot) { FailureReason = TEXT("BackendCommandsRequired"); return false; }
 	FailureReason = NAME_None;
 	if (!ItemDefinitions || !ItemDefinitions->GetRowStruct())
 	{
@@ -771,6 +772,7 @@ bool UItemManagerComponent::Func_InitStashContainers(const FStashData& MainStash
 bool UItemManagerComponent::Func_InitStashFromPlayerData(const FPlayerData& PlayerData,
 	UDataTable* ItemDefinitions, UDataTable* ContainerLayouts, FName& FailureReason)
 {
+	if (bHasBackendSnapshot) { FailureReason = TEXT("BackendCommandsRequired"); return false; }
 	// Validate on an isolated component so a bad load never replaces the live inventory.
 	UItemManagerComponent* Candidate = NewObject<UItemManagerComponent>();
 	Candidate->StorageRules = StorageRules;
@@ -814,6 +816,7 @@ bool UItemManagerComponent::Func_InitStashFromPlayerData(const FPlayerData& Play
 
 void UItemManagerComponent::Func_ClearInventory()
 {
+	Func_ClearBackendInventory();
 	StashContainers.Reset();
 	EquippedItems.Reset();
 	MainStashContainerGUID.Invalidate();
@@ -857,6 +860,7 @@ bool UItemManagerComponent::Func_CanInsertIntoContainer(FGuid ContainerGUID, FNa
 FAddItemResult UItemManagerComponent::Func_AddItemToContainer(FGuid ContainerGUID,
 	const FInventoryItem& NewItem, bool bIsAutoPlace, int32 TargetGridIndex, FIntPoint TargetPosition)
 {
+	if (bHasBackendSnapshot) { return ItemFailure(TEXT("BackendCommandsRequired")); }
 	FStashData* Container = StashContainers.Find(ContainerGUID);
 	if (!Container)
 	{
@@ -899,6 +903,7 @@ FAddItemResult UItemManagerComponent::Func_AddItemToContainer(FGuid ContainerGUI
 FAddItemResult UItemManagerComponent::Func_MoveItemBetweenContainers(FGuid SourceContainerGUID, FGuid TargetContainerGUID,
 	FGuid ItemGUID, bool bIsAutoPlace, int32 TargetGridIndex, FIntPoint TargetPosition, bool bRotated)
 {
+	if (bHasBackendSnapshot) { return ItemFailure(TEXT("BackendCommandsRequired")); }
 	FStashData* Source = StashContainers.Find(SourceContainerGUID);
 	FStashData* Target = StashContainers.Find(TargetContainerGUID);
 	if (!Source || !Target)
@@ -923,6 +928,7 @@ FAddItemResult UItemManagerComponent::Func_MoveItemBetweenContainers(FGuid Sourc
 bool UItemManagerComponent::Func_RemoveItemFromContainer(FGuid ContainerGUID, FGuid ItemGUID,
 	FInventoryItem& RemovedItem, FName& FailureReason)
 {
+	if (bHasBackendSnapshot) { RemovedItem = FInventoryItem{}; FailureReason = TEXT("BackendCommandsRequired"); return false; }
 	RemovedItem = FInventoryItem{};
 	FailureReason = NAME_None;
 	FStashData* Container = StashContainers.Find(ContainerGUID);
@@ -950,6 +956,7 @@ bool UItemManagerComponent::Func_RemoveItemFromContainer(FGuid ContainerGUID, FG
 bool UItemManagerComponent::Func_SwapItemsBetweenContainers(FGuid SourceContainerGUID, FGuid TargetContainerGUID,
 	FGuid SourceItemGUID, FGuid TargetItemGUID, FName& FailureReason)
 {
+	if (bHasBackendSnapshot) { FailureReason = TEXT("BackendCommandsRequired"); return false; }
 	FStashData* Source = StashContainers.Find(SourceContainerGUID);
 	FStashData* Target = StashContainers.Find(TargetContainerGUID);
 	if (!Source || !Target)
@@ -985,6 +992,7 @@ bool UItemManagerComponent::Func_SwapItemsBetweenContainers(FGuid SourceContaine
 bool UItemManagerComponent::Func_MergeStacksBetweenContainers(FGuid SourceContainerGUID, FGuid TargetContainerGUID,
 	FGuid SourceItemGUID, FGuid TargetItemGUID, int32& MovedQuantity, FName& FailureReason)
 {
+	if (bHasBackendSnapshot) { MovedQuantity = 0; FailureReason = TEXT("BackendCommandsRequired"); return false; }
 	MovedQuantity = 0;
 	FStashData* Source = StashContainers.Find(SourceContainerGUID);
 	FStashData* Target = StashContainers.Find(TargetContainerGUID);
@@ -1007,6 +1015,7 @@ bool UItemManagerComponent::Func_MergeStacksBetweenContainers(FGuid SourceContai
 bool UItemManagerComponent::Func_InstallStashBox(FGuid BoxItemGUID, FName BoxLayoutRowName,
 	FGameplayTag StorageTag, int32 ContainerLevel, FName& FailureReason)
 {
+	if (bHasBackendSnapshot) { FailureReason = TEXT("BackendCommandsRequired"); return false; }
 	FailureReason = NAME_None;
 	FStashData* Main = StashContainers.Find(MainStashContainerGUID);
 	const int32 ItemIndex = Main ? FindItemIndex(*Main, BoxItemGUID) : INDEX_NONE;
@@ -1057,6 +1066,7 @@ bool UItemManagerComponent::Func_InstallStashBox(FGuid BoxItemGUID, FName BoxLay
 
 FAddItemResult UItemManagerComponent::Func_UninstallStashBox(FGuid BoxItemGUID, bool bRotated)
 {
+	if (bHasBackendSnapshot) { return ItemFailure(TEXT("BackendCommandsRequired")); }
 	FStashData* Container = StashContainers.Find(BoxItemGUID);
 	if (!Container || Container->InstalledSlotIndex <= 0 || !Container->InstalledBoxItem.ItemGUID.IsValid())
 	{
@@ -1068,6 +1078,7 @@ FAddItemResult UItemManagerComponent::Func_UninstallStashBox(FGuid BoxItemGUID, 
 bool UItemManagerComponent::Func_EquipContainerItem(FGuid SourceContainerGUID, FGuid ContainerItemGUID,
 	FName LayoutRowName, FGameplayTag StorageTag, FGameplayTag EquipmentSlotTag, FName& FailureReason)
 {
+	if (bHasBackendSnapshot) { FailureReason = TEXT("BackendCommandsRequired"); return false; }
 	FailureReason = NAME_None;
 	if (!EquipmentSlotTag.IsValid())
 	{
@@ -1154,6 +1165,7 @@ bool UItemManagerComponent::Func_EquipContainerItem(FGuid SourceContainerGUID, F
 
 FAddItemResult UItemManagerComponent::Func_UnequipContainerItem(FGuid ContainerItemGUID, bool bRotated)
 {
+	if (bHasBackendSnapshot) { return ItemFailure(TEXT("BackendCommandsRequired")); }
 	FStashData* Container = StashContainers.Find(ContainerItemGUID);
 	if (!Container || !IsEquippedContainer(*Container))
 	{

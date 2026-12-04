@@ -5,11 +5,13 @@
 #include "CoreMinimal.h"
 #include "Components/ActorComponent.h"
 #include "Data/DataStruct.h"
+#include "Data/BackendInventoryTypes.h"
 #include "ItemManagerComponent.generated.h"
 
 class UDataTable;
 
 DECLARE_DYNAMIC_MULTICAST_DELEGATE(FOnInventoryChanged);
+DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnBackendSnapshotRequired, FName, Reason);
 
 UCLASS( ClassGroup=(Custom), Blueprintable, BlueprintType, meta=(BlueprintSpawnableComponent) )
 class GRIDINVENTORYSYSTEM_API UItemManagerComponent : public UActorComponent
@@ -164,6 +166,74 @@ public:
 
 	UFUNCTION(BlueprintCallable, Category = "Inventory|Storage", meta = (DisplayName = "Func_UnequipContainerItem"))
 	FAddItemResult Func_UnequipContainerItem(FGuid ContainerItemGUID, bool bRotated);
+
+public:
+    // Confirmed server state only. No legacy FPlayerData/FStashData projection.
+    UFUNCTION(BlueprintCallable, Category = "Inventory|Backend")
+    bool Func_LoadBackendSnapshot(const FBackendInventorySnapshot& Snapshot, FName& FailureReason);
+
+    UFUNCTION(BlueprintCallable, Category = "Inventory|Backend")
+    EBackendInventoryDeltaApplyResult Func_ApplyBackendDelta(const FBackendInventoryDelta& Delta, FName& FailureReason);
+
+    UFUNCTION(BlueprintPure, Category = "Inventory|Backend")
+    bool Func_HasBackendSnapshot() const { return bHasBackendSnapshot; }
+
+    UFUNCTION(BlueprintPure, Category = "Inventory|Backend")
+    bool Func_IsBackendSnapshotRequired() const { return bBackendSnapshotRequired; }
+
+    // Returned values are view copies; edits never mutate the confirmed inventory.
+    UFUNCTION(BlueprintPure, Category = "Inventory|Backend")
+    FBackendInventorySnapshot Func_GetBackendSnapshot() const { return BackendSnapshot; }
+
+    UFUNCTION(BlueprintPure, Category = "Inventory|Backend")
+    bool Func_GetBackendItem(FGuid ItemId, FBackendInventoryItem& Item) const;
+
+    UFUNCTION(BlueprintPure, Category = "Inventory|Backend")
+    bool Func_GetBackendContainer(FGuid ContainerId, FBackendInventoryContainer& Container) const;
+
+    UFUNCTION(BlueprintPure, Category = "Inventory|Backend")
+    bool Func_GetBackendContainerForItem(FGuid OwnerItemId, FBackendInventoryContainer& Container) const;
+
+    UFUNCTION(BlueprintPure, Category = "Inventory|Backend")
+    bool Func_GetBackendContainerByStorageTag(const FString& StorageTag, FBackendInventoryContainer& Container) const;
+
+    // GridIndex -1 selects all grids. IsAccessible must be checked separately before interaction.
+    UFUNCTION(BlueprintPure, Category = "Inventory|Backend")
+    TArray<FBackendInventoryItem> Func_GetBackendContainerItems(FGuid ContainerId, int32 GridIndex = -1) const;
+
+    UFUNCTION(BlueprintPure, Category = "Inventory|Backend")
+    TArray<FBackendInventoryContainer> Func_GetBackendContainers(bool bAccessibleOnly = false) const;
+
+    UFUNCTION(BlueprintPure, Category = "Inventory|Backend")
+    bool Func_GetBackendSlot(const FString& SlotTag, FBackendInventorySlot& Slot) const;
+
+    UFUNCTION(BlueprintPure, Category = "Inventory|Backend")
+    bool Func_GetBackendEquippedItem(const FString& SlotTag, FBackendInventoryItem& Item) const;
+
+    // Also called by Func_ClearInventory during account logout/teardown.
+    UFUNCTION(BlueprintCallable, Category = "Inventory|Backend")
+    void Func_ClearBackendInventory();
+
+    UPROPERTY(BlueprintAssignable, Category = "Inventory|Backend")
+    FOnInventoryChanged OnBackendInventoryChanged;
+
+    UPROPERTY(BlueprintAssignable, Category = "Inventory|Backend")
+    FOnBackendSnapshotRequired OnBackendSnapshotRequired;
+
+private:
+    // Single source of item/container/slot values. Indices contain offsets only.
+    UPROPERTY(Transient)
+    FBackendInventorySnapshot BackendSnapshot;
+
+    bool bHasBackendSnapshot = false;
+    bool bBackendSnapshotRequired = false;
+    TMap<FGuid, int32> BackendItemIndices;
+    TMap<FGuid, int32> BackendContainerIndices;
+    TMap<FString, int32> BackendSlotIndices;
+    TMap<FGuid, FString> BackendAppliedTransactions;
+    TArray<FGuid> BackendTransactionOrder;
+    void RebuildBackendIndices();
+    EBackendInventoryDeltaApplyResult RequireBackendSnapshot(FName Reason, FName& FailureReason);
 
 private:
 	UPROPERTY(BlueprintReadOnly, Category = "Inventory|Equipment", meta = (AllowPrivateAccess = "true"))

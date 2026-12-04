@@ -1,0 +1,30 @@
+purpose:
+  stands_in_for: Local DeltaForce HTTP API, using the sibling DeltaForceServer OpenAPI contract and the existing inventory fixture.
+  unblocks: Run the real Unreal Subsystem_Network against uncertain reserve responses, malformed Ready assignments, and repeated Ready without modifying the user database.
+assumptions:
+  - id: ready-requires-a-complete-trio
+    status: supported
+    claim: The provider assigns exactly three distinct players and identifies one of those players as host.
+    reason: The server selects three active entries and stores their immutable assignment.
+    verification: Read RaidReservationService.AssignListenMatchAsync and ListenMatchChecks on 2026-12-02. Then MatchingReadyLive used three real Unreal subsystems against an isolated instance of the real HTTP/MSSQL provider; all three delegates shared one MatchId and roster, and only the earliest joiner was host. The complete regression run passed 22/22; see Saved/MatchingEntryVerification/latest-report.txt.
+    source: ../DeltaForceServer/Server/src/DeltaForce.Infrastructure/RaidReservationService.cs; ../DeltaForceServer/Server/tests/DeltaForce.IntegrationChecks/ListenMatchChecks.cs
+    updated_at: "2026-12-02"
+  - id: uncertain-reserve-reuses-request-id
+    status: supported
+    claim: A repeated reserve with the same account, requestId and payload replays the saved reservation.
+    reason: The provider persists request records transactionally with the reservation and assignment.
+    verification: Read RaidReservationService.Replay and ReserveListenAsync on 2026-12-02. MatchingSimulation then ran the real Unreal HTTP transport against the stand-in: reserve 503, same-key retry 201, invalid Ready 200, status 503, valid Ready 200, repeated Ready 200, cancel 200 and logout 204. A changed retry key would have produced 409. This verifies caller key reuse against the stand-in; an uncertain write failure was not injected into the real provider. Native assertions passed, with request evidence in Saved/MatchingEntryVerification/simulation.ndjson and the simulation-proof report.
+    source: ../DeltaForceServer/Server/src/DeltaForce.Infrastructure/RaidReservationService.cs; postman/mocks/matching-entry/default.js
+    updated_at: "2026-12-02"
+  - id: malformed-ready-is-fault-injection
+    status: unknown
+    claim: An upstream fault can return an invalid trio with HTTP 200.
+    reason: This is deliberate defensive fault injection, not observed normal provider behavior.
+    verification: The stand-in is configured with a duplicate player and a missing local player. MatchingSimulation demonstrated zero entry events for that response, recovery to one event for a valid trio, and no duplicate event on repeated Ready. The real server does not intentionally produce the malformed response, so its occurrence remains unestablished.
+    source: postman/mocks/matching-entry/default.js
+    updated_at: "2026-12-02"
+fingerprints:
+  - id: matching-entry-worktree
+    date: "2026-12-02"
+    commit: "925ad506cb (dirty worktree; see task backup and final diff)"
+    cli: "Postman CLI 1.75.0; no signed-in mock search or cloud publication"
